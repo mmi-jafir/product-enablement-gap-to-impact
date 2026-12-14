@@ -1,0 +1,911 @@
+{
+ "export_info": {
+  "description": "Zendesk-style ticket export (simplified). Synthetic data for the fictional company Spendstone.",
+  "timezone": "Europe/Berlin, local time",
+  "ticket_count": 10
+ },
+ "tickets": [
+  {
+   "id": 1,
+   "external_id": "T00001",
+   "created_at": "2025-01-01T15:56:00",
+   "solved_at": "2025-01-13T06:10:00",
+   "status": "solved",
+   "via": {
+    "channel": "chat"
+   },
+   "requester_id": "U01964",
+   "organization_id": "CL080",
+   "assignee_id": "ST03",
+   "tags": [
+    "duplicate-invoice"
+   ],
+   "satisfaction_score": 2,
+   "custom_fields": {
+    "requester_locale": "en",
+    "jira_issue_status": "bug_confirmed",
+    "agent_work_minutes": 12
+   },
+   "metric_set": {
+    "reopens": 0
+   },
+   "comments": [
+    {
+     "id": 1,
+     "author_role": "end-user",
+     "author_id": "U01964",
+     "created_at": "2025-01-01T15:56:00",
+     "body": "Hi, we just noticed we paid an invoice from our cable supplier twice last month. Shouldn't Spendstone have caught that?",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 2,
+     "author_role": "bot",
+     "author_id": "bot",
+     "created_at": "2025-01-01T15:58:58",
+     "body": "I'm sorry to hear that. Spendstone flags a new invoice as a possible duplicate when the supplier, invoice number, invoice date and gross amount all match an existing invoice. The file name and the way the invoice arrived don't matter. Did both invoices have the same invoice number and amount?",
+     "public": true,
+     "metadata": {
+      "help_article_id": "C011"
+     }
+    },
+    {
+     "id": 3,
+     "author_role": "end-user",
+     "author_id": "U01964",
+     "created_at": "2025-01-03T04:58:58",
+     "body": "yes exactly the same. one came by email and one the supplier uploaded in the portal. neither got flagged",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 4,
+     "author_role": "bot",
+     "author_id": "bot",
+     "created_at": "2025-01-03T05:01:56",
+     "body": "Thanks for checking. Since the details match, this needs a closer look, so a colleague from support will take over.",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 5,
+     "author_role": "agent",
+     "author_id": "ST03",
+     "created_at": "2025-01-04T09:12:32",
+     "body": "Hello, thanks for reaching out. Could you tell me which supplier this is? Spendstone Support",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 6,
+     "author_role": "end-user",
+     "author_id": "U01964",
+     "created_at": "2025-01-05T07:55:46",
+     "body": "It's our cable supplier, supplier no. 40213 in Spendstone",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 7,
+     "author_role": "agent",
+     "author_id": "ST03",
+     "created_at": "2025-01-06T10:07:20",
+     "body": "Thanks. Could you also tell me which browser you used when you released the invoices? Spendstone Support",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 8,
+     "author_role": "end-user",
+     "author_id": "U01964",
+     "created_at": "2025-01-07T19:46:55",
+     "body": "Chrome I think? not sure why that matters, both invoices were released normally",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 9,
+     "author_role": "agent",
+     "author_id": "ST03",
+     "created_at": "2025-01-09T08:42:24",
+     "body": "Understood. And could you send me both invoice numbers as shown in Spendstone, plus the date each one arrived? Spendstone Support",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 10,
+     "author_role": "end-user",
+     "author_id": "U01964",
+     "created_at": "2025-01-09T22:52:54",
+     "body": "Both show invoice number 25-00318, invoice date 7 Jan. One arrived on 8 Jan by email, the other on 9 Jan through the portal. The file names were different.",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 11,
+     "author_role": "agent",
+     "author_id": "ST03",
+     "created_at": "2025-01-11T07:44:21",
+     "body": "Thank you, that's everything I need. It looks like the duplicate check didn't recognise the match, so I've escalated it to our engineering team in Jira. Spendstone Support",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 12,
+     "author_role": "end-user",
+     "author_id": "U01964",
+     "created_at": "2025-01-11T23:51:48",
+     "body": "ok, and what do we do in the meantime? we have to get the money back from the supplier anyway",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 13,
+     "author_role": "agent",
+     "author_id": "ST03",
+     "created_at": "2025-01-13T06:10:00",
+     "body": "Engineering has confirmed a bug: the duplicate check can miss an invoice that arrives through a different channel with a different file name. A fix is in progress. Until then, please compare new invoices from suppliers who use both email and the portal before releasing them, for example by sorting the invoice list by supplier and invoice number. For the double payment, please ask the supplier for a refund or a credit note. Spendstone Support",
+     "public": true,
+     "metadata": {}
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "external_id": "T00004",
+   "created_at": "2025-01-04T13:20:00",
+   "solved_at": "2025-01-04T15:38:00",
+   "status": "solved",
+   "via": {
+    "channel": "chat"
+   },
+   "requester_id": "U01803",
+   "organization_id": "CL074",
+   "assignee_id": "ST11",
+   "tags": [
+    "approval-stuck"
+   ],
+   "satisfaction_score": null,
+   "custom_fields": {
+    "requester_locale": "en",
+    "jira_issue_status": null,
+    "agent_work_minutes": 6
+   },
+   "metric_set": {
+    "reopens": 0
+   },
+   "comments": [
+    {
+     "id": 14,
+     "author_role": "end-user",
+     "author_id": "U01803",
+     "created_at": "2025-01-04T13:20:00",
+     "body": "hi, my request for new laptops has been sitting in approval for over a week. my manager is on holiday until end of january and nothing moves. what can I do?",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 15,
+     "author_role": "bot",
+     "author_id": "bot",
+     "created_at": "2025-01-04T13:20:07",
+     "body": "I'm sorry for the wait. Requests go to the approvers set for them, and you can see who is currently approving in the request's timeline. If nothing has happened for 2 working days, you can click Send reminder. I can't help further with an approver who is away, so a colleague from support will take over.",
+     "public": true,
+     "metadata": {
+      "help_article_id": "C015"
+     }
+    },
+    {
+     "id": 16,
+     "author_role": "agent",
+     "author_id": "ST11",
+     "created_at": "2025-01-04T13:53:19",
+     "body": "Hello, thanks for waiting! When an approver is away, there are two options. Approvers can set a substitute under Profile > Out of office, and pending approvals then go to that person. As your manager is already on holiday, the quicker route is your finance admin: they can open your request and click Reassign to send it to another approver. Spendstone Support",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 17,
+     "author_role": "end-user",
+     "author_id": "U01803",
+     "created_at": "2025-01-04T14:27:13",
+     "body": "Ah great, didn't know that. I'll ask our finance team to reassign it. Thanks, Laura Lehmann",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 18,
+     "author_role": "agent",
+     "author_id": "ST11",
+     "created_at": "2025-01-04T15:38:00",
+     "body": "You're welcome! It may be worth suggesting to your team that approvers set a substitute before their holidays, so this doesn't happen again. Spendstone Support",
+     "public": true,
+     "metadata": {}
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "external_id": "T00006",
+   "created_at": "2025-01-06T07:26:00",
+   "solved_at": "2025-01-08T14:17:00",
+   "status": "solved",
+   "via": {
+    "channel": "chat"
+   },
+   "requester_id": "U00100",
+   "organization_id": "CL005",
+   "assignee_id": "ST01",
+   "tags": [],
+   "satisfaction_score": null,
+   "custom_fields": {
+    "requester_locale": "en",
+    "jira_issue_status": null,
+    "agent_work_minutes": 37
+   },
+   "metric_set": {
+    "reopens": 1
+   },
+   "comments": [
+    {
+     "id": 19,
+     "author_role": "end-user",
+     "author_id": "U00100",
+     "created_at": "2025-01-06T07:26:00",
+     "body": "Hello, an invoice from our freight forwarder is blocked with 'Price difference'. The price is higher than the PO but we agreed the diesel surcharge with them by phone. How do I get it paid?",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 20,
+     "author_role": "bot",
+     "author_id": "bot",
+     "created_at": "2025-01-06T07:27:27",
+     "body": "Hello! An invoice is blocked when the invoice price is higher than the order price plus your tolerance. By default, up to 2% per line (at most €100 per line) is accepted. For a price difference, you can ask the supplier for a credit note, or release the invoice with a reason.",
+     "public": true,
+     "metadata": {
+      "help_article_id": "C003"
+     }
+    },
+    {
+     "id": 21,
+     "author_role": "end-user",
+     "author_id": "U00100",
+     "created_at": "2025-01-06T17:09:43",
+     "body": "Release where? I only see 'Correct data', no release button",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 22,
+     "author_role": "bot",
+     "author_id": "bot",
+     "created_at": "2025-01-06T17:11:10",
+     "body": "Thanks for checking. Whether you can release blocked invoices depends on your permissions, so a colleague from support will take over to look at this with you.",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 23,
+     "author_role": "agent",
+     "author_id": "ST01",
+     "created_at": "2025-01-07T03:56:13",
+     "body": "Hello, I've had a look. Blocked invoices can't be released manually in Spendstone. The way to clear a price difference is a credit note from the supplier for the surcharge; once it's uploaded, matching runs again. Spendstone Support",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 24,
+     "author_role": "end-user",
+     "author_id": "U00100",
+     "created_at": "2025-01-07T15:33:30",
+     "body": "We asked the forwarder, they refuse a credit note because the surcharge was agreed. The invoice is due on Friday. And your chat assistant said it CAN be released??",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 25,
+     "author_role": "agent",
+     "author_id": "ST01",
+     "created_at": "2025-01-08T01:32:39",
+     "body": "Apologies, my earlier answer was wrong. Blocked invoices can be released with a reason by anyone with the permission 'Release blocked invoices', usually AP clerks. As you don't see the Release button, that permission is missing for you. Your finance admin can add it under Settings > Users > [user] > Roles and scope. Then open the invoice, click Release and enter the reason, for example the agreed diesel surcharge. Spendstone Support",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 26,
+     "author_role": "end-user",
+     "author_id": "U00100",
+     "created_at": "2025-01-08T14:17:00",
+     "body": "ok our admin added it and I could release it. would have been nice to know that two days ago. thanks",
+     "public": true,
+     "metadata": {}
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "external_id": "T00008",
+   "created_at": "2025-01-07T07:34:00",
+   "solved_at": "2025-01-09T09:31:00",
+   "status": "solved",
+   "via": {
+    "channel": "email"
+   },
+   "requester_id": "U00975",
+   "organization_id": "CL039",
+   "assignee_id": "ST08",
+   "tags": [
+    "billing"
+   ],
+   "satisfaction_score": null,
+   "custom_fields": {
+    "requester_locale": "en",
+    "jira_issue_status": null,
+    "agent_work_minutes": 12
+   },
+   "metric_set": {
+    "reopens": 0
+   },
+   "comments": [
+    {
+     "id": 27,
+     "author_role": "end-user",
+     "author_id": "U00975",
+     "created_at": "2025-01-07T07:34:00",
+     "body": "Hello, I think there is an error in your system: the renewal notice we received for our Spendstone subscription shows a higher price from March. Can you check whether this is a bug? We would also like to understand our options before the renewal.",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 28,
+     "author_role": "agent",
+     "author_id": "ST08",
+     "created_at": "2025-01-08T02:46:06",
+     "body": "Hello, thank you for your message. The renewal notice isn't an error: prices are set in your agreement, and the notice shows the terms for the next contract period. Questions about renewals, prices and contract changes are handled by your customer success manager, who can go through your options with you. I've forwarded your email to them, and they will contact you this week. Spendstone Support",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 29,
+     "author_role": "end-user",
+     "author_id": "U00975",
+     "created_at": "2025-01-08T13:01:44",
+     "body": "Thanks. Could they also tell us whether we can reduce the number of seats at renewal? We have fewer approvers now.",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 30,
+     "author_role": "agent",
+     "author_id": "ST08",
+     "created_at": "2025-01-09T09:31:00",
+     "body": "Yes, that's exactly the kind of question they can answer. I've added it to the handover, so they will come prepared with options for your seat count. Spendstone Support",
+     "public": true,
+     "metadata": {}
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "external_id": "T00013",
+   "created_at": "2025-01-09T07:26:00",
+   "solved_at": "2025-01-19T12:39:00",
+   "status": "solved",
+   "via": {
+    "channel": "chat"
+   },
+   "requester_id": "U01684",
+   "organization_id": "CL069",
+   "assignee_id": "ST02",
+   "tags": [
+    "bug"
+   ],
+   "satisfaction_score": 5,
+   "custom_fields": {
+    "requester_locale": "en",
+    "jira_issue_status": "works_as_designed",
+    "agent_work_minutes": 35
+   },
+   "metric_set": {
+    "reopens": 0
+   },
+   "comments": [
+    {
+     "id": 31,
+     "author_role": "end-user",
+     "author_id": "U01684",
+     "created_at": "2025-01-09T07:26:00",
+     "body": "Invoice 2024-1187 blocked AGAIN!! difference is like 40 euros on 1.900. this is clearly a system error, it happens all the time since december",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 32,
+     "author_role": "bot",
+     "author_id": "bot",
+     "created_at": "2025-01-09T07:30:53",
+     "body": "I'm sorry about this. Invoices are blocked in matching when they differ from the order by more than your company's tolerances, for example a price difference above 2% per line (at most €100 per line). Which block reason is shown on the invoice?",
+     "public": true,
+     "metadata": {
+      "help_article_id": "C003"
+     }
+    },
+    {
+     "id": 33,
+     "author_role": "end-user",
+     "author_id": "U01684",
+     "created_at": "2025-01-10T19:24:42",
+     "body": "it says price difference. but 40 euros is nothing, the system is wrong",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 34,
+     "author_role": "bot",
+     "author_id": "bot",
+     "created_at": "2025-01-10T19:29:35",
+     "body": "Thanks. A price difference block means the invoice price is above the order price plus your tolerance. As you think the check isn't working correctly, a colleague from support will take over to look into it.",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 35,
+     "author_role": "agent",
+     "author_id": "ST02",
+     "created_at": "2025-01-12T02:40:13",
+     "body": "Hello, thanks for the details. This does look unusual, so I've passed it to our engineering team in Jira to check the matching. I'll get back to you as soon as I hear from them. Spendstone Support",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 36,
+     "author_role": "end-user",
+     "author_id": "U01684",
+     "created_at": "2025-01-13T20:39:19",
+     "body": "ok please hurry, month-end closing is next week",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 37,
+     "author_role": "agent",
+     "author_id": "ST02",
+     "created_at": "2025-01-15T09:30:29",
+     "body": "Update from engineering: the matching works as designed. One line on the invoice has a price difference of 4.8%, which is above the 2% tolerance per line, so the block is correct. Even a small total can exceed the tolerance on a single line. Spendstone Support",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 38,
+     "author_role": "end-user",
+     "author_id": "U01684",
+     "created_at": "2025-01-16T12:17:36",
+     "body": "so what am I supposed to do now?",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 39,
+     "author_role": "agent",
+     "author_id": "ST02",
+     "created_at": "2025-01-18T12:43:40",
+     "body": "You have two options: ask the supplier for a credit note for the difference, or, if the higher price is fine for you, click Release on the invoice and enter a reason. If blocks like this happen often, your finance admin can review the tolerances under Settings > Matching > Tolerances. Spendstone Support",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 40,
+     "author_role": "end-user",
+     "author_id": "U01684",
+     "created_at": "2025-01-19T12:38:59",
+     "body": "ok released it. thanks",
+     "public": true,
+     "metadata": {}
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "external_id": "T00019",
+   "created_at": "2025-01-15T16:02:00",
+   "solved_at": "2025-01-26T14:13:00",
+   "status": "solved",
+   "via": {
+    "channel": "email"
+   },
+   "requester_id": "U01105",
+   "organization_id": "CL045",
+   "assignee_id": "ST01",
+   "tags": [
+    "matching-block",
+    "urgent"
+   ],
+   "satisfaction_score": 3,
+   "custom_fields": {
+    "requester_locale": "en",
+    "jira_issue_status": "bug_confirmed",
+    "agent_work_minutes": 46
+   },
+   "metric_set": {
+    "reopens": 1
+   },
+   "comments": [
+    {
+     "id": 41,
+     "author_role": "end-user",
+     "author_id": "U01105",
+     "created_at": "2025-01-15T16:02:00",
+     "body": "Hello support, invoice 88412 from our gravel supplier is blocked with 'Price difference' although every line is within 1%. Our tolerance is the standard 2% per line. Also, unrelated: the export in Reports takes very long to load since yesterday. Kind regards, AP team",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 42,
+     "author_role": "agent",
+     "author_id": "ST01",
+     "created_at": "2025-01-16T15:02:00",
+     "body": "Hello, thank you for your email. Could you tell me which legal entity the invoice belongs to? Spendstone Support",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 43,
+     "author_role": "end-user",
+     "author_id": "U01105",
+     "created_at": "2025-01-17T08:51:47",
+     "body": "Our German entity. Is that relevant? The lines are all within tolerance.",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 44,
+     "author_role": "agent",
+     "author_id": "ST01",
+     "created_at": "2025-01-18T19:53:27",
+     "body": "Thanks. Could you also send me a screenshot of the block reason? Spendstone Support",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 45,
+     "author_role": "end-user",
+     "author_id": "U01105",
+     "created_at": "2025-01-20T04:35:16",
+     "body": "Screenshot attached. It just says price difference. The total difference is 1.6%, but on a 9.400 EUR invoice that's over 100 EUR. Is that the problem?",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 46,
+     "author_role": "agent",
+     "author_id": "ST01",
+     "created_at": "2025-01-21T07:59:17",
+     "body": "Thank you, that helps. Each line should be checked against 2% per line, at most €100 per line, so this block shouldn't happen. I've escalated it to engineering in Jira. As a workaround, you can release the invoice with a reason. Regarding Reports, please try clearing your browser cache; that usually helps. Spendstone Support",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 47,
+     "author_role": "end-user",
+     "author_id": "U01105",
+     "created_at": "2025-01-23T09:56:31",
+     "body": "Released it, thanks. But today two more invoices from the same supplier are blocked the same way.",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 48,
+     "author_role": "agent",
+     "author_id": "ST01",
+     "created_at": "2025-01-24T18:48:42",
+     "body": "Sorry about that. Engineering has confirmed a bug: on some invoices the price tolerance is applied to the invoice total instead of to each line, so larger invoices get blocked although each line is within tolerance. A fix is planned. Until then, please release affected invoices with a reason. Spendstone Support",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 49,
+     "author_role": "end-user",
+     "author_id": "U01105",
+     "created_at": "2025-01-25T13:32:17",
+     "body": "OK. Can you let us know when the fix is live? We get many invoices from them.",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 50,
+     "author_role": "agent",
+     "author_id": "ST01",
+     "created_at": "2025-01-26T14:12:59",
+     "body": "Yes, I've linked your ticket to the Jira issue, so you'll get a message as soon as the fix is released. Spendstone Support",
+     "public": true,
+     "metadata": {}
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "external_id": "T00028",
+   "created_at": "2025-01-17T16:54:00",
+   "solved_at": "2025-01-17T22:43:00",
+   "status": "solved",
+   "via": {
+    "channel": "chat"
+   },
+   "requester_id": "U00146",
+   "organization_id": "CL007",
+   "assignee_id": "ST03",
+   "tags": [
+    "e-invoice"
+   ],
+   "satisfaction_score": null,
+   "custom_fields": {
+    "requester_locale": "de",
+    "jira_issue_status": null,
+    "agent_work_minutes": 10
+   },
+   "metric_set": {
+    "reopens": 0
+   },
+   "comments": [
+    {
+     "id": 51,
+     "author_role": "end-user",
+     "author_id": "U00146",
+     "created_at": "2025-01-17T16:54:00",
+     "body": "Hallo, bei uns funktioniert das mit den Rechnungen schon wieder nicht. Bitte dringend um Hilfe!!",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 52,
+     "author_role": "bot",
+     "author_id": "bot",
+     "created_at": "2025-01-17T16:54:10",
+     "body": "Das tut mir leid. Damit Ihnen geholfen werden kann, braucht es mehr Details, zum Beispiel um welche Rechnung es geht und welche Meldung Sie sehen. Ich übergebe an eine Kollegin oder einen Kollegen aus dem Support.",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 53,
+     "author_role": "agent",
+     "author_id": "ST03",
+     "created_at": "2025-01-17T18:57:18",
+     "body": "Hallo, hier ist der Spendstone Support. Damit wir Ihnen helfen können: Um welche Rechnungen geht es, und was genau passiert? Wird eine Meldung oder ein Label angezeigt? Ein Screenshot hilft uns sehr. Spendstone Support",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 54,
+     "author_role": "end-user",
+     "author_id": "U00146",
+     "created_at": "2025-01-17T20:05:28",
+     "body": "Es sind wieder zwei Rechnungen, die hängen. Ich kann die nicht weitergeben. Das war seit Anfang Jänner schon öfter so.",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 55,
+     "author_role": "agent",
+     "author_id": "ST03",
+     "created_at": "2025-01-17T21:43:02",
+     "body": "Danke. Damit wir das prüfen können, bräuchten wir die Rechnungsnummern oder den Namen des Lieferanten und den Status, der bei den Rechnungen angezeigt wird. Sobald wir diese Angaben haben, schauen wir uns das gerne sofort an. Spendstone Support",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 56,
+     "author_role": "end-user",
+     "author_id": "U00146",
+     "created_at": "2025-01-17T22:43:00",
+     "body": "Ok ich schau später nach",
+     "public": true,
+     "metadata": {}
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "external_id": "T00062",
+   "created_at": "2025-02-07T08:58:00",
+   "solved_at": "2025-02-07T09:12:00",
+   "status": "solved",
+   "via": {
+    "channel": "chat"
+   },
+   "requester_id": "U01261",
+   "organization_id": "CL051",
+   "assignee_id": null,
+   "tags": [],
+   "satisfaction_score": 4,
+   "custom_fields": {
+    "requester_locale": "de",
+    "jira_issue_status": null,
+    "agent_work_minutes": null
+   },
+   "metric_set": {
+    "reopens": 0
+   },
+   "comments": [
+    {
+     "id": 57,
+     "author_role": "end-user",
+     "author_id": "U01261",
+     "created_at": "2025-02-07T08:58:00",
+     "body": "Hallo, unser Steuerberater meckert seit Anfang des Monats, dass bei den Rechnungen von unserem Lieferanten aus den Niederlanden der Steuerschlüssel nicht stimmt. Ich vermute, der hat in DATEV was umgestellt? Bei uns im Mapping hab ich nichts geändert.",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 58,
+     "author_role": "bot",
+     "author_id": "bot",
+     "created_at": "2025-02-07T08:58:07",
+     "body": "Hallo! Bei Problemen mit Steuerschlüsseln im DATEV-Export lohnt sich ein Blick in die Zuordnung unter Einstellungen > Integrationen > DATEV > Zuordnung. Prüfen Sie dort, welcher Steuerschlüssel für den betreffenden Steuersatz hinterlegt ist, und korrigieren Sie ihn bei Bedarf. Danach können Sie die betroffenen Rechnungen markieren und erneut exportieren. Wenn Sie unsicher sind, welcher Schlüssel richtig ist, hilft Ihre Steuerberatung weiter.",
+     "public": true,
+     "metadata": {
+      "help_article_id": "C006"
+     }
+    },
+    {
+     "id": 59,
+     "author_role": "end-user",
+     "author_id": "U01261",
+     "created_at": "2025-02-07T09:11:59",
+     "body": "Ok, im Mapping steht eigentlich der richtige Schlüssel… komisch. Ich lass die paar Buchungen erstmal vom Steuerberater direkt in DATEV korrigieren, danke.",
+     "public": true,
+     "metadata": {}
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "external_id": "T00071",
+   "created_at": "2025-02-13T08:14:00",
+   "solved_at": "2025-02-13T08:31:00",
+   "status": "solved",
+   "via": {
+    "channel": "chat"
+   },
+   "requester_id": "U01613",
+   "organization_id": "CL067",
+   "assignee_id": null,
+   "tags": [
+    "bank-details"
+   ],
+   "satisfaction_score": 3,
+   "custom_fields": {
+    "requester_locale": "en",
+    "jira_issue_status": null,
+    "agent_work_minutes": null
+   },
+   "metric_set": {
+    "reopens": 0
+   },
+   "comments": [
+    {
+     "id": 60,
+     "author_role": "end-user",
+     "author_id": "U01613",
+     "created_at": "2025-02-13T08:14:00",
+     "body": "Hi, one of our suppliers changed their bank details in the portal and the change is pending verification. They also sent us an email with the new account DE81 9991 3771 0580 2192 46. Can I just confirm the change based on that email? Calling them takes ages.",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 61,
+     "author_role": "bot",
+     "author_id": "bot",
+     "created_at": "2025-02-13T08:14:07",
+     "body": "Hi! Bank detail changes always need a second check by someone at your company before they apply. The usual way is to call the supplier on a phone number you already know, not one given in the change request. Please don't confirm a change based only on an email, even if it looks genuine: fake bank detail requests are a common type of payment fraud.",
+     "public": true,
+     "metadata": {
+      "help_article_id": "C009"
+     }
+    },
+    {
+     "id": 62,
+     "author_role": "end-user",
+     "author_id": "U01613",
+     "created_at": "2025-02-13T08:23:18",
+     "body": "ok but is that a Spendstone rule or our company's? our process doc only says 'verify'",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 63,
+     "author_role": "bot",
+     "author_id": "bot",
+     "created_at": "2025-02-13T08:23:26",
+     "body": "Spendstone requires a second person to confirm the change, but how you verify it is up to your company's own controls. If you're unsure what your rule requires, please check with your finance or compliance team. You'll find all pending changes under Suppliers > Pending changes.",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 64,
+     "author_role": "end-user",
+     "author_id": "U01613",
+     "created_at": "2025-02-13T08:30:59",
+     "body": "makes sense, I'll check with our head of finance. thanks",
+     "public": true,
+     "metadata": {}
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "external_id": "T00375",
+   "created_at": "2025-06-05T14:05:00",
+   "solved_at": "2025-06-05T14:22:00",
+   "status": "solved",
+   "via": {
+    "channel": "chat"
+   },
+   "requester_id": "U00635",
+   "organization_id": "CL028",
+   "assignee_id": null,
+   "tags": [
+    "approval-rules"
+   ],
+   "satisfaction_score": 1,
+   "custom_fields": {
+    "requester_locale": "en",
+    "jira_issue_status": null,
+    "agent_work_minutes": null
+   },
+   "metric_set": {
+    "reopens": 0
+   },
+   "comments": [
+    {
+     "id": 65,
+     "author_role": "end-user",
+     "author_id": "U00635",
+     "created_at": "2025-06-05T14:05:00",
+     "body": "Hi, I created a new approval rule for IT hardware over 10k going to our CIO, but requests still go to the department heads. What am I doing wrong?",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 66,
+     "author_role": "bot",
+     "author_id": "bot",
+     "created_at": "2025-06-05T14:05:07",
+     "body": "Hello! To make sure new items are processed correctly, upload them under Invoices > Upload, one invoice per file, as PDF, JPG or PNG. After upload, Spendstone reads the invoice within 1–2 minutes and it appears with the status In review.",
+     "public": true,
+     "metadata": {
+      "help_article_id": "C017"
+     }
+    },
+    {
+     "id": 67,
+     "author_role": "end-user",
+     "author_id": "U00635",
+     "created_at": "2025-06-05T14:11:21",
+     "body": "That's about invoices. I mean purchase requests and approval rules in the new editor.",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 68,
+     "author_role": "bot",
+     "author_id": "bot",
+     "created_at": "2025-06-05T14:11:29",
+     "body": "I'm sorry for the confusion. Please make sure each item is uploaded as a separate file of up to 20 MB, and check the list under Invoices to see its status.",
+     "public": true,
+     "metadata": {}
+    },
+    {
+     "id": 69,
+     "author_role": "end-user",
+     "author_id": "U00635",
+     "created_at": "2025-06-05T14:22:00",
+     "body": "This isn't helping. I'll try to figure it out myself.",
+     "public": true,
+     "metadata": {}
+    }
+   ]
+  }
+ ]
+}

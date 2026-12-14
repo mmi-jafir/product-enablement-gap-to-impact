@@ -1,0 +1,11 @@
+ticket_id,theme_id,cause,best_guess_if_unclear,handling,is_tricky,tricky_type,tag_status,has_fake_pii,pii_type,planted_findings
+T00001,TH13,code,,too_many_back_and_forths,False,,correct,False,,
+T00004,TH04,coach_users,,bot_couldnt_answer,False,,correct,True,name,F2
+T00006,TH03,coach_users,,wrong_answer_agent,False,,missing,False,,F8
+T00008,TH12,other,,handled_well,True,misleading_wording,correct,False,,
+T00013,TH03,coach_users,,unnecessary_escalation,False,,wrong,False,,F7;F8
+T00019,TH03,code,,too_many_back_and_forths,True,two_problems,correct,False,,
+T00028,TH13,unclear,code,handled_well,False,,wrong,False,,F8
+T00062,TH07,code,,handled_well,True,misleading_wording,missing,False,,
+T00071,TH10,other,,handled_well,False,,correct,True,iban,
+T00375,TH05,coach_users,,wrong_answer_bot,False,,correct,False,,F1
