@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy>=1.26
+python-dotenv>=1.0
+anthropic
+tabulate>=0.9
+jupyter
+openpyxl>=3.1
+reportlab>=4.0
+duckdb>=1.0
+# optional, for the deck screenshots: playwright
