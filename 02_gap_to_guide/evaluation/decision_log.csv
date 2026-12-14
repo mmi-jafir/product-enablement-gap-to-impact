@@ -1,0 +1,3 @@
+date,brief,content_id,outputs,languages,revision_rounds,script_check,ai_check,needs_input_markers,needs_input_answered,decision,edits_at_approval,reason,review_minutes
+2026-12-09,EB-3 v1.1,C026,article;bot_answer,en;de,0,pass,pass,1,1,approved_with_edit,2,"Marker answered: substitute needs the Approver role for the same cost centres; no other changes",
+2026-12-09,EB-1 v1.1,C027;C028;C029,article;bot_answer;agent_quiz;training,en;de,2,pass,pass,1,1,approved_with_edit,1,"Marker answered: permission can be given on its own. Round 1: quiz key format (script). Round 2: 5 overstated claims (AI check). Observation: German Freigabe/freigeben has two meanings",
