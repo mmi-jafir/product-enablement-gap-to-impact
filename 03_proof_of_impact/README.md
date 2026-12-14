@@ -76,8 +76,4 @@ All in a few seconds, no API key needed. The reminder workflow is set up as desc
 
 Built with AI assistance (Claude). Spendstone and all its data are fictional.
 
-## Next steps
 
-1. Build the Impact page in Power BI Desktop and add a screenshot of the real report here.
-2. Teaching video (2 minutes).
-3. With real data, the same method would answer the open question: does the matching training work? That needs two more quarters, or every new hire's first 50 tickets.
