@@ -6,7 +6,7 @@ One report with two pages. **Diagnose** (Module 1) answers why customers needed 
 
 *Above: the **HTML preview of the Power BI report**, clickable, with slicers, cross-filtering and tooltips. Open [`html_preview/index.html`]([html_preview/index.html](https://mmi-jafir.github.io/product-enablement-gap-to-impact/dashboard/html_preview/)) in a browser and switch pages with the tabs at the bottom. Screenshots of the real `.pbix` are added in `screenshots/` once it's built.*
 
-[![HTML preview of the Impact page](screenshots/html_preview_impact.png)]([html_preview/index.html](https://mmi-jafir.github.io/product-enablement-gap-to-impact/dashboard/html_preview/))
+[![HTML preview of the Impact page](screenshots/html_preview_impact.png)]([[html_preview/index.html](https://mmi-jafir.github.io/product-enablement-gap-to-impact/dashboard/html_preview/)])
 
 | File | What it is |
 |---|---|
