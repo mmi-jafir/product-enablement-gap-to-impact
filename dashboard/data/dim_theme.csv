@@ -1,0 +1,16 @@
+theme_id,theme_name,module,theme_short,has_help_article,impact_group,impact_label,ticket_target,bot_target
+TH01,E-invoice (XRechnung/ZUGFeRD) is rejected,Invoice Capture,E-invoice rejected,True,excluded,Excluded,,
+TH02,"Invoice data read wrongly (amount, VAT, date)",Invoice Capture,Invoice data read wrongly,True,control,Untouched themes,,
+TH03,Invoice blocked in matching,Invoice Matching,Invoice blocked in matching,True,fixed,Blocked invoices,-0.25,0.45
+TH04,"Approval stuck, approver is away",Approval Workflows,"Approval stuck, approver away",False,fixed,Approver away,-0.4,0.6
+TH05,New approval rules editor is confusing,Approval Workflows,Approval rules editor confusing,True,excluded,Excluded,,
+TH06,Request goes to the wrong approver,Approval Workflows,Request to wrong approver,True,control,Untouched themes,,
+TH07,Booking export to DATEV is rejected,Accounting Integrations,DATEV export rejected,True,control,Untouched themes,,
+TH08,SAP connector sync errors,Accounting Integrations,SAP connector errors,True,excluded,Excluded,,
+TH09,Supplier can't log in to the portal,Supplier Portal,Supplier can't log in,True,control,Untouched themes,,
+TH10,Supplier's bank details change is on hold,Supplier Portal,Bank details change on hold,True,control,Untouched themes,,
+TH11,How to create a request for something not in the catalogue,Purchase Requests,Non-catalogue request,True,control,Untouched themes,,
+TH12,"Licence, user seat or billing questions",,Licence and billing,False,control,Untouched themes,,
+TH13,"Duplicate invoice not detected, or wrongly flagged",Invoice Capture,Duplicate invoice issues,True,control,Untouched themes,,
+TH14,User can't see or approve invoices they should have access to,Approval Workflows,Can't see or approve invoices,True,control,Untouched themes,,
+TH15,Supplier asks when they will be paid,Supplier Portal,Supplier asks when paid,False,control,Untouched themes,,

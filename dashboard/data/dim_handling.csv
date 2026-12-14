@@ -1,0 +1,7 @@
+handling,handling_label,severity_order
+wrong_answer_agent,Wrong answer by support agent,1
+wrong_answer_bot,Wrong answer by bot,2
+unnecessary_escalation,Unnecessary escalation,3
+bot_couldnt_answer,Bot couldn't answer,4
+too_many_back_and_forths,Too many back-and-forths,5
+handled_well,Handled well,6

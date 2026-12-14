@@ -1,0 +1,6 @@
+cause,cause_label,owner,sort_order
+code,Code,Product,1
+coach_users,Coach users,Enablement,2
+coach_team,Coach team,Enablement,3
+other,Other,Other,4
+unclear,Unclear,Other,5

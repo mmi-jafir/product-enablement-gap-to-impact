@@ -1,0 +1,121 @@
+client_id,client_name,industry,country,employees,accounting_system,contract_value_eur,go_live_date,size_band,onboarded_by_first_year_consultant
+CL001,Eldis Fahrzeugteile GmbH & Co. KG,Automotive supply,DE,740,Dynamics,75200,2020-08-28,500-999,True
+CL002,Tarnella Handel AG,Wholesale,CH,360,SAP,48200,2020-09-28,Under 500,True
+CL003,Cororia Logistik GmbH & Co. KG,Logistics,DE,1080,DATEV,77900,2021-03-03,"1,000+",False
+CL004,Lunor Verpackung AG,Packaging,DE,400,DATEV,44600,2021-04-15,Under 500,False
+CL005,Pelara Logistik GmbH,Logistics,AT,720,DATEV,73500,2021-04-26,500-999,False
+CL006,Ilmara Kunststofftechnik GmbH,Plastics,AT,360,DATEV,45600,2021-06-11,Under 500,False
+CL007,Peloria Fahrzeugteile AG,Automotive supply,AT,800,SAP,82500,2021-07-06,500-999,False
+CL008,Zanium Verpackung GmbH & Co. KG,Packaging,DE,550,DATEV,49400,2021-07-19,500-999,False
+CL009,Zanoria Medizintechnik AG,Medical technology,DE,590,Dynamics,56000,2021-10-13,500-999,False
+CL010,Solor Lebensmittel GmbH,Food production,AT,1680,DATEV,128200,2021-10-25,"1,000+",False
+CL011,Lunella Handel GmbH & Co. KG,Wholesale,DE,620,DATEV,57800,2021-12-15,500-999,False
+CL012,Jorova Fahrzeugteile AG,Automotive supply,CH,750,DATEV,77200,2022-01-04,500-999,False
+CL013,Mavova Elektrotechnik AG,Electrical engineering,CH,530,SAP,54800,2022-01-11,500-999,False
+CL014,Halara Maschinenbau GmbH,Mechanical engineering,DE,1130,DATEV,88500,2022-02-02,"1,000+",False
+CL015,Mavon Verpackung GmbH & Co. KG,Packaging,DE,710,DATEV,62800,2022-02-07,500-999,False
+CL016,Ilment Maschinenbau AG,Mechanical engineering,CH,290,SAP,42800,2022-02-22,Under 500,False
+CL017,Wimella Handel AG,Wholesale,CH,850,DATEV,64000,2022-03-10,500-999,False
+CL018,Kellella Lebensmittel GmbH,Food production,AT,480,SAP,50800,2022-05-04,Under 500,False
+CL019,Halano Medizintechnik AG,Medical technology,CH,830,SAP,79500,2022-06-17,500-999,False
+CL020,Ilmella Kunststofftechnik GmbH,Plastics,DE,610,SAP,53100,2022-07-06,500-999,False
+CL021,Ardara Logistik GmbH,Logistics,AT,620,Dynamics,55300,2022-09-07,500-999,False
+CL022,Ostium Lebensmittel GmbH,Food production,DE,350,Dynamics,42700,2022-09-26,Under 500,False
+CL023,Wimoria Kunststofftechnik GmbH,Plastics,DE,530,SAP,50400,2022-10-26,500-999,False
+CL024,Ostano Logistik GmbH,Logistics,AT,440,Dynamics,49300,2022-10-31,Under 500,False
+CL025,Eldett Fahrzeugteile GmbH & Co. KG,Automotive supply,DE,2000,SAP,133200,2022-10-31,"1,000+",False
+CL026,Lunon Handel AG,Wholesale,CH,250,DATEV,46800,2022-11-30,Under 500,False
+CL027,Quenella Logistik GmbH,Logistics,DE,250,SAP,43900,2022-12-06,Under 500,False
+CL028,Ravor Fahrzeugteile AG,Automotive supply,DE,1330,DATEV,90600,2022-12-12,"1,000+",False
+CL029,Halor Medizintechnik GmbH,Medical technology,DE,2000,SAP,155900,2023-01-09,"1,000+",False
+CL030,Pelon Maschinenbau GmbH & Co. KG,Mechanical engineering,DE,380,DATEV,55200,2023-01-16,Under 500,False
+CL031,Velett Medizintechnik GmbH & Co. KG,Medical technology,DE,760,Dynamics,78500,2023-01-17,500-999,False
+CL032,Ostella Logistik GmbH,Logistics,AT,340,DATEV,46100,2023-01-25,Under 500,False
+CL033,Lunoria Maschinenbau AG,Mechanical engineering,DE,570,SAP,50400,2023-02-16,500-999,False
+CL034,Velent Logistik GmbH,Logistics,CH,1540,DATEV,99400,2023-02-22,"1,000+",False
+CL035,Halett Verpackung AG,Packaging,DE,680,Dynamics,65000,2023-04-17,500-999,False
+CL036,Pelova Lebensmittel GmbH & Co. KG,Food production,DE,350,DATEV,49100,2023-04-19,Under 500,False
+CL037,Quenis Handel AG,Wholesale,CH,2000,DATEV,152000,2023-05-08,"1,000+",False
+CL038,Belix Elektrotechnik AG,Electrical engineering,CH,1250,DATEV,84800,2023-06-05,"1,000+",False
+CL039,Tarnoria Baustoffe GmbH,Building materials,DE,1680,DATEV,103800,2023-06-20,"1,000+",False
+CL040,Bravoria Verpackung GmbH,Packaging,DE,500,DATEV,62000,2023-06-30,500-999,False
+CL041,Wimara Lebensmittel GmbH,Food production,AT,670,Dynamics,55600,2023-07-04,500-999,False
+CL042,Wimis Maschinenbau GmbH,Mechanical engineering,DE,200,Dynamics,41700,2023-07-05,Under 500,False
+CL043,Beloria Verpackung GmbH,Packaging,DE,470,DATEV,52300,2023-07-17,Under 500,False
+CL044,Goris Medizintechnik GmbH,Medical technology,DE,540,SAP,57500,2023-07-18,500-999,False
+CL045,Eldano Baustoffe GmbH,Building materials,DE,1820,DATEV,113500,2023-07-28,"1,000+",False
+CL046,Gorella Verpackung GmbH,Packaging,DE,770,Dynamics,75900,2023-08-07,500-999,False
+CL047,Mavent Medizintechnik GmbH,Medical technology,DE,840,DATEV,73100,2023-08-11,500-999,False
+CL048,Bravova Medizintechnik GmbH,Medical technology,DE,530,SAP,61500,2023-08-29,500-999,False
+CL049,Eldent Medizintechnik GmbH,Medical technology,DE,360,SAP,51800,2023-09-11,Under 500,False
+CL050,Ravium Maschinenbau GmbH,Mechanical engineering,CH,650,Dynamics,56100,2023-09-18,500-999,False
+CL051,Ilmon Verpackung AG,Packaging,DE,360,DATEV,49300,2023-10-23,Under 500,False
+CL052,Fennix Fahrzeugteile GmbH,Automotive supply,DE,750,DATEV,72300,2023-10-23,500-999,False
+CL053,Mavix Kunststofftechnik GmbH & Co. KG,Plastics,DE,780,Dynamics,81000,2023-11-07,500-999,False
+CL054,Gorett Baustoffe AG,Building materials,DE,740,DATEV,70500,2023-12-05,500-999,False
+CL055,Corara Kunststofftechnik GmbH,Plastics,AT,710,Dynamics,72900,2023-12-18,500-999,False
+CL056,Ravova Fahrzeugteile GmbH & Co. KG,Automotive supply,DE,560,DATEV,57700,2023-12-21,500-999,False
+CL057,Kellix Logistik GmbH,Logistics,AT,1460,DATEV,99700,2024-01-01,"1,000+",False
+CL058,Nevix Verpackung GmbH,Packaging,CH,200,DATEV,42700,2024-01-22,Under 500,False
+CL059,Kelloria Lebensmittel AG,Food production,DE,600,DATEV,62400,2024-02-09,500-999,False
+CL060,Wimium Handel GmbH,Wholesale,AT,310,DATEV,47200,2024-02-28,Under 500,False
+CL061,Zanix Elektrotechnik GmbH,Electrical engineering,AT,410,DATEV,44500,2024-04-01,Under 500,False
+CL062,Ilmis Handel GmbH,Wholesale,DE,320,SAP,48400,2024-04-08,Under 500,False
+CL063,Zanor Logistik GmbH,Logistics,DE,430,DATEV,53900,2024-04-18,Under 500,False
+CL064,Jorett Maschinenbau GmbH & Co. KG,Mechanical engineering,DE,570,DATEV,51200,2024-04-26,500-999,False
+CL065,Ilmor Verpackung AG,Packaging,CH,280,Dynamics,39200,2024-05-01,Under 500,False
+CL066,Ostix Baustoffe GmbH,Building materials,DE,830,DATEV,76500,2024-05-06,500-999,False
+CL067,Eldor Logistik GmbH & Co. KG,Logistics,DE,1260,Dynamics,102200,2024-06-03,"1,000+",False
+CL068,Fennella Medizintechnik GmbH,Medical technology,DE,1790,DATEV,143000,2024-06-27,"1,000+",False
+CL069,Belella Elektrotechnik GmbH,Electrical engineering,AT,450,SAP,58700,2024-07-08,Under 500,False
+CL070,Mavella Verpackung AG,Packaging,DE,790,Dynamics,80200,2024-07-08,500-999,False
+CL071,Tarnix Logistik GmbH,Logistics,AT,440,SAP,59600,2024-07-09,Under 500,False
+CL072,Joron Verpackung AG,Packaging,AT,490,Dynamics,51600,2024-07-11,Under 500,False
+CL073,Velon Maschinenbau GmbH,Mechanical engineering,AT,780,SAP,77900,2024-07-15,500-999,False
+CL074,Wimett Elektrotechnik GmbH,Electrical engineering,DE,570,DATEV,61000,2024-07-15,500-999,False
+CL075,Zanent Baustoffe GmbH & Co. KG,Building materials,DE,540,SAP,63500,2024-07-19,500-999,False
+CL076,Ostoria Logistik AG,Logistics,AT,1050,Dynamics,76000,2024-07-22,"1,000+",False
+CL077,Tarnara Handel GmbH,Wholesale,DE,2000,DATEV,149700,2024-07-25,"1,000+",False
+CL078,Nevon Verpackung GmbH,Packaging,DE,550,SAP,50800,2024-08-22,500-999,False
+CL079,Zanella Maschinenbau GmbH,Mechanical engineering,DE,250,DATEV,38200,2024-09-10,Under 500,False
+CL080,Belor Elektrotechnik GmbH & Co. KG,Electrical engineering,DE,630,Dynamics,67000,2024-09-12,500-999,False
+CL081,Tarnett Medizintechnik GmbH,Medical technology,DE,290,DATEV,45700,2024-09-23,Under 500,False
+CL082,Jorella Fahrzeugteile GmbH,Automotive supply,DE,570,DATEV,52300,2024-10-28,500-999,False
+CL083,Fennor Medizintechnik GmbH,Medical technology,DE,670,DATEV,70100,2024-11-22,500-999,False
+CL084,Corella Maschinenbau GmbH & Co. KG,Mechanical engineering,DE,770,DATEV,78100,2024-11-25,500-999,False
+CL085,Quenano Lebensmittel GmbH,Food production,AT,1000,Dynamics,91500,2024-11-28,"1,000+",False
+CL086,Solella Elektrotechnik GmbH,Electrical engineering,DE,900,Dynamics,82800,2025-02-06,500-999,True
+CL087,Belova Kunststofftechnik GmbH,Plastics,AT,1690,DATEV,109800,2025-02-12,"1,000+",True
+CL088,Velella Logistik GmbH,Logistics,DE,1240,DATEV,89500,2025-02-19,"1,000+",True
+CL089,Solon Handel GmbH,Wholesale,DE,830,SAP,78100,2025-03-03,500-999,False
+CL090,Lunova Handel GmbH,Wholesale,AT,1700,Dynamics,139000,2025-03-17,"1,000+",False
+CL091,Goror Maschinenbau GmbH,Mechanical engineering,DE,830,SAP,75900,2025-03-18,500-999,False
+CL092,Darium Fahrzeugteile GmbH,Automotive supply,DE,1020,SAP,72700,2025-03-24,"1,000+",True
+CL093,Ravoria Maschinenbau GmbH & Co. KG,Mechanical engineering,DE,550,DATEV,60000,2025-04-04,500-999,True
+CL094,Pelium Fahrzeugteile GmbH,Automotive supply,DE,670,DATEV,55700,2025-04-18,500-999,False
+CL095,Gorium Handel GmbH,Wholesale,DE,440,SAP,57900,2025-04-21,Under 500,True
+CL096,Quenova Logistik AG,Logistics,CH,1120,DATEV,95100,2025-05-07,"1,000+",False
+CL097,Quenium Kunststofftechnik AG,Plastics,CH,340,SAP,41800,2025-05-12,Under 500,False
+CL098,Belano Logistik AG,Logistics,DE,1000,SAP,72700,2025-05-21,"1,000+",False
+CL099,Darix Elektrotechnik GmbH & Co. KG,Electrical engineering,DE,590,DATEV,54500,2025-05-27,500-999,False
+CL100,Bravara Maschinenbau GmbH,Mechanical engineering,CH,980,SAP,80700,2025-06-10,500-999,True
+CL101,Ravara Verpackung AG,Packaging,DE,1240,DATEV,109900,2025-06-11,"1,000+",True
+CL102,Tarnano Lebensmittel GmbH,Food production,DE,1770,DATEV,136000,2025-06-23,"1,000+",True
+CL103,Fennent Verpackung GmbH,Packaging,CH,970,DATEV,84500,2025-07-02,500-999,True
+CL104,Corova Lebensmittel GmbH,Food production,DE,270,DATEV,43400,2025-07-14,Under 500,True
+CL105,Wimon Logistik GmbH,Logistics,DE,630,SAP,55800,2025-07-21,500-999,True
+CL106,Darett Kunststofftechnik GmbH & Co. KG,Plastics,DE,340,DATEV,52600,2025-07-28,Under 500,False
+CL107,Pelano Elektrotechnik GmbH & Co. KG,Electrical engineering,DE,490,Dynamics,51400,2025-08-04,Under 500,False
+CL108,Corano Baustoffe AG,Building materials,DE,1490,DATEV,112500,2025-08-12,"1,000+",False
+CL109,Jorent Lebensmittel GmbH,Food production,DE,920,SAP,83100,2025-08-26,500-999,False
+CL110,Pelis Verpackung GmbH,Packaging,DE,440,SAP,54200,2025-09-01,Under 500,True
+CL111,Darova Elektrotechnik GmbH,Electrical engineering,DE,370,SAP,54400,2025-09-15,Under 500,False
+CL112,Tarnova Medizintechnik GmbH,Medical technology,CH,660,DATEV,57300,2025-09-22,500-999,True
+CL113,Bravix Verpackung AG,Packaging,DE,330,SAP,45900,2025-10-02,Under 500,True
+CL114,Soloria Verpackung GmbH,Packaging,DE,450,Dynamics,51000,2025-10-09,Under 500,False
+CL115,Tarnon Kunststofftechnik GmbH,Plastics,DE,770,DATEV,69600,2025-10-20,500-999,False
+CL116,Fennium Maschinenbau GmbH & Co. KG,Mechanical engineering,DE,1230,SAP,84600,2025-10-27,"1,000+",False
+CL117,Coris Elektrotechnik GmbH,Electrical engineering,AT,910,SAP,69300,2025-11-06,500-999,False
+CL118,Kellis Elektrotechnik GmbH,Electrical engineering,DE,200,SAP,36100,2025-11-14,Under 500,False
+CL119,Belent Logistik GmbH,Logistics,DE,770,DATEV,66000,2025-11-20,500-999,True
+CL120,Daror Baustoffe GmbH,Building materials,DE,680,DATEV,63800,2025-11-28,500-999,False

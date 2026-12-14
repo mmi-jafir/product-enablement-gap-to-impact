@@ -1,0 +1,2 @@
+agent_cost_per_hour,engineering_cost_per_hour,engineering_hours_per_escalation,bot_cost_per_conversation,churn_risk_after_bad_experience,low_satisfaction_max
+52,85,1.5,0.15,0.03,2
