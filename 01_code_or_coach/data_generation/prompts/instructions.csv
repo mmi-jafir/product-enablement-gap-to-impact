@@ -1,0 +1,19 @@
+kind,key,instruction
+structure,bot_only,In-app chat between the customer and the bot only. No support agent is involved.
+structure,bot_then_agent,"In-app chat. The bot answers first; in its last message it hands over to a support agent, who then continues the chat."
+structure,agent_only,"An email to support, answered by email. No bot is involved."
+handling,handled_well,"The problem is handled well: whoever answers gives a correct, complete answer without unnecessary steps. If the bot hands over, it's because the case needs a person (for example, checking the customer's settings), not because it lacks knowledge."
+handling,bot_couldnt_answer,"This is a general how-to question that help content should cover, but the bot can't answer it: it gives a vague, general reply or says it can't help with this, then hands over. The support agent then gives the correct answer."
+handling,wrong_answer_agent,"The support agent's first answer is wrong or incomplete in a way an inexperienced agent might get it wrong: it contradicts how the product really works. The customer tries it, it doesn't help, and they come back. Then the correct answer is given."
+handling,wrong_answer_bot,"The bot's answer is wrong or incomplete: it misreads or misapplies its help article, or gives advice that doesn't fit this situation. The customer says it didn't help."
+handling,wrong_answer_bot_end,The conversation ends without a real solution: the customer gives up or says they will try something else.
+handling,too_many_back_and_forths,"The support agent needs many replies for something one correct answer would have solved: asks for information that isn't needed, or gives partial answers one at a time. It is resolved in the end."
+handling,unnecessary_escalation,The support agent believes this is a product bug and escalates it to engineering via Jira. Later the agent relays engineering's answer: the product works as designed. The agent then explains what the customer needs to do.
+extra,escalated_bug,"The support agent recognises a product problem, escalates it to engineering via Jira, and later tells the customer that engineering confirmed the bug, with a workaround if there is one."
+extra,reopened,"After the problem seems solved, the customer comes back because it isn't really solved or happens again."
+extra,unclear,"The customer gives far too little information to tell what is going on (for example ""It doesn't work!!"" with no details). The real situation below must only be guessable, not clear. If someone asks for details, the customer doesn't answer the question or adds nothing useful."
+tricky,two_problems,"The customer also mentions a second, unrelated small issue in the same ticket. The main problem stays the one described."
+tricky,misleading_wording,"The customer's description points the wrong way (for example, they call it a bug when it isn't, or blame the wrong part of the product). The real situation stays as described."
+tricky,boundary_case,"Include a detail that could suggest a different explanation, but a careful reader can still tell what really happened."
+extra,bot_only_code,"The bot can't fix the underlying product problem. It offers the best workaround its article allows, and the customer accepts it for now."
+extra,bot_only_coach_team,"The bot points the customer to the relevant setting in its article, and the customer corrects the setup themselves."

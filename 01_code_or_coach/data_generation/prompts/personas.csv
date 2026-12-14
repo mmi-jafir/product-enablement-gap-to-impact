@@ -1,0 +1,6 @@
+role,persona
+requester,An employee who buys things for their team; not a finance person. Uses Spendstone a few times a month.
+approver,A manager who approves requests and invoices. Busy; writes short messages.
+ap_clerk,An accounts payable clerk who processes invoices every day. Knows accounting terms; wants invoices paid on time.
+finance_admin,The finance admin who manages Spendstone's settings for their company. Fairly technical.
+supplier,Someone at a supplier company who sends invoices to a Spendstone customer through the supplier portal. Doesn't know Spendstone well; cares about getting paid.
