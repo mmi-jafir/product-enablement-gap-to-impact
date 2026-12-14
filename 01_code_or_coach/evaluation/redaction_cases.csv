@@ -1,0 +1,32 @@
+text,expected,why
+you can reach me at julia.wagner@example.com,EMAIL,plain email
+Mail an: info@lieferant-gmbh.example.de bitte,EMAIL,company-style email address
+Neue Bankverbindung: DE89 3704 0044 0532 0130 00,IBAN,German IBAN with spaces
+IBAN AT611904300234573201 ab sofort,IBAN,Austrian IBAN without spaces
+new account CH93 0076 2011 6238 5295 7,IBAN,"Swiss IBAN, short last group"
+call me on +49 151 2345678,PHONE,"German mobile, international"
+Rückruf bitte unter 0171 2345678,PHONE,"German mobile, national"
+Tel. +41 79 123 45 67,PHONE,Swiss format with pairs
+erreichbar unter 089/1234567,PHONE,Munich landline with slash
+"Best regards, Julia Wagner",NAME,English sign-off
+"Thanks,
+Markus",NAME,sign-off with line break
+"Viele Grüße
+Stefanie Brunner-Keller",NAME,"German sign-off, double surname"
+Frau Huber hat die Rechnung schon freigegeben,NAME,"title + surname, no first name"
+I talked to Mr Schulz yesterday,NAME,English title
+Can Mehmet approve this instead?,NAME,first name without cue
+Invoice 2024-1187 is blocked,,invoice number must stay
+"supplier no. 40213, invoice 25-00318 from 07.01.",,IDs and dates must stay
+Our VAT ID is DE123456789,,company VAT ID is not personal data
+"Kind regards, AP team",,"team signature, not a person"
+"Best, Spendstone Support",,the agents' own signature
+"Thanks, it works now",,sign-off word followed by ordinary text
+The order total is 9.400 EUR and the PO is 4500012345,,amounts and PO numbers
+"Bitte an die Buchhaltung weiterleiten. Danke, Einkauf",,department as signature
+Thanks. Could you send me the invoice number?,,"sign-off word mid-message, not a sign-off"
+"Danke. Damit wir das prüfen können, brauchen wir die Nummer.",,German: 'Danke.' followed by a sentence
+"invoice date 7 Jan, arrived on 8 Jan",,month abbreviation Jan is not the name Jan
+"Hi Jan, the invoice is approved now",NAME,the name Jan must still be caught
+Max. file size is 20 MB,,abbreviation Max. is not a name
+Our CFO Frank wants to change the rule,NAME,first name excluded on purpose: expected MISS
