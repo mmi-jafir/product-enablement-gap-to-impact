@@ -1,0 +1,7 @@
+what,approvers,set_a_substitute,adoption,ci_low,ci_high
+2025 group A,205,21,0.1024,,
+2025 group B,237,23,0.097,,
+2026 group A,205,82,0.4,,
+2026 group B,237,59,0.2489,,
+"naive ""effect"" (A 2026 - A 2025)",,,0.2976,,
+"nudge effect 2026 (A - B, randomised)",,,0.1511,0.0643,0.2378

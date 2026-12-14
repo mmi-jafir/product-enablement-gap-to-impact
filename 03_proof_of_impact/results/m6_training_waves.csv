@@ -1,0 +1,5 @@
+comparison,status,agent_tickets,wrong_answers,wrong_answer_rate,unnecessary_escalations,note
+fair: 1 Apr - 24 May 2026,not yet trained,5,1,0.2,1,too few to judge
+fair: 1 Apr - 24 May 2026,trained,6,1,0.1667,1,too few to judge
+"naive: all agents, Q2 2025 vs Q2 2026",2025,27,5,0.1852,7,mixes training with everything else that changed
+"naive: all agents, Q2 2025 vs Q2 2026",2026,19,2,0.1053,2,mixes training with everything else that changed
