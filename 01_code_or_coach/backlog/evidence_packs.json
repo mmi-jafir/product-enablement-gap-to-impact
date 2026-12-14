@@ -1,0 +1,1035 @@
+{
+ "source": "Answer key: the 'perfect classifier' view",
+ "themes": {
+  "Approval stuck, approver is away": {
+   "tickets": 80,
+   "causes": {
+    "coach_users": 64,
+    "code": 6,
+    "other": 4,
+    "coach_team": 4,
+    "unclear": 2
+   },
+   "first_month": 1,
+   "peak_month": 7,
+   "monthly": [
+    1,
+    6,
+    8,
+    4,
+    6,
+    6,
+    13,
+    10,
+    4,
+    5,
+    9,
+    8
+   ],
+   "who_asks": {
+    "requester": 80
+   },
+   "german_share": 0.16,
+   "avg_satisfaction": 3.24,
+   "satisfaction_vs_all": -0.26,
+   "bot_conversations": 72,
+   "bot_resolution_rate": 0.06,
+   "bot_couldnt_answer": 49,
+   "wrong_answers_bot": 2,
+   "agent_tickets": 76,
+   "wrong_answers_agent": 3,
+   "wrong_answer_rate_new_agents": null,
+   "wrong_answer_rate_other_agents": 0.04,
+   "new_agent_tickets": 0,
+   "escalations": 4,
+   "bugs_confirmed": 3,
+   "unnecessary_escalations": 1,
+   "coach_team_in_first_90_days": 1.0,
+   "accounting_systems": {
+    "DATEV": 40,
+    "Dynamics": 23,
+    "SAP": 17
+   },
+   "baseline_apr_jun_2025": {
+    "tickets": 16,
+    "bot_resolution_rate": 0.2,
+    "bot_couldnt_answer": 7,
+    "wrong_answers_agent": 0,
+    "avg_satisfaction": 3.11
+   },
+   "business_value": {
+    "cost_of_problem": 21155,
+    "product_priority": 1627,
+    "enablement_priority": 18443,
+    "savings_base": 7563,
+    "rank": 4,
+    "flag": ""
+   }
+  },
+  "Booking export to DATEV is rejected": {
+   "tickets": 55,
+   "causes": {
+    "coach_team": 30,
+    "code": 14,
+    "other": 8,
+    "unclear": 3
+   },
+   "first_month": 2,
+   "peak_month": 2,
+   "monthly": [
+    0,
+    7,
+    4,
+    7,
+    7,
+    2,
+    6,
+    7,
+    1,
+    2,
+    5,
+    7
+   ],
+   "who_asks": {
+    "finance_admin": 55
+   },
+   "german_share": 0.51,
+   "avg_satisfaction": 3.84,
+   "satisfaction_vs_all": 0.34,
+   "bot_conversations": 40,
+   "bot_resolution_rate": 0.35,
+   "bot_couldnt_answer": 0,
+   "wrong_answers_bot": 3,
+   "agent_tickets": 41,
+   "wrong_answers_agent": 3,
+   "wrong_answer_rate_new_agents": 0.5,
+   "wrong_answer_rate_other_agents": 0.05,
+   "new_agent_tickets": 2,
+   "escalations": 10,
+   "bugs_confirmed": 6,
+   "unnecessary_escalations": 4,
+   "coach_team_in_first_90_days": 0.57,
+   "accounting_systems": {
+    "DATEV": 55
+   },
+   "baseline_apr_jun_2025": {
+    "tickets": 16,
+    "bot_resolution_rate": 0.18,
+    "bot_couldnt_answer": 0,
+    "wrong_answers_agent": 1,
+    "avg_satisfaction": 3.5
+   },
+   "business_value": {
+    "cost_of_problem": 7088,
+    "product_priority": 1908,
+    "enablement_priority": 4089,
+    "savings_base": 3196,
+    "rank": 12,
+    "flag": ""
+   }
+  },
+  "Duplicate invoice not detected, or wrongly flagged": {
+   "tickets": 40,
+   "causes": {
+    "code": 28,
+    "coach_users": 8,
+    "unclear": 2,
+    "other": 2
+   },
+   "first_month": 1,
+   "peak_month": 7,
+   "monthly": [
+    4,
+    1,
+    4,
+    4,
+    5,
+    2,
+    6,
+    3,
+    3,
+    0,
+    3,
+    5
+   ],
+   "who_asks": {
+    "ap_clerk": 40
+   },
+   "german_share": 0.15,
+   "avg_satisfaction": 3.5,
+   "satisfaction_vs_all": 0.0,
+   "bot_conversations": 31,
+   "bot_resolution_rate": 0.58,
+   "bot_couldnt_answer": 0,
+   "wrong_answers_bot": 6,
+   "agent_tickets": 22,
+   "wrong_answers_agent": 4,
+   "wrong_answer_rate_new_agents": 0.0,
+   "wrong_answer_rate_other_agents": 0.2,
+   "new_agent_tickets": 2,
+   "escalations": 15,
+   "bugs_confirmed": 15,
+   "unnecessary_escalations": 0,
+   "coach_team_in_first_90_days": null,
+   "accounting_systems": {
+    "DATEV": 23,
+    "Dynamics": 10,
+    "SAP": 7
+   },
+   "baseline_apr_jun_2025": {
+    "tickets": 11,
+    "bot_resolution_rate": 0.25,
+    "bot_couldnt_answer": 0,
+    "wrong_answers_agent": 2,
+    "avg_satisfaction": 3.14
+   },
+   "business_value": {
+    "cost_of_problem": 11978,
+    "product_priority": 8826,
+    "enablement_priority": 2522,
+    "savings_base": 6708,
+    "rank": 7,
+    "flag": ""
+   }
+  },
+  "E-invoice (XRechnung/ZUGFeRD) is rejected": {
+   "tickets": 120,
+   "causes": {
+    "code": 80,
+    "coach_users": 20,
+    "other": 12,
+    "coach_team": 4,
+    "unclear": 4
+   },
+   "first_month": 3,
+   "peak_month": 3,
+   "monthly": [
+    0,
+    0,
+    23,
+    20,
+    19,
+    11,
+    15,
+    6,
+    9,
+    6,
+    6,
+    5
+   ],
+   "who_asks": {
+    "supplier": 84,
+    "ap_clerk": 36
+   },
+   "german_share": 0.35,
+   "avg_satisfaction": 3.67,
+   "satisfaction_vs_all": 0.17,
+   "bot_conversations": 91,
+   "bot_resolution_rate": 0.41,
+   "bot_couldnt_answer": 1,
+   "wrong_answers_bot": 6,
+   "agent_tickets": 83,
+   "wrong_answers_agent": 10,
+   "wrong_answer_rate_new_agents": 0.29,
+   "wrong_answer_rate_other_agents": 0.09,
+   "new_agent_tickets": 14,
+   "escalations": 51,
+   "bugs_confirmed": 51,
+   "unnecessary_escalations": 0,
+   "coach_team_in_first_90_days": 0.75,
+   "accounting_systems": {
+    "DATEV": 72,
+    "Dynamics": 28,
+    "SAP": 20
+   },
+   "baseline_apr_jun_2025": {
+    "tickets": 50,
+    "bot_resolution_rate": 0.41,
+    "bot_couldnt_answer": 1,
+    "wrong_answers_agent": 3,
+    "avg_satisfaction": 3.62
+   },
+   "business_value": {
+    "cost_of_problem": 23910,
+    "product_priority": 16490,
+    "enablement_priority": 4947,
+    "savings_base": 12951,
+    "rank": 2,
+    "flag": ""
+   }
+  },
+  "How to create a request for something not in the catalogue": {
+   "tickets": 50,
+   "causes": {
+    "coach_users": 32,
+    "code": 8,
+    "other": 4,
+    "coach_team": 4,
+    "unclear": 2
+   },
+   "first_month": 2,
+   "peak_month": 2,
+   "monthly": [
+    0,
+    7,
+    5,
+    5,
+    4,
+    1,
+    5,
+    5,
+    5,
+    7,
+    4,
+    2
+   ],
+   "who_asks": {
+    "requester": 50
+   },
+   "german_share": 0.16,
+   "avg_satisfaction": 3.8,
+   "satisfaction_vs_all": 0.3,
+   "bot_conversations": 45,
+   "bot_resolution_rate": 0.69,
+   "bot_couldnt_answer": 5,
+   "wrong_answers_bot": 5,
+   "agent_tickets": 19,
+   "wrong_answers_agent": 2,
+   "wrong_answer_rate_new_agents": null,
+   "wrong_answer_rate_other_agents": 0.11,
+   "new_agent_tickets": 0,
+   "escalations": 4,
+   "bugs_confirmed": 2,
+   "unnecessary_escalations": 2,
+   "coach_team_in_first_90_days": 0.0,
+   "accounting_systems": {
+    "DATEV": 29,
+    "Dynamics": 12,
+    "SAP": 9
+   },
+   "baseline_apr_jun_2025": {
+    "tickets": 10,
+    "bot_resolution_rate": 0.71,
+    "bot_couldnt_answer": 1,
+    "wrong_answers_agent": 0,
+    "avg_satisfaction": 4.25
+   },
+   "business_value": {
+    "cost_of_problem": 11501,
+    "product_priority": 1917,
+    "enablement_priority": 8626,
+    "savings_base": 4324,
+    "rank": 8,
+    "flag": ""
+   }
+  },
+  "Invoice blocked in matching": {
+   "tickets": 130,
+   "causes": {
+    "coach_users": 83,
+    "coach_team": 24,
+    "code": 10,
+    "other": 8,
+    "unclear": 5
+   },
+   "first_month": 1,
+   "peak_month": 12,
+   "monthly": [
+    8,
+    7,
+    13,
+    14,
+    7,
+    12,
+    12,
+    12,
+    6,
+    9,
+    12,
+    18
+   ],
+   "who_asks": {
+    "ap_clerk": 130
+   },
+   "german_share": 0.16,
+   "avg_satisfaction": 3.27,
+   "satisfaction_vs_all": -0.23,
+   "bot_conversations": 95,
+   "bot_resolution_rate": 0.27,
+   "bot_couldnt_answer": 21,
+   "wrong_answers_bot": 5,
+   "agent_tickets": 104,
+   "wrong_answers_agent": 23,
+   "wrong_answer_rate_new_agents": 0.5,
+   "wrong_answer_rate_other_agents": 0.15,
+   "new_agent_tickets": 22,
+   "escalations": 36,
+   "bugs_confirmed": 6,
+   "unnecessary_escalations": 30,
+   "coach_team_in_first_90_days": 0.67,
+   "accounting_systems": {
+    "DATEV": 70,
+    "SAP": 34,
+    "Dynamics": 26
+   },
+   "baseline_apr_jun_2025": {
+    "tickets": 33,
+    "bot_resolution_rate": 0.25,
+    "bot_couldnt_answer": 5,
+    "wrong_answers_agent": 5,
+    "avg_satisfaction": 3.39
+   },
+   "business_value": {
+    "cost_of_problem": 33877,
+    "product_priority": 2710,
+    "enablement_priority": 28999,
+    "savings_base": 12521,
+    "rank": 1,
+    "flag": ""
+   }
+  },
+  "Invoice data read wrongly (amount, VAT, date)": {
+   "tickets": 70,
+   "causes": {
+    "code": 55,
+    "coach_users": 8,
+    "other": 4,
+    "unclear": 3
+   },
+   "first_month": 1,
+   "peak_month": 5,
+   "monthly": [
+    7,
+    5,
+    4,
+    5,
+    10,
+    8,
+    6,
+    3,
+    4,
+    6,
+    7,
+    5
+   ],
+   "who_asks": {
+    "ap_clerk": 70
+   },
+   "german_share": 0.16,
+   "avg_satisfaction": 3.56,
+   "satisfaction_vs_all": 0.06,
+   "bot_conversations": 56,
+   "bot_resolution_rate": 0.52,
+   "bot_couldnt_answer": 0,
+   "wrong_answers_bot": 5,
+   "agent_tickets": 41,
+   "wrong_answers_agent": 4,
+   "wrong_answer_rate_new_agents": 0.0,
+   "wrong_answer_rate_other_agents": 0.11,
+   "new_agent_tickets": 3,
+   "escalations": 27,
+   "bugs_confirmed": 27,
+   "unnecessary_escalations": 0,
+   "coach_team_in_first_90_days": null,
+   "accounting_systems": {
+    "DATEV": 33,
+    "Dynamics": 19,
+    "SAP": 18
+   },
+   "baseline_apr_jun_2025": {
+    "tickets": 23,
+    "bot_resolution_rate": 0.72,
+    "bot_couldnt_answer": 0,
+    "wrong_answers_agent": 0,
+    "avg_satisfaction": 3.45
+   },
+   "business_value": {
+    "cost_of_problem": 16965,
+    "product_priority": 13926,
+    "enablement_priority": 2026,
+    "savings_base": 10009,
+    "rank": 6,
+    "flag": ""
+   }
+  },
+  "Licence, user seat or billing questions": {
+   "tickets": 60,
+   "causes": {
+    "other": 58,
+    "coach_users": 2
+   },
+   "first_month": 1,
+   "peak_month": 1,
+   "monthly": [
+    15,
+    4,
+    4,
+    3,
+    5,
+    9,
+    3,
+    2,
+    0,
+    4,
+    5,
+    6
+   ],
+   "who_asks": {
+    "finance_admin": 60
+   },
+   "german_share": 0.15,
+   "avg_satisfaction": 3.83,
+   "satisfaction_vs_all": 0.33,
+   "bot_conversations": 30,
+   "bot_resolution_rate": 0.1,
+   "bot_couldnt_answer": 0,
+   "wrong_answers_bot": 2,
+   "agent_tickets": 57,
+   "wrong_answers_agent": 10,
+   "wrong_answer_rate_new_agents": 0.5,
+   "wrong_answer_rate_other_agents": 0.16,
+   "new_agent_tickets": 2,
+   "escalations": 3,
+   "bugs_confirmed": 0,
+   "unnecessary_escalations": 3,
+   "coach_team_in_first_90_days": null,
+   "accounting_systems": {
+    "DATEV": 29,
+    "Dynamics": 17,
+    "SAP": 14
+   },
+   "baseline_apr_jun_2025": {
+    "tickets": 17,
+    "bot_resolution_rate": 0.1,
+    "bot_couldnt_answer": 0,
+    "wrong_answers_agent": 3,
+    "avg_satisfaction": 3.67
+   },
+   "business_value": {
+    "cost_of_problem": 4850,
+    "product_priority": 0,
+    "enablement_priority": 162,
+    "savings_base": 57,
+    "rank": 13,
+    "flag": ""
+   }
+  },
+  "New approval rules editor is confusing": {
+   "tickets": 90,
+   "causes": {
+    "coach_users": 70,
+    "code": 14,
+    "unclear": 4,
+    "other": 2
+   },
+   "first_month": 6,
+   "peak_month": 6,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    18,
+    17,
+    15,
+    14,
+    11,
+    7,
+    8
+   ],
+   "who_asks": {
+    "finance_admin": 90
+   },
+   "german_share": 0.16,
+   "avg_satisfaction": 3.11,
+   "satisfaction_vs_all": -0.39,
+   "bot_conversations": 84,
+   "bot_resolution_rate": 0.64,
+   "bot_couldnt_answer": 4,
+   "wrong_answers_bot": 8,
+   "agent_tickets": 36,
+   "wrong_answers_agent": 2,
+   "wrong_answer_rate_new_agents": 0.0,
+   "wrong_answer_rate_other_agents": 0.06,
+   "new_agent_tickets": 1,
+   "escalations": 14,
+   "bugs_confirmed": 13,
+   "unnecessary_escalations": 1,
+   "coach_team_in_first_90_days": null,
+   "accounting_systems": {
+    "DATEV": 50,
+    "Dynamics": 20,
+    "SAP": 20
+   },
+   "baseline_apr_jun_2025": {
+    "tickets": 18,
+    "bot_resolution_rate": 0.72,
+    "bot_couldnt_answer": 0,
+    "wrong_answers_agent": 1,
+    "avg_satisfaction": 3.09
+   },
+   "business_value": {
+    "cost_of_problem": 23307,
+    "product_priority": 3794,
+    "enablement_priority": 18971,
+    "savings_base": 8883,
+    "rank": 3,
+    "flag": "Coach now, Code later"
+   }
+  },
+  "Request goes to the wrong approver": {
+   "tickets": 45,
+   "causes": {
+    "coach_team": 30,
+    "coach_users": 7,
+    "code": 4,
+    "unclear": 2,
+    "other": 2
+   },
+   "first_month": 1,
+   "peak_month": 11,
+   "monthly": [
+    3,
+    3,
+    5,
+    4,
+    4,
+    1,
+    4,
+    5,
+    4,
+    3,
+    6,
+    3
+   ],
+   "who_asks": {
+    "requester": 34,
+    "finance_admin": 11
+   },
+   "german_share": 0.16,
+   "avg_satisfaction": 3.72,
+   "satisfaction_vs_all": 0.22,
+   "bot_conversations": 36,
+   "bot_resolution_rate": 0.67,
+   "bot_couldnt_answer": 0,
+   "wrong_answers_bot": 1,
+   "agent_tickets": 21,
+   "wrong_answers_agent": 4,
+   "wrong_answer_rate_new_agents": 0.0,
+   "wrong_answer_rate_other_agents": 0.2,
+   "new_agent_tickets": 1,
+   "escalations": 5,
+   "bugs_confirmed": 2,
+   "unnecessary_escalations": 3,
+   "coach_team_in_first_90_days": 0.7,
+   "accounting_systems": {
+    "DATEV": 30,
+    "Dynamics": 8,
+    "SAP": 7
+   },
+   "baseline_apr_jun_2025": {
+    "tickets": 9,
+    "bot_resolution_rate": 0.62,
+    "bot_couldnt_answer": 0,
+    "wrong_answers_agent": 1,
+    "avg_satisfaction": 3.67
+   },
+   "business_value": {
+    "cost_of_problem": 8379,
+    "product_priority": 779,
+    "enablement_priority": 7210,
+    "savings_base": 3771,
+    "rank": 11,
+    "flag": ""
+   }
+  },
+  "SAP connector sync errors": {
+   "tickets": 60,
+   "causes": {
+    "code": 32,
+    "coach_team": 18,
+    "other": 6,
+    "unclear": 4
+   },
+   "first_month": 9,
+   "peak_month": 9,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    26,
+    19,
+    9,
+    6
+   ],
+   "who_asks": {
+    "finance_admin": 60
+   },
+   "german_share": 0.15,
+   "avg_satisfaction": 3.1,
+   "satisfaction_vs_all": -0.4,
+   "bot_conversations": 46,
+   "bot_resolution_rate": 0.39,
+   "bot_couldnt_answer": 0,
+   "wrong_answers_bot": 2,
+   "agent_tickets": 42,
+   "wrong_answers_agent": 8,
+   "wrong_answer_rate_new_agents": 0.2,
+   "wrong_answer_rate_other_agents": 0.19,
+   "new_agent_tickets": 5,
+   "escalations": 17,
+   "bugs_confirmed": 17,
+   "unnecessary_escalations": 0,
+   "coach_team_in_first_90_days": 0.78,
+   "accounting_systems": {
+    "SAP": 60
+   },
+   "baseline_apr_jun_2025": {
+    "tickets": 0,
+    "bot_resolution_rate": null,
+    "bot_couldnt_answer": 0,
+    "wrong_answers_agent": 0,
+    "avg_satisfaction": null
+   },
+   "business_value": {
+    "cost_of_problem": 18906,
+    "product_priority": 10803,
+    "enablement_priority": 6077,
+    "savings_base": 9894,
+    "rank": 5,
+    "flag": ""
+   }
+  },
+  "Supplier asks when they will be paid": {
+   "tickets": 40,
+   "causes": {
+    "coach_users": 22,
+    "other": 14,
+    "unclear": 2,
+    "code": 2
+   },
+   "first_month": 1,
+   "peak_month": 12,
+   "monthly": [
+    4,
+    3,
+    3,
+    5,
+    5,
+    2,
+    1,
+    3,
+    3,
+    3,
+    2,
+    6
+   ],
+   "who_asks": {
+    "supplier": 40
+   },
+   "german_share": 0.15,
+   "avg_satisfaction": 2.92,
+   "satisfaction_vs_all": -0.58,
+   "bot_conversations": 36,
+   "bot_resolution_rate": 0.06,
+   "bot_couldnt_answer": 13,
+   "wrong_answers_bot": 1,
+   "agent_tickets": 38,
+   "wrong_answers_agent": 3,
+   "wrong_answer_rate_new_agents": null,
+   "wrong_answer_rate_other_agents": 0.08,
+   "new_agent_tickets": 0,
+   "escalations": 5,
+   "bugs_confirmed": 2,
+   "unnecessary_escalations": 3,
+   "coach_team_in_first_90_days": null,
+   "accounting_systems": {
+    "DATEV": 20,
+    "SAP": 12,
+    "Dynamics": 8
+   },
+   "baseline_apr_jun_2025": {
+    "tickets": 12,
+    "bot_resolution_rate": 0.1,
+    "bot_couldnt_answer": 5,
+    "wrong_answers_agent": 1,
+    "avg_satisfaction": 2.75
+   },
+   "business_value": {
+    "cost_of_problem": 10699,
+    "product_priority": 563,
+    "enablement_priority": 6194,
+    "savings_base": 2434,
+    "rank": 9,
+    "flag": ""
+   }
+  },
+  "Supplier can't log in to the portal": {
+   "tickets": 75,
+   "causes": {
+    "coach_users": 52,
+    "other": 8,
+    "code": 8,
+    "coach_team": 4,
+    "unclear": 3
+   },
+   "first_month": 1,
+   "peak_month": 6,
+   "monthly": [
+    8,
+    6,
+    1,
+    4,
+    6,
+    12,
+    6,
+    7,
+    6,
+    6,
+    4,
+    9
+   ],
+   "who_asks": {
+    "supplier": 75
+   },
+   "german_share": 0.16,
+   "avg_satisfaction": 3.87,
+   "satisfaction_vs_all": 0.37,
+   "bot_conversations": 67,
+   "bot_resolution_rate": 0.75,
+   "bot_couldnt_answer": 6,
+   "wrong_answers_bot": 7,
+   "agent_tickets": 25,
+   "wrong_answers_agent": 0,
+   "wrong_answer_rate_new_agents": 0.0,
+   "wrong_answer_rate_other_agents": 0.0,
+   "new_agent_tickets": 1,
+   "escalations": 6,
+   "bugs_confirmed": 5,
+   "unnecessary_escalations": 1,
+   "coach_team_in_first_90_days": 0.75,
+   "accounting_systems": {
+    "DATEV": 45,
+    "SAP": 16,
+    "Dynamics": 14
+   },
+   "baseline_apr_jun_2025": {
+    "tickets": 22,
+    "bot_resolution_rate": 0.75,
+    "bot_couldnt_answer": 2,
+    "wrong_answers_agent": 0,
+    "avg_satisfaction": 4.09
+   },
+   "business_value": {
+    "cost_of_problem": 2757,
+    "product_priority": 306,
+    "enablement_priority": 2144,
+    "savings_base": 948,
+    "rank": 15,
+    "flag": ""
+   }
+  },
+  "Supplier's bank details change is on hold": {
+   "tickets": 35,
+   "causes": {
+    "coach_users": 23,
+    "other": 4,
+    "coach_team": 4,
+    "code": 3,
+    "unclear": 1
+   },
+   "first_month": 1,
+   "peak_month": 2,
+   "monthly": [
+    1,
+    4,
+    2,
+    4,
+    2,
+    4,
+    3,
+    2,
+    4,
+    2,
+    4,
+    3
+   ],
+   "who_asks": {
+    "supplier": 26,
+    "ap_clerk": 9
+   },
+   "german_share": 0.17,
+   "avg_satisfaction": 3.61,
+   "satisfaction_vs_all": 0.11,
+   "bot_conversations": 29,
+   "bot_resolution_rate": 0.76,
+   "bot_couldnt_answer": 1,
+   "wrong_answers_bot": 4,
+   "agent_tickets": 13,
+   "wrong_answers_agent": 2,
+   "wrong_answer_rate_new_agents": null,
+   "wrong_answer_rate_other_agents": 0.15,
+   "new_agent_tickets": 0,
+   "escalations": 1,
+   "bugs_confirmed": 1,
+   "unnecessary_escalations": 0,
+   "coach_team_in_first_90_days": 0.75,
+   "accounting_systems": {
+    "DATEV": 17,
+    "SAP": 11,
+    "Dynamics": 7
+   },
+   "baseline_apr_jun_2025": {
+    "tickets": 10,
+    "bot_resolution_rate": 0.75,
+    "bot_couldnt_answer": 1,
+    "wrong_answers_agent": 0,
+    "avg_satisfaction": 2.83
+   },
+   "business_value": {
+    "cost_of_problem": 4388,
+    "product_priority": 387,
+    "enablement_priority": 3485,
+    "savings_base": 1523,
+    "rank": 14,
+    "flag": ""
+   }
+  },
+  "User can't see or approve invoices they should have access to": {
+   "tickets": 50,
+   "causes": {
+    "coach_team": 28,
+    "coach_users": 9,
+    "code": 6,
+    "other": 4,
+    "unclear": 3
+   },
+   "first_month": 1,
+   "peak_month": 12,
+   "monthly": [
+    4,
+    3,
+    3,
+    6,
+    2,
+    3,
+    2,
+    2,
+    4,
+    6,
+    6,
+    9
+   ],
+   "who_asks": {
+    "approver": 39,
+    "finance_admin": 11
+   },
+   "german_share": 0.16,
+   "avg_satisfaction": 3.64,
+   "satisfaction_vs_all": 0.14,
+   "bot_conversations": 42,
+   "bot_resolution_rate": 0.43,
+   "bot_couldnt_answer": 0,
+   "wrong_answers_bot": 3,
+   "agent_tickets": 32,
+   "wrong_answers_agent": 2,
+   "wrong_answer_rate_new_agents": null,
+   "wrong_answer_rate_other_agents": 0.06,
+   "new_agent_tickets": 0,
+   "escalations": 6,
+   "bugs_confirmed": 4,
+   "unnecessary_escalations": 2,
+   "coach_team_in_first_90_days": 0.86,
+   "accounting_systems": {
+    "DATEV": 26,
+    "SAP": 15,
+    "Dynamics": 9
+   },
+   "baseline_apr_jun_2025": {
+    "tickets": 11,
+    "bot_resolution_rate": 0.5,
+    "bot_couldnt_answer": 0,
+    "wrong_answers_agent": 1,
+    "avg_satisfaction": 3.67
+   },
+   "business_value": {
+    "cost_of_problem": 9312,
+    "product_priority": 1189,
+    "enablement_priority": 7331,
+    "savings_base": 3976,
+    "rank": 10,
+    "flag": ""
+   }
+  }
+ },
+ "across_themes": {
+  "coach_team_tickets": 150,
+  "coach_team_in_first_90_days": 0.7,
+  "other_tickets_in_first_90_days": 0.04,
+  "early_coach_team_from_junior_onboardings": 0.86,
+  "coach_team_by_theme": {
+   "Request goes to the wrong approver": 30,
+   "Booking export to DATEV is rejected": 30,
+   "User can't see or approve invoices they should have access to": 28,
+   "Invoice blocked in matching": 24,
+   "SAP connector sync errors": 18,
+   "Approval stuck, approver is away": 4,
+   "Supplier's bank details change is on hold": 4,
+   "How to create a request for something not in the catalogue": 4,
+   "E-invoice (XRechnung/ZUGFeRD) is rejected": 4,
+   "Supplier can't log in to the portal": 4
+  },
+  "wrong_answers_by_experience_group": [
+   {
+    "group": "0-3 months",
+    "tickets": 53,
+    "wrong_answer_rate": 0.34
+   },
+   {
+    "group": "3-12 months",
+    "tickets": 205,
+    "wrong_answer_rate": 0.13
+   },
+   {
+    "group": "12+ months",
+    "tickets": 392,
+    "wrong_answer_rate": 0.09
+   }
+  ],
+  "new_agent_wrong_answers_by_theme": {
+   "Invoice blocked in matching": 11,
+   "E-invoice (XRechnung/ZUGFeRD) is rejected": 4,
+   "Booking export to DATEV is rejected": 1,
+   "Licence, user seat or billing questions": 1,
+   "SAP connector sync errors": 1
+  },
+  "unnecessary_escalations_by_theme": {
+   "Invoice blocked in matching": 30,
+   "Booking export to DATEV is rejected": 4,
+   "Supplier asks when they will be paid": 3,
+   "Licence, user seat or billing questions": 3,
+   "Request goes to the wrong approver": 3,
+   "User can't see or approve invoices they should have access to": 2,
+   "How to create a request for something not in the catalogue": 2,
+   "New approval rules editor is confusing": 1,
+   "Approval stuck, approver is away": 1,
+   "Supplier can't log in to the portal": 1
+  },
+  "bot_couldnt_answer_by_theme": {
+   "Approval stuck, approver is away": 49,
+   "Invoice blocked in matching": 21,
+   "Supplier asks when they will be paid": 13,
+   "Supplier can't log in to the portal": 6,
+   "How to create a request for something not in the catalogue": 5,
+   "New approval rules editor is confusing": 4,
+   "Supplier's bank details change is on hold": 1,
+   "E-invoice (XRechnung/ZUGFeRD) is rejected": 1
+  }
+ }
+}
