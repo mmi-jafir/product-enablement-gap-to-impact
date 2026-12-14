@@ -1,0 +1,399 @@
+{
+  "name": "Proof of Impact: weekly reminders (Module 3)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "weeksInterval": 1,
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      },
+      "id": "90885ba5-84cf-4ccc-946c-bd52f7d338da",
+      "name": "Every Monday",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "e9148701-dc0a-4a03-963d-d7bacfe45e46",
+      "name": "Run now",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// SETTINGS: the only node you need to edit.\nconst settings = {\n  github_owner: 'YOUR_GITHUB_USERNAME',\n  github_repo: 'product-enablement-gap-to-impact',\n  branch: 'main',\n  github_api: 'https://api.github.com',\n  // as_of_date: the day to decide reminders for. Empty = today. A date replays a week of the\n  // April-June 2026 pilot, for example '2026-05-04' (the first reminder day).\n  as_of_date: '2026-05-04',\n  season_start: '2026-04-01',      // reminders count substitutes set since this day\n  season_end: '2026-06-30',        // no approver reminders after this day\n  staff_reminders_from: '2026-05-04',\n  max_recipients: 1000,            // safety cap: stop if a run would message more people\n  // test_mode = true: the send list goes to 03_proof_of_impact/test_runs/. false: 03_proof_of_impact/nudges/\n  test_mode: true,\n};\nconst today = new Date().toISOString().slice(0, 10);\nreturn [{ json: { settings, as_of: settings.as_of_date || today } }];\n"
+      },
+      "id": "034ce29d-a21e-4299-95d3-e8522704573f",
+      "name": "Settings",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// The files needed to decide who gets a reminder.\nconst { settings, as_of } = $input.first().json;\nconst paths = [\n  'spendstone_world/master_data/users.csv',\n  'spendstone_world/master_data/staff.csv',\n  '03_proof_of_impact/data/nudge_pilot.csv',\n  '03_proof_of_impact/data/substitute_set_events.csv',\n  '03_proof_of_impact/data/learning_events.csv',\n];\nreturn paths.map((path) => ({ json: { path, settings, as_of } }));\n"
+      },
+      "id": "5ff3cab5-75fe-46f3-9ba0-c34521c2c4cb",
+      "name": "Files to read",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        460,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.settings.github_api }}/repos/{{ $json.settings.github_owner }}/{{ $json.settings.github_repo }}/contents/{{ $json.path }}?ref={{ $json.settings.branch }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "githubApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github.raw+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text",
+              "outputPropertyName": "data"
+            }
+          }
+        }
+      },
+      "id": "59c058aa-c96f-4942-8361-aecf1080d23b",
+      "name": "Read files",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        680,
+        100
+      ],
+      "credentials": {
+        "githubApi": {
+          "id": "",
+          "name": "GitHub (this repo only)"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Who gets a reminder this week, and what it says. Same rules as spec_after.md, section 5.\nconst { settings, as_of } = $('Settings').first().json;\nconst paths = $('Files to read').all().map((i) => i.json.path);\nconst texts = $input.all().map((i) => String(i.json.data));\nconst table = (name) => {\n  // Small CSV reader (handles quoted fields with commas)\n  const text = texts[paths.findIndex((p) => p.endsWith(name))].replace(/\\r/g, '');\n  const rows = []; let row = [], field = '', quoted = false;\n  for (let i = 0; i < text.length; i++) {\n    const c = text[i];\n    if (quoted) { if (c === '\"' && text[i + 1] === '\"') { field += '\"'; i++; } else if (c === '\"') quoted = false; else field += c; }\n    else if (c === '\"') quoted = true;\n    else if (c === ',') { row.push(field); field = ''; }\n    else if (c === '\\n') { row.push(field); rows.push(row); row = []; field = ''; }\n    else field += c;\n  }\n  if (field || row.length) { row.push(field); rows.push(row); }\n  const [head, ...body] = rows.filter((r) => r.length > 1);\n  return body.map((r) => Object.fromEntries(head.map((h, j) => [h, r[j]])));\n};\nconst users = table('users.csv'), staff = table('staff.csv'), pilot = table('nudge_pilot.csv');\nconst subs = table('substitute_set_events.csv'), learning = table('learning_events.csv');\n\nconst MESSAGE = {\n  en: 'Going on holiday? Set a substitute under Profile > Out of office, so your approvals don\\u2019t get stuck while you\\u2019re away. How it works: help article C026.',\n  de: 'Urlaub geplant? Legen Sie unter Profil > Abwesenheit eine Vertretung fest, damit Ihre Freigaben w\\u00e4hrend Ihrer Abwesenheit nicht h\\u00e4ngen bleiben. So geht es: Hilfeartikel C026.',\n  agent: 'Reminder: please complete the training \\u201cMatching: when a block is not a bug\\u201d (C029) and its quiz (C028) this week.',\n};\n\n// 1. Approvers: client is in the pilot from its start date, approver has no substitute set this season\nconst group = Object.fromEntries(pilot.map((p) => [p.client_id, p]));\nconst setThisSeason = new Set(subs.filter((s) => s.set_on >= settings.season_start && s.set_on <= as_of).map((s) => s.user_id));\nconst approvers = as_of > settings.season_end ? [] : users.filter((u) =>\n  u.role === 'approver' && u.created_at <= as_of && group[u.client_id] &&\n  group[u.client_id].nudge_start <= as_of && !setThisSeason.has(u.user_id));\n\n// 2. Support agents (Finance & Integrations) who haven't completed the C029 training yet\nconst trained = new Set(learning.filter((e) => e.event_type === 'training_completed' && e.content_id === 'C029' &&\n  e.event_date <= as_of).map((e) => e.person_id));\nconst agents = as_of < settings.staff_reminders_from ? [] : staff.filter((s) =>\n  s.job === 'support_agent' && s.team === 'Finance & Integrations' && s.start_date <= as_of && !trained.has(s.staff_id));\n\nconst rows = [\n  ...approvers.map((u) => ({ date: as_of, recipient_type: 'approver', recipient_id: u.user_id, client_id: u.client_id,\n    nudge_group: group[u.client_id].nudge_group, language: u.language === 'de' ? 'de' : 'en', content_id: 'C026',\n    message: MESSAGE[u.language === 'de' ? 'de' : 'en'] })),\n  ...agents.map((s) => ({ date: as_of, recipient_type: 'support_agent', recipient_id: s.staff_id, client_id: '',\n    nudge_group: '', language: 'en', content_id: 'C029', message: MESSAGE.agent })),\n];\nif (rows.length > settings.max_recipients) {\n  throw new Error(`${rows.length} reminders would be sent, above the safety cap of ${settings.max_recipients}. Check the settings.`);\n}\nreturn [{ json: { settings, as_of, rows, summary: { approvers: approvers.length, support_agents: agents.length } } }];\n"
+      },
+      "id": "3e936162-7f90-488b-9087-fbdaacaadd2c",
+      "name": "Pick recipients",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        900,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// The send list for this week, as one CSV file in the repo.\n// In a real deployment, the next step would call Spendstone's in-app messaging; here the list itself is the output.\nconst { settings, as_of, rows, summary } = $input.first().json;\nconst cols = ['date', 'recipient_type', 'recipient_id', 'client_id', 'nudge_group', 'language', 'content_id', 'message'];\nconst csv = (v) => (/[\",\\n]/.test(String(v)) ? `\"${String(v).replace(/\"/g, '\"\"')}\"` : String(v));\nconst content = [cols.join(','), ...rows.map((r) => cols.map((c) => csv(r[c])).join(','))].join('\\n') + '\\n';\nconst folder = settings.test_mode ? '03_proof_of_impact/test_runs' : '03_proof_of_impact/nudges';\nreturn [{ json: { path: `${folder}/nudges_${as_of}.csv`, content, settings, summary,\n  message: `Nudges ${as_of}: ${summary.approvers} approvers, ${summary.support_agents} support agents${settings.test_mode ? ' (test mode)' : ''}` } }];\n"
+      },
+      "id": "a3a16977-5a1c-4273-800a-dc523c2f6dd8",
+      "name": "Files to write",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1120,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.settings.github_api }}/repos/{{ $json.settings.github_owner }}/{{ $json.settings.github_repo }}/contents/{{ $json.path }}?ref={{ $json.settings.branch }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "githubApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "neverError": true
+            }
+          },
+          "batching": {
+            "batch": {
+              "batchSize": 1,
+              "batchInterval": 300
+            }
+          }
+        }
+      },
+      "id": "5f9e7989-b936-4d03-8774-2e09437cc2b7",
+      "name": "Get current version",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1340,
+        100
+      ],
+      "credentials": {
+        "githubApi": {
+          "id": "",
+          "name": "GitHub (this repo only)"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// GitHub needs the current version ID (\"sha\") to update a file that already exists.\nconst toBase64 = (text) => {\n  // UTF-8 bytes, then base64 (written out so it works in any n8n Code node).\n  const bytes = [];\n  for (const ch of text) {\n    let c = ch.codePointAt(0);\n    if (c < 0x80) bytes.push(c);\n    else if (c < 0x800) bytes.push(0xc0 | (c >> 6), 0x80 | (c & 63));\n    else if (c < 0x10000) bytes.push(0xe0 | (c >> 12), 0x80 | ((c >> 6) & 63), 0x80 | (c & 63));\n    else bytes.push(0xf0 | (c >> 18), 0x80 | ((c >> 12) & 63), 0x80 | ((c >> 6) & 63), 0x80 | (c & 63));\n  }\n  const abc = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';\n  let out = '';\n  for (let i = 0; i < bytes.length; i += 3) {\n    const [a, b, c] = [bytes[i], bytes[i + 1], bytes[i + 2]];\n    const n = (a << 16) | ((b || 0) << 8) | (c || 0);\n    out += abc[(n >> 18) & 63] + abc[(n >> 12) & 63] + (b === undefined ? '=' : abc[(n >> 6) & 63]) + (c === undefined ? '=' : abc[n & 63]);\n  }\n  return out;\n};\nconst files = $('Files to write').all();\nreturn $input.all().map((item, i) => {\n  const f = files[i].json;\n  return { json: { ...f, sha: item.json.sha || null, content_b64: toBase64(f.content) } };\n});\n"
+      },
+      "id": "a7f25e42-bcf5-4020-9253-1e0fae05be72",
+      "name": "Add file version",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1560,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "method": "PUT",
+        "url": "={{ $json.settings.github_api }}/repos/{{ $json.settings.github_owner }}/{{ $json.settings.github_repo }}/contents/{{ $json.path }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "githubApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify(Object.assign({ message: $json.message, content: $json.content_b64, branch: $json.settings.branch }, $json.sha ? { sha: $json.sha } : {})) }}",
+        "options": {}
+      },
+      "id": "f440e5c1-7fde-4497-856b-0c588823610b",
+      "name": "Save to GitHub",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1780,
+        100
+      ],
+      "credentials": {
+        "githubApi": {
+          "id": "",
+          "name": "GitHub (this repo only)"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Summary of this run.\nconst { path, summary } = $('Files to write').first().json;\nreturn [{ json: { saved: path, ...summary } }];\n"
+      },
+      "id": "883ad446-c400-4bb4-b800-ec45e28527dc",
+      "name": "Done",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2000,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Weekly reminders (Module 3)\nEvery Monday: approvers in the pilot who haven't set a substitute get a reminder (English or German), and support agents who haven't done the matching training get one too.\n\n**Edit only the Settings node.** `as_of_date` replays a week of the 2026 pilot; empty = today.",
+        "width": 900,
+        "height": 210,
+        "color": 4
+      },
+      "id": "192fb3c7-a46d-4798-95bb-e9ad7284b36e",
+      "name": "Note 1",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -60,
+        -230
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Output\nThe send list for the week, saved to GitHub (test mode: `test_runs/`). A real deployment would call the in-app messaging service here. A safety cap stops runs that would message too many people.",
+        "width": 1000,
+        "height": 210,
+        "color": 2
+      },
+      "id": "c59f2a97-9833-4c72-aafc-992371977b88",
+      "name": "Note 2",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1100,
+        -230
+      ]
+    }
+  ],
+  "connections": {
+    "Every Monday": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run now": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Settings": {
+      "main": [
+        [
+          {
+            "node": "Files to read",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Files to read": {
+      "main": [
+        [
+          {
+            "node": "Read files",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read files": {
+      "main": [
+        [
+          {
+            "node": "Pick recipients",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pick recipients": {
+      "main": [
+        [
+          {
+            "node": "Files to write",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Files to write": {
+      "main": [
+        [
+          {
+            "node": "Get current version",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get current version": {
+      "main": [
+        [
+          {
+            "node": "Add file version",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Add file version": {
+      "main": [
+        [
+          {
+            "node": "Save to GitHub",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Save to GitHub": {
+      "main": [
+        [
+          {
+            "node": "Done",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "active": false,
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}
