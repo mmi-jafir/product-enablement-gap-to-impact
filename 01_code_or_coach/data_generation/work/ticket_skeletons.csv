@@ -1,0 +1,1001 @@
+ticket_id,theme_id,cause,best_guess_if_unclear,handling,handled_by,channel,language,client_id,user_id,user_role,created_at,solved_at,assigned_agent_id,agent_experience,escalated,jira_resolution,reopened,csat,handle_minutes,n_messages,content_id_cited,is_tricky,tricky_type,tag_status,visible_tags,has_fake_pii,pii_type,client_days_live,planted_findings
+T00001,TH13,code,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL080,U01964,ap_clerk,2025-01-01 15:56,2025-01-13 06:10,ST03,3-12 months,yes,bug_confirmed,no,2,12,13,C011,False,,correct,duplicate-invoice,False,,111,
+T00002,TH12,other,,handled_well,bot_then_agent,in_app_chat,de,CL078,U01913,finance_admin,2025-01-01 17:38,2025-01-01 19:37,ST10,3-12 months,no,,no,,7,7,,False,,correct,billing,False,,132,
+T00003,TH12,other,,handled_well,bot_then_agent,in_app_chat,en,CL001,U00010,finance_admin,2025-01-02 10:00,2025-01-02 12:10,ST11,3-12 months,no,,no,,6,8,,False,,correct,billing,False,,1588,
+T00004,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL074,U01803,requester,2025-01-04 13:20,2025-01-04 15:38,ST11,3-12 months,no,,no,,6,5,C015,False,,correct,approval-stuck,True,name,173,F2
+T00005,TH12,other,,handled_well,bot_then_agent,in_app_chat,de,CL023,U00517,finance_admin,2025-01-04 16:17,2025-01-04 21:35,ST10,3-12 months,no,,no,5,6,6,,False,,correct,billing,False,,801,
+T00006,TH03,coach_users,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL005,U00100,ap_clerk,2025-01-06 07:26,2025-01-08 14:17,ST01,12+ months,no,,yes,,37,8,C003,False,,missing,,False,,1351,F8
+T00007,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL082,U01998,supplier,2025-01-06 11:26,2025-01-06 11:35,,,no,,no,,0,5,C008,False,,correct,portal-login,False,,70,
+T00008,TH12,other,,handled_well,agent_only,email,en,CL039,U00975,finance_admin,2025-01-07 07:34,2025-01-09 09:31,ST08,12+ months,no,,no,,12,4,,True,misleading_wording,correct,billing,False,,567,
+T00009,TH02,code,,handled_well,bot_only,in_app_chat,en,CL005,U00093,ap_clerk,2025-01-07 11:51,2025-01-10 02:45,,,no,,yes,,0,5,C002,False,,wrong,duplicate-invoice,False,,1352,
+T00010,TH12,other,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL033,U00779,finance_admin,2025-01-07 17:05,2025-01-11 07:08,ST09,3-12 months,no,,no,,47,10,,True,misleading_wording,correct,billing,False,,691,
+T00011,TH12,other,,handled_well,bot_then_agent,in_app_chat,en,CL005,U00092,finance_admin,2025-01-08 08:03,2025-01-08 10:58,ST08,12+ months,no,,no,,11,7,,False,,correct,billing,True,email,1353,
+T00012,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL010,U00228,supplier,2025-01-08 08:05,2025-01-08 08:21,,,no,,no,,0,5,C008,False,,correct,portal-login,False,,1171,
+T00013,TH03,coach_users,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL069,U01684,ap_clerk,2025-01-09 07:26,2025-01-19 12:39,ST02,12+ months,yes,works_as_designed,no,5,35,10,C003,False,,wrong,bug,False,,185,F7;F8
+T00014,TH12,other,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL045,U01126,finance_admin,2025-01-09 11:27,2025-01-12 16:34,ST09,3-12 months,no,,yes,4,22,8,,False,,wrong,urgent,False,,531,
+T00015,TH03,coach_users,,unnecessary_escalation,agent_only,email,en,CL056,U01385,ap_clerk,2025-01-10 15:37,2025-01-20 20:10,ST02,12+ months,yes,works_as_designed,no,,42,5,,False,,correct,matching-block,False,,386,F7
+T00016,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL084,U02044,supplier,2025-01-13 12:34,2025-01-13 12:50,,,no,,no,,0,5,C008,False,,missing,,False,,49,
+T00017,TH15,other,,handled_well,bot_then_agent,in_app_chat,de,CL033,U00786,supplier,2025-01-13 12:35,2025-01-13 15:47,ST10,3-12 months,no,,no,,9,6,,True,boundary_case,correct,payment-question,False,,697,
+T00018,TH12,other,,handled_well,agent_only,email,en,CL069,U01683,finance_admin,2025-01-13 13:54,2025-01-15 01:05,ST07,12+ months,no,,no,,6,5,,False,,correct,billing,False,,189,
+T00019,TH03,code,,too_many_back_and_forths,agent_only,email,en,CL045,U01105,ap_clerk,2025-01-15 16:02,2025-01-26 14:13,ST01,12+ months,yes,bug_confirmed,yes,3,46,10,,True,two_problems,correct,"matching-block, urgent",False,,537,
+T00020,TH13,code,,wrong_answer_agent,agent_only,email,en,CL043,U01077,ap_clerk,2025-01-15 18:24,2025-01-18 05:11,ST02,12+ months,no,,yes,3,36,6,,False,,correct,"duplicate-invoice, bug",False,,548,
+T00021,TH02,code,,handled_well,agent_only,email,en,CL084,U02040,ap_clerk,2025-01-16 08:27,2025-01-24 11:06,ST02,12+ months,yes,bug_confirmed,no,,22,5,,True,two_problems,wrong,setup,False,,52,
+T00022,TH02,coach_users,,handled_well,bot_only,in_app_chat,en,CL027,U00621,ap_clerk,2025-01-16 11:51,2025-01-16 12:05,,,no,,no,5,0,5,C002,True,two_problems,correct,"invoice-data, how-to",False,,772,
+T00023,TH14,coach_users,,handled_well,bot_only,in_app_chat,en,CL006,U00118,approver,2025-01-16 11:58,2025-01-16 12:14,,,no,,no,,0,3,C012,False,,correct,"permissions, how-to",False,,1315,
+T00024,TH02,code,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL005,U00093,ap_clerk,2025-01-16 17:33,2025-01-28 05:04,ST01,12+ months,yes,bug_confirmed,no,,24,12,C002,False,,correct,"invoice-data, bug",False,,1361,
+T00025,TH15,other,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL012,U00277,supplier,2025-01-17 07:34,2025-01-22 19:53,ST10,3-12 months,yes,works_as_designed,no,,19,10,,True,misleading_wording,correct,payment-question,True,email,1109,
+T00026,TH12,other,,handled_well,agent_only,email,en,CL072,U01746,finance_admin,2025-01-17 09:22,2025-01-18 01:52,ST09,3-12 months,no,,no,5,13,5,,False,,wrong,urgent,False,,190,
+T00027,TH03,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL023,U00524,ap_clerk,2025-01-17 16:51,2025-01-17 21:59,ST01,12+ months,no,,no,,8,9,C003,False,,wrong,other,True,phone,814,F8
+T00028,TH13,unclear,code,handled_well,bot_then_agent,in_app_chat,de,CL007,U00146,ap_clerk,2025-01-17 16:54,2025-01-17 22:43,ST03,3-12 months,no,,no,,10,6,,False,,wrong,e-invoice,False,,1291,F8
+T00029,TH02,code,,handled_well,agent_only,email,en,CL070,U01713,ap_clerk,2025-01-20 07:57,2025-01-27 21:20,ST03,3-12 months,yes,bug_confirmed,no,,23,3,,False,,wrong,other,True,email,196,
+T00030,TH12,other,,handled_well,bot_then_agent,in_app_chat,de,CL083,U02008,finance_admin,2025-01-20 13:22,2025-01-20 17:19,ST10,3-12 months,no,,no,,5,7,,False,,correct,billing,False,,59,
+T00031,TH14,other,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL053,U01316,approver,2025-01-20 18:31,2025-01-20 20:34,ST07,12+ months,no,,no,,13,6,C012,True,misleading_wording,correct,"permissions, urgent",False,,440,
+T00032,TH14,other,,handled_well,agent_only,email,en,CL040,U01007,finance_admin,2025-01-21 13:30,2025-01-25 09:41,ST10,3-12 months,no,,yes,5,9,4,,False,,correct,permissions,False,,571,
+T00033,TH02,coach_users,,handled_well,bot_only,in_app_chat,en,CL062,U01514,ap_clerk,2025-01-21 16:45,2025-01-21 16:53,,,no,,no,4,0,5,C002,False,,correct,invoice-data,False,,288,
+T00034,TH09,other,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL056,U01381,supplier,2025-01-21 18:27,2025-01-23 06:53,ST10,3-12 months,no,,no,,23,10,C008,True,two_problems,correct,portal-login,False,,397,
+T00035,TH09,other,,handled_well,bot_only,in_app_chat,en,CL069,U01688,supplier,2025-01-22 07:11,2025-01-22 07:24,,,no,,no,,0,5,C008,False,,correct,portal-login,False,,198,
+T00036,TH09,other,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL043,U01068,supplier,2025-01-23 14:00,2025-01-23 15:41,ST10,3-12 months,no,,no,2,15,7,C008,True,boundary_case,correct,portal-login,True,name,556,
+T00037,TH12,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL055,U01365,finance_admin,2025-01-23 16:02,2025-01-23 23:49,ST09,3-12 months,no,,no,,23,8,,False,,correct,billing,False,,402,
+T00038,TH10,coach_users,,handled_well,bot_only,in_app_chat,en,CL063,U01529,supplier,2025-01-24 09:04,2025-01-24 09:09,,,no,,no,,0,4,C009,False,,correct,bank-details,False,,281,
+T00039,TH06,coach_team,,handled_well,bot_only,in_app_chat,en,CL005,U00092,finance_admin,2025-01-24 12:46,2025-01-24 13:01,,,no,,no,4,0,3,C005,False,,missing,,False,,1369,
+T00040,TH15,coach_users,,handled_well,bot_only,in_app_chat,en,CL078,U01927,supplier,2025-01-26 09:55,2025-01-26 10:01,,,no,,no,,0,5,,False,,wrong,bank-details,False,,157,
+T00041,TH06,coach_users,,handled_well,bot_only,in_app_chat,en,CL024,U00551,requester,2025-01-27 14:27,2025-01-27 14:33,,,no,,no,3,0,4,C005,False,,wrong,other,False,,819,
+T00042,TH09,coach_users,,handled_well,bot_only,in_app_chat,de,CL039,U00968,supplier,2025-01-27 14:55,2025-01-27 15:11,,,no,,no,,0,5,C008,False,,wrong,"bug, urgent",False,,587,
+T00043,TH14,coach_team,,handled_well,bot_then_agent,in_app_chat,en,CL050,U01256,approver,2025-01-28 07:21,2025-01-28 09:23,ST10,3-12 months,no,,no,,5,5,C012,False,,correct,permissions,False,,498,
+T00044,TH12,other,,handled_well,bot_only,in_app_chat,de,CL076,U01833,finance_admin,2025-01-28 13:27,2025-01-28 13:42,,,no,,no,5,0,4,,False,,correct,billing,False,,190,
+T00045,TH06,coach_team,,handled_well,bot_only,in_app_chat,en,CL017,U00407,requester,2025-01-28 15:53,2025-01-28 16:00,,,no,,no,4,0,3,C005,False,,wrong,permissions,False,,1055,
+T00046,TH12,other,,handled_well,bot_then_agent,in_app_chat,en,CL003,U00043,finance_admin,2025-01-28 16:01,2025-01-30 00:07,ST10,3-12 months,no,,no,3,8,8,,False,,missing,,False,,1427,
+T00047,TH13,code,,handled_well,bot_only,in_app_chat,en,CL064,U01557,ap_clerk,2025-01-28 17:54,2025-01-28 18:06,,,no,,no,3,0,4,C011,False,,wrong,e-invoice,False,,277,F8
+T00048,TH12,other,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL069,U01683,finance_admin,2025-01-28 18:15,2025-01-29 01:00,ST08,12+ months,no,,no,,24,9,,False,,correct,billing,False,,204,
+T00049,TH02,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL045,U01146,ap_clerk,2025-01-29 15:34,2025-01-29 18:43,ST03,3-12 months,no,,no,,20,5,C002,False,,correct,invoice-data,True,email,551,
+T00050,TH03,coach_users,,wrong_answer_agent,agent_only,email,en,CL010,U00223,ap_clerk,2025-01-29 15:48,2025-01-30 22:58,ST03,3-12 months,no,,no,,27,4,,False,,wrong,other,False,,1192,F8
+T00051,TH03,coach_team,,unnecessary_escalation,bot_then_agent,in_app_chat,de,CL077,U01873,ap_clerk,2025-01-29 18:29,2025-02-07 11:15,ST03,3-12 months,yes,works_as_designed,no,4,39,8,C003,False,,correct,matching-block,False,,188,F7
+T00052,TH12,other,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL042,U01050,finance_admin,2025-01-30 12:14,2025-02-07 23:00,ST11,3-12 months,yes,works_as_designed,no,2,48,6,,False,,correct,billing,False,,575,
+T00053,TH09,coach_users,,wrong_answer_bot,bot_only,in_app_chat,en,CL054,U01336,supplier,2025-01-30 17:21,2025-01-30 17:35,,,no,,no,,0,4,C008,False,,correct,portal-login,False,,422,
+T00054,TH15,other,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL057,U01410,supplier,2025-01-31 16:29,2025-01-31 22:36,ST10,3-12 months,no,,no,,33,6,C016,False,,correct,payment-question,False,,396,
+T00055,TH03,coach_users,,handled_well,bot_then_agent,in_app_chat,de,CL006,U00128,ap_clerk,2025-01-31 16:43,2025-01-31 23:39,ST01,12+ months,no,,no,4,20,6,C003,False,,correct,matching-block,False,,1330,
+T00056,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL047,U01194,requester,2025-02-03 09:18,2025-02-03 13:57,ST08,12+ months,no,,no,4,11,7,,False,,wrong,approval-routing,False,,542,F2
+T00057,TH11,other,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL082,U02005,requester,2025-02-04 08:51,2025-02-08 02:39,ST09,3-12 months,no,,yes,3,27,12,C010,False,,correct,free-text-request,False,,99,
+T00058,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL023,U00534,supplier,2025-02-04 09:45,2025-02-04 09:49,,,no,,no,,0,5,C008,False,,correct,"portal-login, how-to",False,,832,
+T00059,TH04,other,,handled_well,bot_then_agent,in_app_chat,en,CL049,U01235,requester,2025-02-04 17:25,2025-02-04 19:56,ST11,3-12 months,no,,no,5,8,7,,False,,correct,approval-stuck,False,,512,
+T00060,TH12,other,,handled_well,agent_only,email,en,CL061,U01495,finance_admin,2025-02-05 10:38,2025-02-06 01:40,ST10,3-12 months,no,,no,,17,5,,False,,correct,billing,False,,310,
+T00061,TH03,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL053,U01319,ap_clerk,2025-02-06 10:49,2025-02-07 14:58,ST04,0-3 months,no,,no,2,6,9,C003,False,,missing,,False,,457,F8
+T00062,TH07,code,,handled_well,bot_only,in_app_chat,de,CL051,U01261,finance_admin,2025-02-07 08:58,2025-02-07 09:12,,,no,,no,4,0,3,C006,True,misleading_wording,missing,,False,,473,
+T00063,TH04,code,,handled_well,bot_then_agent,in_app_chat,en,CL039,U00971,requester,2025-02-07 09:40,2025-02-11 00:26,ST11,3-12 months,yes,bug_confirmed,no,,18,7,,True,boundary_case,wrong,other,False,,598,
+T00064,TH12,other,,wrong_answer_agent,agent_only,email,en,CL084,U02048,finance_admin,2025-02-07 15:01,2025-02-09 15:11,ST10,3-12 months,no,,yes,3,16,4,,False,,correct,billing,False,,74,
+T00065,TH11,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL037,U00895,requester,2025-02-07 17:42,2025-02-07 23:45,ST11,3-12 months,no,,no,2,15,6,C010,False,,correct,free-text-request,False,,641,
+T00066,TH15,unclear,coach_users,handled_well,agent_only,email,en,CL001,U00025,supplier,2025-02-08 07:40,2025-02-10 14:28,ST08,12+ months,no,,no,,17,4,,False,,correct,payment-question,True,name,1625,
+T00067,TH09,code,,handled_well,agent_only,email,en,CL083,U02013,supplier,2025-02-10 07:49,2025-02-15 07:58,ST07,12+ months,yes,bug_confirmed,no,4,6,5,,False,,wrong,urgent,False,,80,
+T00068,TH15,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL027,U00624,supplier,2025-02-10 12:43,2025-02-10 15:04,ST07,12+ months,no,,no,,7,9,,False,,correct,payment-question,False,,797,F2
+T00069,TH04,coach_users,,wrong_answer_bot,bot_only,in_app_chat,en,CL028,U00666,requester,2025-02-12 09:39,2025-02-12 09:49,,,no,,no,,0,4,,False,,correct,"approval-stuck, how-to",False,,793,
+T00070,TH09,coach_users,,handled_well,agent_only,email,de,CL055,U01363,supplier,2025-02-12 12:21,2025-02-13 03:24,ST07,12+ months,no,,no,,18,3,,False,,correct,portal-login,False,,422,
+T00071,TH10,other,,handled_well,bot_only,in_app_chat,en,CL067,U01613,ap_clerk,2025-02-13 08:14,2025-02-13 08:31,,,no,,no,3,0,5,C009,False,,correct,bank-details,True,iban,255,
+T00072,TH03,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL068,U01669,ap_clerk,2025-02-13 09:23,2025-02-13 16:44,ST04,0-3 months,no,,no,,30,5,C003,False,,wrong,setup,True,phone,231,F8
+T00073,TH02,code,,handled_well,bot_only,in_app_chat,en,CL062,U01508,ap_clerk,2025-02-13 10:15,2025-02-13 10:23,,,no,,no,,0,3,C002,False,,wrong,"e-invoice, bug",False,,311,
+T00074,TH13,coach_users,,wrong_answer_bot,bot_only,in_app_chat,en,CL068,U01669,ap_clerk,2025-02-13 10:46,2025-02-13 10:49,,,no,,no,4,0,4,C011,False,,correct,duplicate-invoice,False,,231,
+T00075,TH03,unclear,coach_users,handled_well,bot_then_agent,in_app_chat,en,CL053,U01315,ap_clerk,2025-02-13 15:03,2025-02-13 15:52,ST02,12+ months,no,,no,,14,7,,False,,correct,matching-block,False,,464,
+T00076,TH03,coach_users,,wrong_answer_agent,agent_only,email,en,CL084,U02032,ap_clerk,2025-02-13 15:04,2025-02-14 12:09,ST04,0-3 months,no,,no,1,24,4,,False,,correct,matching-block,False,,80,F6
+T00077,TH02,code,,handled_well,bot_then_agent,in_app_chat,en,CL034,U00817,ap_clerk,2025-02-14 17:21,2025-02-23 03:21,ST03,3-12 months,yes,bug_confirmed,no,,16,8,C002,False,,correct,"invoice-data, bug",True,email,723,
+T00078,TH10,other,,handled_well,bot_only,in_app_chat,en,CL048,U01215,supplier,2025-02-18 07:57,2025-02-20 05:01,,,no,,yes,,0,5,C009,False,,missing,,False,,539,
+T00079,TH11,coach_users,,handled_well,bot_only,in_app_chat,de,CL077,U01910,requester,2025-02-18 16:53,2025-02-18 16:58,,,no,,no,5,0,5,C010,False,,missing,,False,,208,
+T00080,TH10,coach_users,,handled_well,bot_only,in_app_chat,en,CL039,U01001,supplier,2025-02-18 18:36,2025-02-18 18:41,,,no,,no,,0,4,C009,False,,correct,bank-details,False,,609,
+T00081,TH06,code,,handled_well,bot_only,in_app_chat,en,CL061,U01489,finance_admin,2025-02-19 11:03,2025-02-19 11:12,,,no,,no,4,0,3,C005,False,,correct,approval-routing,True,email,324,
+T00082,TH12,other,,wrong_answer_agent,agent_only,email,en,CL017,U00410,finance_admin,2025-02-19 12:46,2025-02-23 11:52,ST08,12+ months,no,,yes,,23,5,,False,,correct,billing,True,name,1077,
+T00083,TH14,coach_team,,handled_well,bot_then_agent,in_app_chat,de,CL071,U01727,finance_admin,2025-02-19 13:11,2025-02-20 16:39,ST10,3-12 months,no,,no,5,10,8,C012,False,,correct,permissions,False,,225,
+T00084,TH10,coach_users,,handled_well,bot_only,in_app_chat,en,CL081,U01978,supplier,2025-02-19 16:53,2025-02-19 16:58,,,no,,no,5,0,3,C009,False,,correct,bank-details,True,email,149,
+T00085,TH03,coach_users,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL014,U00336,ap_clerk,2025-02-19 18:25,2025-02-25 05:37,ST02,12+ months,yes,works_as_designed,no,4,46,7,C003,False,,wrong,setup,False,,1113,F7;F8
+T00086,TH07,coach_team,,handled_well,bot_then_agent,in_app_chat,de,CL017,U00384,finance_admin,2025-02-21 12:09,2025-02-21 14:57,ST01,12+ months,no,,no,2,23,7,C006,False,,wrong,sap-sync,False,,1079,
+T00087,TH14,coach_team,,unnecessary_escalation,bot_then_agent,in_app_chat,de,CL017,U00395,approver,2025-02-21 14:11,2025-02-27 06:22,ST07,12+ months,yes,works_as_designed,no,4,49,8,C012,False,,correct,permissions,False,,1079,
+T00088,TH02,code,,handled_well,bot_only,in_app_chat,en,CL060,U01474,ap_clerk,2025-02-21 15:38,2025-02-21 15:49,,,no,,no,3,0,4,C002,False,,correct,invoice-data,False,,359,
+T00089,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL049,U01235,requester,2025-02-24 07:21,2025-02-24 11:16,ST11,3-12 months,no,,no,,7,9,,False,,correct,approval-stuck,False,,532,F2
+T00090,TH04,coach_team,,handled_well,bot_then_agent,in_app_chat,en,CL088,U02183,requester,2025-02-24 14:16,2025-02-24 16:53,ST07,12+ months,no,,no,5,13,8,,False,,missing,,False,,5,F5
+T00091,TH03,code,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL048,U01210,ap_clerk,2025-02-24 17:15,2025-02-25 01:42,ST04,0-3 months,no,,no,,13,9,C003,False,,missing,,True,email,545,F6;F8
+T00092,TH02,code,,handled_well,bot_then_agent,in_app_chat,de,CL007,U00146,ap_clerk,2025-02-25 08:06,2025-02-25 08:43,ST01,12+ months,no,,no,4,8,7,C002,False,,correct,"invoice-data, bug",True,iban,1330,
+T00093,TH11,coach_users,,handled_well,bot_only,in_app_chat,en,CL029,U00680,requester,2025-02-25 10:43,2025-02-25 10:54,,,no,,no,,0,5,C010,False,,missing,,False,,778,
+T00094,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL029,U00701,supplier,2025-02-25 12:46,2025-02-25 12:51,,,no,,no,,0,5,C008,False,,correct,portal-login,False,,778,
+T00095,TH14,coach_users,,handled_well,bot_only,in_app_chat,en,CL068,U01652,approver,2025-02-25 13:15,2025-02-25 13:30,,,no,,no,,0,5,C012,False,,correct,permissions,False,,243,
+T00096,TH12,other,,too_many_back_and_forths,agent_only,email,en,CL067,U01635,finance_admin,2025-02-25 14:46,2025-03-01 01:02,ST10,3-12 months,no,,no,,19,8,,False,,correct,billing,True,phone,267,
+T00097,TH11,coach_users,,handled_well,bot_only,in_app_chat,en,CL071,U01743,requester,2025-02-25 14:47,2025-02-25 14:51,,,no,,no,5,0,4,C010,False,,missing,,False,,231,
+T00098,TH06,coach_team,,handled_well,bot_only,in_app_chat,de,CL001,U00007,requester,2025-02-26 08:11,2025-02-26 08:17,,,no,,no,5,0,3,C005,False,,correct,approval-routing,False,,1643,
+T00099,TH11,unclear,coach_users,handled_well,bot_only,in_app_chat,en,CL011,U00260,requester,2025-02-26 10:53,2025-02-26 11:09,,,no,,no,,0,3,,False,,correct,free-text-request,False,,1169,
+T00100,TH06,coach_team,,handled_well,agent_only,email,en,CL086,U02096,requester,2025-02-26 11:00,2025-02-28 06:58,ST07,12+ months,no,,no,4,7,3,,False,,correct,approval-routing,False,,20,F5
+T00101,TH15,other,,handled_well,bot_then_agent,in_app_chat,en,CL032,U00766,supplier,2025-02-26 11:12,2025-02-26 15:18,ST08,12+ months,no,,no,,15,8,,False,,correct,"payment-question, urgent",False,,763,
+T00102,TH07,coach_team,,handled_well,bot_only,in_app_chat,de,CL087,U02114,finance_admin,2025-02-26 12:30,2025-02-26 12:40,,,no,,no,,0,5,C006,True,boundary_case,correct,datev-export,False,,14,F5
+T00103,TH09,coach_users,,too_many_back_and_forths,agent_only,email,en,CL060,U01478,supplier,2025-02-26 14:28,2025-03-01 08:22,ST10,3-12 months,no,,no,3,13,8,,False,,correct,"portal-login, urgent",False,,364,
+T00104,TH07,coach_team,,handled_well,agent_only,email,en,CL039,U00997,finance_admin,2025-02-26 14:40,2025-02-27 00:17,ST02,12+ months,no,,no,5,11,5,,False,,correct,datev-export,False,,617,
+T00105,TH11,coach_users,,handled_well,bot_only,in_app_chat,en,CL082,U02007,requester,2025-02-26 18:04,2025-02-26 18:07,,,no,,no,5,0,5,C010,False,,correct,free-text-request,False,,121,
+T00106,TH07,code,,handled_well,bot_then_agent,in_app_chat,de,CL026,U00605,finance_admin,2025-02-26 18:29,2025-03-07 01:35,ST03,3-12 months,yes,bug_confirmed,no,,9,7,C006,True,boundary_case,correct,"datev-export, bug",False,,819,
+T00107,TH07,code,,handled_well,agent_only,email,en,CL034,U00825,finance_admin,2025-02-27 07:02,2025-03-05 17:28,ST02,12+ months,yes,bug_confirmed,no,4,35,5,,False,,correct,datev-export,False,,736,
+T00108,TH02,code,,handled_well,bot_then_agent,in_app_chat,en,CL021,U00495,ap_clerk,2025-02-27 07:17,2025-02-27 10:54,ST01,12+ months,no,,no,3,13,5,C002,True,two_problems,correct,invoice-data,False,,904,
+T00109,TH03,other,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL064,U01557,ap_clerk,2025-02-27 09:07,2025-03-05 23:03,ST04,0-3 months,yes,works_as_designed,no,4,32,8,C003,False,,missing,,False,,307,F7;F8
+T00110,TH07,unclear,coach_team,handled_well,bot_only,in_app_chat,de,CL077,U01864,finance_admin,2025-02-27 15:09,2025-02-27 15:19,,,no,,no,,0,3,,False,,correct,datev-export,False,,217,
+T00111,TH09,code,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL054,U01352,supplier,2025-02-28 12:10,2025-03-07 18:49,ST07,12+ months,yes,bug_confirmed,no,,25,13,C008,False,,correct,portal-login,False,,451,
+T00112,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL050,U01260,supplier,2025-03-02 07:27,2025-03-02 07:31,,,no,,no,4,0,5,C008,True,misleading_wording,missing,,False,,531,
+T00113,TH13,code,,handled_well,bot_only,in_app_chat,en,CL075,U01813,ap_clerk,2025-03-03 07:11,2025-03-03 07:21,,,no,,no,,0,4,C011,True,misleading_wording,correct,duplicate-invoice,False,,227,
+T00114,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL062,U01517,requester,2025-03-03 08:56,2025-03-03 19:11,ST08,12+ months,no,,no,,8,7,C015,False,,correct,"approval-stuck, urgent",False,,329,F2
+T00115,TH06,coach_team,,unnecessary_escalation,agent_only,email,de,CL006,U00122,requester,2025-03-03 14:28,2025-03-07 23:57,ST10,3-12 months,yes,works_as_designed,no,4,31,4,,True,boundary_case,correct,approval-routing,False,,1361,
+T00116,TH01,coach_users,,handled_well,bot_only,in_app_chat,de,CL031,U00748,supplier,2025-03-03 16:41,2025-03-03 16:57,,,no,,no,5,0,4,C001,False,,correct,"e-invoice, how-to",False,,776,
+T00117,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL041,U01028,ap_clerk,2025-03-03 17:59,2025-03-11 23:29,ST01,12+ months,yes,bug_confirmed,no,3,18,5,C001,False,,missing,,False,,608,F3
+T00118,TH12,other,,handled_well,agent_only,email,en,CL031,U00761,finance_admin,2025-03-03 18:15,2025-03-04 16:45,ST07,12+ months,no,,no,,10,4,,False,,correct,billing,False,,776,
+T00119,TH11,coach_users,,handled_well,bot_only,in_app_chat,en,CL062,U01516,requester,2025-03-04 07:46,2025-03-04 07:49,,,no,,no,5,0,4,C010,False,,missing,,False,,330,
+T00120,TH12,other,,handled_well,agent_only,email,en,CL004,U00074,finance_admin,2025-03-04 14:25,2025-03-05 15:19,ST09,3-12 months,no,,no,4,12,3,,False,,correct,billing,False,,1419,
+T00121,TH01,other,,handled_well,bot_only,in_app_chat,en,CL055,U01354,ap_clerk,2025-03-05 18:52,2025-03-05 19:04,,,no,,no,,0,4,C001,False,,correct,e-invoice,False,,443,
+T00122,TH03,coach_users,,unnecessary_escalation,agent_only,email,en,CL025,U00588,ap_clerk,2025-03-06 12:20,2025-03-13 15:26,ST04,0-3 months,yes,works_as_designed,no,,25,5,,False,,missing,,False,,857,F7;F8
+T00123,TH02,code,,handled_well,bot_only,in_app_chat,en,CL039,U00965,ap_clerk,2025-03-06 15:55,2025-03-06 16:06,,,no,,no,,0,3,C002,False,,correct,invoice-data,False,,625,
+T00124,TH01,code,,handled_well,agent_only,email,en,CL072,U01762,supplier,2025-03-07 09:31,2025-03-16 08:24,ST03,12+ months,yes,bug_confirmed,no,3,12,4,,False,,missing,,False,,239,F3
+T00125,TH14,coach_users,,handled_well,bot_only,in_app_chat,en,CL011,U00252,finance_admin,2025-03-07 13:21,2025-03-07 13:36,,,no,,no,,0,3,C012,True,two_problems,correct,"permissions, how-to",False,,1178,
+T00126,TH03,coach_users,,handled_well,bot_only,in_app_chat,en,CL050,U01239,ap_clerk,2025-03-07 14:59,2025-03-07 15:02,,,no,,no,,0,4,C003,False,,correct,matching-block,False,,536,
+T00127,TH15,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL021,U00482,supplier,2025-03-07 17:19,2025-03-07 18:11,ST11,3-12 months,no,,no,3,12,7,C020,False,,correct,payment-question,False,,912,F2
+T00128,TH02,code,,handled_well,bot_then_agent,in_app_chat,en,CL067,U01613,ap_clerk,2025-03-10 11:41,2025-03-18 08:36,ST02,12+ months,yes,bug_confirmed,no,3,5,7,C002,False,,correct,invoice-data,False,,280,
+T00129,TH01,other,,handled_well,bot_only,in_app_chat,en,CL049,U01222,ap_clerk,2025-03-10 13:19,2025-03-10 13:35,,,no,,no,,0,3,C001,False,,correct,e-invoice,False,,546,
+T00130,TH02,code,,handled_well,bot_only,in_app_chat,en,CL023,U00533,ap_clerk,2025-03-11 09:44,2025-03-11 09:56,,,no,,no,5,0,5,C002,True,misleading_wording,correct,"invoice-data, bug",False,,867,
+T00131,TH01,code,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL020,U00461,supplier,2025-03-11 16:35,2025-03-11 23:08,ST04,0-3 months,no,,no,,49,9,C001,False,,wrong,duplicate-invoice,False,,979,F3;F6
+T00132,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL081,U01984,ap_clerk,2025-03-12 07:27,2025-03-15 22:24,ST03,12+ months,yes,bug_confirmed,no,,16,9,C001,False,,correct,e-invoice,False,,170,F3
+T00133,TH01,code,,wrong_answer_agent,bot_then_agent,in_app_chat,de,CL025,U00557,ap_clerk,2025-03-12 16:53,2025-03-24 19:56,ST01,12+ months,yes,bug_confirmed,yes,1,23,8,C001,False,,wrong,"duplicate-invoice, bug",False,,863,F3
+T00134,TH03,coach_users,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL052,U01288,ap_clerk,2025-03-12 17:39,2025-03-12 21:18,ST03,12+ months,no,,no,,9,6,C003,True,boundary_case,wrong,urgent,False,,506,F8
+T00135,TH01,code,,wrong_answer_bot,bot_only,in_app_chat,en,CL062,U01518,supplier,2025-03-13 09:02,2025-03-13 09:15,,,no,,no,,0,4,C001,False,,correct,e-invoice,False,,339,F3
+T00136,TH03,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL037,U00928,ap_clerk,2025-03-13 09:43,2025-03-13 12:16,ST02,12+ months,no,,no,,9,6,C003,False,,correct,matching-block,False,,675,
+T00137,TH01,other,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL052,U01288,ap_clerk,2025-03-13 12:46,2025-03-14 01:14,ST02,12+ months,no,,no,,14,7,C001,False,,correct,"e-invoice, urgent",False,,507,
+T00138,TH01,code,,too_many_back_and_forths,agent_only,email,de,CL017,U00403,ap_clerk,2025-03-13 13:07,2025-03-23 20:44,ST01,12+ months,yes,bug_confirmed,no,,34,10,,False,,correct,"e-invoice, urgent",False,,1099,F3
+T00139,TH11,code,,handled_well,bot_only,in_app_chat,en,CL077,U01907,requester,2025-03-13 14:22,2025-03-13 14:36,,,no,,no,,0,3,C010,False,,correct,"free-text-request, urgent",False,,231,
+T00140,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL028,U00649,requester,2025-03-13 14:25,2025-03-13 22:58,ST07,12+ months,no,,no,,7,6,,False,,missing,,False,,822,F2
+T00141,TH07,coach_team,,too_many_back_and_forths,bot_then_agent,in_app_chat,de,CL036,U00863,finance_admin,2025-03-14 09:15,2025-03-16 18:42,ST01,12+ months,no,,no,4,54,12,C006,False,,correct,datev-export,False,,695,
+T00142,TH15,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL006,U00130,supplier,2025-03-14 12:14,2025-03-14 17:46,ST08,12+ months,no,,no,2,17,6,,False,,correct,payment-question,False,,1372,F2
+T00143,TH03,other,,handled_well,agent_only,email,en,CL005,U00093,ap_clerk,2025-03-14 12:19,2025-03-15 02:26,ST03,12+ months,no,,no,4,14,5,,False,,wrong,other,False,,1418,F8
+T00144,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL047,U01192,supplier,2025-03-14 18:20,2025-03-15 05:24,ST01,12+ months,no,,no,,8,8,C001,False,,wrong,duplicate-invoice,False,,581,F3
+T00145,TH15,other,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL067,U01609,supplier,2025-03-16 14:22,2025-03-16 17:40,ST11,3-12 months,no,,no,2,18,9,,False,,correct,payment-question,False,,286,
+T00146,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL086,U02095,requester,2025-03-17 09:17,2025-03-17 13:12,ST11,3-12 months,no,,no,5,16,6,C015,False,,correct,approval-stuck,False,,39,F2
+T00147,TH02,code,,handled_well,bot_then_agent,in_app_chat,en,CL084,U02040,ap_clerk,2025-03-17 09:29,2025-03-17 10:37,ST01,12+ months,no,,no,4,23,6,C002,False,,missing,,True,email,112,
+T00148,TH03,coach_team,,unnecessary_escalation,agent_only,email,de,CL088,U02158,ap_clerk,2025-03-18 13:17,2025-03-28 10:10,ST01,12+ months,yes,works_as_designed,no,3,13,4,,False,,missing,,False,,27,F5;F7;F8
+T00149,TH11,code,,handled_well,bot_then_agent,in_app_chat,en,CL039,U00984,requester,2025-03-18 17:35,2025-03-27 19:49,ST08,12+ months,yes,bug_confirmed,no,,13,7,C010,False,,correct,free-text-request,False,,637,
+T00150,TH03,code,,wrong_answer_agent,agent_only,email,en,CL011,U00246,ap_clerk,2025-03-19 09:02,2025-03-26 09:38,ST04,0-3 months,yes,bug_confirmed,yes,1,25,5,,False,,wrong,"setup, urgent",False,,1190,F6;F8
+T00151,TH04,code,,handled_well,agent_only,email,en,CL005,U00111,requester,2025-03-19 12:05,2025-03-20 13:36,ST09,3-12 months,no,,no,4,13,3,,True,misleading_wording,correct,"approval-stuck, urgent",False,,1423,
+T00152,TH12,other,,handled_well,agent_only,email,en,CL023,U00527,finance_admin,2025-03-19 13:32,2025-03-20 15:15,ST09,3-12 months,no,,no,3,11,5,,False,,correct,billing,False,,875,
+T00153,TH01,coach_users,,handled_well,bot_only,in_app_chat,de,CL006,U00120,supplier,2025-03-19 15:44,2025-03-19 16:00,,,no,,no,,0,4,C001,False,,correct,e-invoice,True,email,1377,
+T00154,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,de,CL003,U00054,requester,2025-03-20 13:42,2025-03-23 17:33,ST07,12+ months,no,,yes,,11,5,C015,False,,correct,approval-stuck,False,,1478,F2
+T00155,TH03,coach_users,,handled_well,bot_only,in_app_chat,en,CL090,U02218,ap_clerk,2025-03-20 16:46,2025-03-20 17:02,,,no,,no,4,0,4,C003,False,,correct,matching-block,False,,3,
+T00156,TH14,coach_team,,handled_well,bot_then_agent,in_app_chat,en,CL086,U02098,approver,2025-03-21 08:17,2025-03-21 11:02,ST07,12+ months,no,,no,,12,7,C012,False,,correct,permissions,False,,43,F5
+T00157,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL008,U00178,supplier,2025-03-21 09:48,2025-03-28 04:55,ST03,12+ months,yes,bug_confirmed,no,4,7,7,C001,False,,correct,e-invoice,False,,1341,F3
+T00158,TH03,coach_users,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL043,U01065,ap_clerk,2025-03-21 09:52,2025-03-25 10:04,ST01,12+ months,yes,works_as_designed,no,,27,8,C003,False,,correct,"matching-block, urgent",True,name,613,F7
+T00159,TH06,coach_team,,wrong_answer_bot,bot_only,in_app_chat,en,CL087,U02153,requester,2025-03-21 10:46,2025-03-21 10:59,,,no,,no,,0,3,C024,False,,correct,approval-routing,False,,37,F5
+T00160,TH14,code,,handled_well,agent_only,email,en,CL049,U01237,approver,2025-03-21 11:09,2025-03-31 17:36,ST07,12+ months,yes,bug_confirmed,no,4,12,4,,False,,missing,,False,,557,
+T00161,TH01,code,,handled_well,bot_only,in_app_chat,de,CL045,U01108,supplier,2025-03-21 12:54,2025-03-21 13:08,,,no,,no,4,0,3,C001,False,,correct,e-invoice,False,,602,F3
+T00162,TH03,coach_team,,unnecessary_escalation,agent_only,email,en,CL062,U01508,ap_clerk,2025-03-21 14:24,2025-03-27 21:57,ST01,12+ months,yes,works_as_designed,no,4,15,5,,False,,correct,matching-block,False,,347,F7
+T00163,TH13,code,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL090,U02250,ap_clerk,2025-03-21 15:30,2025-03-29 08:14,ST04,0-3 months,yes,bug_confirmed,no,,44,14,C011,False,,missing,,False,,4,F8
+T00164,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL052,U01302,requester,2025-03-21 18:40,2025-03-21 21:29,ST08,12+ months,no,,no,3,13,6,,False,,correct,approval-stuck,False,,515,F2
+T00165,TH11,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL062,U01522,requester,2025-03-24 14:52,2025-03-24 18:42,ST10,3-12 months,no,,no,4,10,6,C010,False,,missing,,False,,350,
+T00166,TH13,coach_users,,handled_well,bot_only,in_app_chat,en,CL070,U01713,ap_clerk,2025-03-24 17:28,2025-03-24 17:35,,,no,,no,4,0,4,C011,False,,missing,,True,phone,259,F8
+T00167,TH07,coach_team,,handled_well,agent_only,email,de,CL026,U00605,finance_admin,2025-03-25 13:33,2025-03-26 01:40,ST01,12+ months,no,,no,5,46,5,,False,,missing,,False,,846,
+T00168,TH01,code,,handled_well,bot_then_agent,in_app_chat,de,CL077,U01900,supplier,2025-03-25 14:28,2025-03-25 20:56,ST01,12+ months,no,,no,,11,7,C001,False,,missing,,False,,243,F3
+T00169,TH06,coach_team,,handled_well,bot_only,in_app_chat,en,CL088,U02183,requester,2025-03-25 17:04,2025-03-25 17:21,,,no,,no,4,0,3,C005,False,,missing,,False,,34,F5
+T00170,TH03,other,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL066,U01594,ap_clerk,2025-03-26 07:14,2025-03-31 01:03,ST02,12+ months,yes,works_as_designed,no,3,22,8,C003,True,misleading_wording,correct,matching-block,False,,324,F7
+T00171,TH01,coach_users,,handled_well,bot_only,in_app_chat,de,CL022,U00510,ap_clerk,2025-03-26 08:09,2025-03-26 08:24,,,no,,no,3,0,3,C001,False,,correct,e-invoice,False,,912,
+T00172,TH01,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL077,U01888,supplier,2025-03-26 12:34,2025-03-26 16:11,ST02,12+ months,no,,no,3,27,7,C001,False,,correct,e-invoice,False,,244,
+T00173,TH13,code,,handled_well,bot_only,in_app_chat,en,CL053,U01304,ap_clerk,2025-03-26 15:50,2025-03-26 16:07,,,no,,no,5,0,4,C011,False,,wrong,e-invoice,False,,505,F8
+T00174,TH01,code,,handled_well,bot_then_agent,in_app_chat,de,CL016,U00382,supplier,2025-03-27 08:36,2025-04-05 22:09,ST03,12+ months,yes,bug_confirmed,no,5,9,6,C001,False,,correct,"e-invoice, urgent",False,,1129,F3
+T00175,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL072,U01750,supplier,2025-03-27 10:25,2025-04-01 12:57,ST03,12+ months,yes,bug_confirmed,no,,25,9,C001,False,,correct,"e-invoice, bug",True,name,259,F3
+T00176,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL043,U01069,supplier,2025-03-27 11:50,2025-04-04 20:28,ST02,12+ months,yes,bug_confirmed,no,,13,6,C001,True,misleading_wording,missing,,False,,619,F3
+T00177,TH03,coach_users,,handled_well,bot_only,in_app_chat,en,CL067,U01613,ap_clerk,2025-03-27 13:20,2025-03-27 13:37,,,no,,no,,0,4,C003,False,,wrong,other,False,,297,F8
+T00178,TH06,coach_team,,too_many_back_and_forths,bot_then_agent,in_app_chat,de,CL086,U02086,finance_admin,2025-03-27 16:55,2025-03-29 04:23,ST07,12+ months,no,,no,4,29,12,C005,False,,correct,approval-routing,False,,49,F5
+T00179,TH12,other,,handled_well,bot_then_agent,in_app_chat,en,CL061,U01495,finance_admin,2025-03-28 07:12,2025-03-28 11:29,ST11,3-12 months,no,,no,,18,6,,False,,correct,billing,False,,361,
+T00180,TH10,coach_users,,handled_well,agent_only,email,en,CL035,U00844,supplier,2025-03-28 08:27,2025-03-31 19:02,ST11,3-12 months,no,,yes,4,17,3,,True,misleading_wording,missing,,False,,711,
+T00181,TH07,coach_team,,wrong_answer_agent,bot_then_agent,in_app_chat,de,CL012,U00267,finance_admin,2025-03-28 13:02,2025-03-28 17:15,ST03,12+ months,no,,no,,37,10,C006,True,two_problems,correct,datev-export,False,,1179,
+T00182,TH03,code,,too_many_back_and_forths,agent_only,email,en,CL011,U00246,ap_clerk,2025-03-28 13:46,2025-04-04 18:12,ST01,12+ months,yes,bug_confirmed,no,,29,10,,True,two_problems,correct,matching-block,True,name,1199,
+T00183,TH06,coach_team,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL081,U01986,requester,2025-03-28 18:05,2025-03-28 19:55,ST10,3-12 months,no,,no,,14,8,C005,False,,correct,approval-routing,False,,186,
+T00184,TH01,code,,too_many_back_and_forths,bot_then_agent,in_app_chat,de,CL029,U00713,supplier,2025-03-31 11:55,2025-04-04 17:11,ST01,12+ months,no,,yes,,55,13,C001,False,,correct,e-invoice,False,,812,F3
+T00185,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,de,CL003,U00057,requester,2025-03-31 12:56,2025-04-01 00:10,ST07,12+ months,no,,no,3,5,9,,False,,correct,approval-stuck,False,,1489,F2
+T00186,TH10,coach_users,,too_many_back_and_forths,agent_only,email,de,CL073,U01790,supplier,2025-03-31 13:38,2025-04-04 05:44,ST07,12+ months,no,,no,,34,9,,False,,correct,bank-details,True,iban,259,
+T00187,TH07,coach_team,,handled_well,agent_only,email,de,CL036,U00863,finance_admin,2025-03-31 14:33,2025-04-01 04:10,ST01,12+ months,no,,no,,30,3,,False,,missing,,False,,712,
+T00188,TH11,coach_users,,handled_well,bot_only,in_app_chat,de,CL076,U01856,requester,2025-03-31 14:34,2025-03-31 14:43,,,no,,no,3,0,3,C010,False,,correct,free-text-request,False,,252,
+T00189,TH04,coach_users,,wrong_answer_agent,bot_then_agent,in_app_chat,de,CL046,U01162,requester,2025-03-31 16:44,2025-03-31 18:19,ST07,12+ months,no,,no,,16,7,,False,,correct,approval-stuck,False,,602,
+T00190,TH01,code,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL023,U00522,supplier,2025-03-31 17:30,2025-04-09 12:10,ST04,0-3 months,yes,bug_confirmed,no,,25,11,C001,False,,missing,,False,,887,F3
+T00191,TH03,coach_users,,handled_well,bot_only,in_app_chat,en,CL009,U00201,ap_clerk,2025-04-01 10:51,2025-04-01 10:57,,,no,,no,3,0,4,C003,False,,correct,matching-block,False,,1266,
+T00192,TH01,code,,wrong_answer_agent,agent_only,email,de,CL026,U00606,ap_clerk,2025-04-01 13:49,2025-04-10 08:07,ST01,12+ months,yes,bug_confirmed,no,3,8,4,,False,,correct,e-invoice,False,,853,F3
+T00193,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL088,U02183,requester,2025-04-01 15:28,2025-04-01 18:22,ST07,12+ months,no,,no,2,26,7,,False,,missing,,True,iban,41,F2
+T00194,TH03,coach_users,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL055,U01354,ap_clerk,2025-04-01 16:01,2025-04-01 18:29,ST04,0-3 months,no,,no,,12,6,C003,False,,correct,matching-block,False,,470,
+T00195,TH04,other,,handled_well,bot_then_agent,in_app_chat,en,CL067,U01625,requester,2025-04-02 08:48,2025-04-02 11:28,ST10,3-12 months,no,,no,,11,6,,True,two_problems,correct,approval-stuck,False,,303,
+T00196,TH01,code,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL038,U00952,supplier,2025-04-02 09:54,2025-04-11 22:55,ST01,12+ months,yes,bug_confirmed,no,,35,11,C001,False,,correct,e-invoice,False,,667,F3
+T00197,TH09,coach_users,,wrong_answer_bot,bot_only,in_app_chat,en,CL081,U01975,supplier,2025-04-02 11:47,2025-04-02 12:04,,,no,,no,,0,5,C023,False,,correct,portal-login,False,,191,
+T00198,TH11,other,,unnecessary_escalation,agent_only,email,en,CL026,U00616,requester,2025-04-02 14:28,2025-04-06 10:04,ST09,3-12 months,yes,works_as_designed,no,,22,5,,False,,correct,"free-text-request, urgent",False,,854,
+T00199,TH15,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL026,U00614,supplier,2025-04-02 16:02,2025-04-03 05:53,ST09,3-12 months,no,,no,,6,8,C020,False,,correct,payment-question,False,,854,F2
+T00200,TH10,coach_team,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL088,U02174,ap_clerk,2025-04-03 07:06,2025-04-06 10:23,ST09,3-12 months,no,,no,2,8,12,C009,False,,wrong,urgent,False,,43,F5
+T00201,TH09,coach_users,,wrong_answer_bot,bot_only,in_app_chat,de,CL038,U00939,supplier,2025-04-03 10:39,2025-04-03 10:45,,,no,,no,,0,4,C024,False,,missing,,False,,668,
+T00202,TH03,coach_team,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL069,U01684,ap_clerk,2025-04-03 12:38,2025-04-08 13:01,ST03,12+ months,yes,works_as_designed,no,,30,8,C003,True,misleading_wording,correct,"matching-block, urgent",False,,269,F7
+T00203,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL068,U01642,supplier,2025-04-03 16:04,2025-04-11 01:48,ST04,0-3 months,yes,bug_confirmed,no,,20,6,C001,False,,correct,"e-invoice, bug",False,,280,F3
+T00204,TH03,unclear,coach_users,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL010,U00203,ap_clerk,2025-04-04 13:41,2025-04-06 05:42,ST04,0-3 months,no,,yes,,13,6,,False,,missing,,True,name,1257,F6;F8
+T00205,TH06,coach_team,,handled_well,bot_only,in_app_chat,en,CL088,U02166,finance_admin,2025-04-05 15:31,2025-04-05 15:44,,,no,,no,,0,4,C005,False,,missing,,False,,45,F5
+T00206,TH06,coach_team,,handled_well,bot_only,in_app_chat,en,CL092,U02286,finance_admin,2025-04-07 07:54,2025-04-07 08:10,,,no,,no,4,0,3,C005,False,,correct,"approval-routing, urgent",False,,14,F5
+T00207,TH01,code,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL065,U01563,ap_clerk,2025-04-07 08:50,2025-04-09 15:01,ST03,12+ months,no,,yes,3,11,7,C001,False,,wrong,duplicate-invoice,False,,341,F3
+T00208,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL037,U00908,supplier,2025-04-07 10:01,2025-04-13 02:20,ST02,12+ months,yes,bug_confirmed,no,,18,7,C001,False,,correct,e-invoice,False,,700,F3
+T00209,TH13,code,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL066,U01594,ap_clerk,2025-04-07 11:13,2025-04-18 01:07,ST03,12+ months,yes,bug_confirmed,yes,2,20,9,C011,False,,correct,duplicate-invoice,True,name,336,
+T00210,TH07,other,,handled_well,bot_then_agent,in_app_chat,de,CL052,U01278,finance_admin,2025-04-07 11:35,2025-04-07 14:35,ST01,12+ months,no,,no,5,11,5,C006,False,,correct,datev-export,False,,532,
+T00211,TH01,coach_users,,handled_well,bot_only,in_app_chat,de,CL068,U01653,supplier,2025-04-07 17:47,2025-04-07 18:00,,,no,,no,5,0,4,C001,False,,correct,"e-invoice, how-to",False,,284,
+T00212,TH15,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,de,CL074,U01796,supplier,2025-04-07 18:45,2025-04-08 00:03,ST10,3-12 months,no,,no,,12,9,C020,False,,correct,"payment-question, urgent",False,,266,F2
+T00213,TH01,code,,handled_well,agent_only,email,en,CL021,U00492,supplier,2025-04-08 08:02,2025-04-16 19:32,ST01,12+ months,yes,bug_confirmed,no,4,9,3,,False,,wrong,"how-to, bug",False,,944,F3
+T00214,TH03,coach_users,,handled_well,bot_only,in_app_chat,de,CL024,U00538,ap_clerk,2025-04-08 08:16,2025-04-08 08:29,,,no,,no,3,0,4,C003,False,,wrong,how-to,False,,890,F8
+T00215,TH06,coach_team,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL087,U02155,requester,2025-04-08 13:25,2025-04-08 16:58,ST10,3-12 months,no,,no,2,24,9,C005,False,,correct,approval-routing,False,,55,F5
+T00216,TH02,code,,handled_well,agent_only,email,en,CL089,U02200,ap_clerk,2025-04-08 16:59,2025-04-14 22:01,ST03,12+ months,yes,bug_confirmed,no,,25,3,,False,,correct,invoice-data,False,,36,
+T00217,TH01,code,,handled_well,bot_then_agent,in_app_chat,de,CL028,U00651,ap_clerk,2025-04-09 08:37,2025-04-09 22:56,ST01,12+ months,no,,no,3,18,5,C001,False,,correct,e-invoice,False,,849,F3
+T00218,TH02,coach_users,,handled_well,bot_only,in_app_chat,en,CL089,U02192,ap_clerk,2025-04-09 08:57,2025-04-09 09:03,,,no,,no,5,0,5,C002,False,,correct,invoice-data,False,,37,
+T00219,TH14,coach_team,,handled_well,bot_only,in_app_chat,en,CL092,U02286,finance_admin,2025-04-09 12:21,2025-04-09 12:29,,,no,,no,,0,4,C012,False,,wrong,setup,False,,16,F5
+T00220,TH11,coach_team,,unnecessary_escalation,agent_only,email,en,CL056,U01392,requester,2025-04-09 13:13,2025-04-14 08:52,ST11,3-12 months,yes,works_as_designed,no,,25,5,,False,,wrong,setup,False,,475,
+T00221,TH01,coach_users,,handled_well,bot_only,in_app_chat,en,CL035,U00862,supplier,2025-04-10 12:58,2025-04-10 13:14,,,no,,no,,0,3,C001,False,,missing,,False,,724,
+T00222,TH10,coach_users,,handled_well,bot_only,in_app_chat,en,CL068,U01669,ap_clerk,2025-04-10 15:46,2025-04-10 15:58,,,no,,no,3,0,5,C009,False,,correct,bank-details,False,,287,
+T00223,TH01,coach_users,,handled_well,bot_only,in_app_chat,en,CL003,U00065,supplier,2025-04-11 07:18,2025-04-11 07:25,,,no,,no,5,0,3,C001,True,misleading_wording,correct,e-invoice,False,,1500,
+T00224,TH11,coach_users,,handled_well,bot_only,in_app_chat,en,CL019,U00445,requester,2025-04-11 09:36,2025-04-11 09:53,,,no,,no,4,0,3,C010,False,,missing,,False,,1029,
+T00225,TH07,coach_team,,handled_well,bot_then_agent,in_app_chat,en,CL082,U01997,finance_admin,2025-04-11 16:26,2025-04-12 02:12,ST01,12+ months,no,,no,5,23,7,C006,False,,correct,datev-export,False,,165,
+T00226,TH15,unclear,coach_users,handled_well,agent_only,email,en,CL057,U01402,supplier,2025-04-12 11:06,2025-04-14 02:53,ST11,3-12 months,no,,no,,19,4,,False,,correct,payment-question,False,,467,
+T00227,TH15,coach_users,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL014,U00316,supplier,2025-04-13 13:09,2025-04-15 20:45,ST11,3-12 months,no,,yes,,23,8,,False,,missing,,True,email,1166,
+T00228,TH14,unclear,coach_team,handled_well,bot_only,in_app_chat,de,CL071,U01729,approver,2025-04-14 08:19,2025-04-14 08:23,,,no,,no,,0,3,,False,,wrong,approval-stuck,False,,279,
+T00229,TH03,coach_team,,unnecessary_escalation,agent_only,email,de,CL088,U02158,ap_clerk,2025-04-14 09:30,2025-04-21 12:46,ST01,12+ months,yes,works_as_designed,no,3,7,6,,False,,missing,,True,email,54,F5;F7;F8
+T00230,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL050,U01259,requester,2025-04-14 12:49,2025-04-14 18:17,ST07,12+ months,no,,no,,15,6,C015,False,,correct,"approval-stuck, how-to",False,,574,F2
+T00231,TH09,unclear,coach_users,handled_well,bot_only,in_app_chat,en,CL052,U01286,supplier,2025-04-15 07:56,2025-04-15 08:13,,,no,,no,,0,5,,False,,correct,portal-login,False,,540,
+T00232,TH03,coach_users,,wrong_answer_bot,bot_only,in_app_chat,en,CL089,U02200,ap_clerk,2025-04-16 08:17,2025-04-18 12:09,,,no,,yes,3,0,5,C017,False,,correct,matching-block,False,,44,
+T00233,TH03,coach_users,,handled_well,bot_only,in_app_chat,en,CL060,U01474,ap_clerk,2025-04-16 12:08,2025-04-16 12:13,,,no,,no,4,0,3,C003,False,,correct,matching-block,False,,413,
+T00234,TH11,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL057,U01420,requester,2025-04-16 14:06,2025-04-16 16:15,ST11,3-12 months,no,,no,,42,5,C010,False,,correct,free-text-request,True,iban,471,
+T00235,TH01,coach_team,,handled_well,agent_only,email,de,CL064,U01554,supplier,2025-04-17 10:24,2025-04-17 20:46,ST03,12+ months,no,,no,,18,3,,False,,missing,,False,,356,
+T00236,TH14,coach_team,,handled_well,bot_only,in_app_chat,en,CL086,U02112,approver,2025-04-17 11:49,2025-04-17 11:54,,,no,,no,,0,4,C012,False,,correct,permissions,False,,70,F5
+T00237,TH10,other,,handled_well,bot_only,in_app_chat,en,CL006,U00130,supplier,2025-04-17 12:35,2025-04-17 12:40,,,no,,no,,0,3,C009,True,two_problems,correct,bank-details,False,,1406,
+T00238,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL038,U00944,supplier,2025-04-18 07:11,2025-04-18 07:24,,,no,,no,,0,4,C008,False,,correct,portal-login,False,,683,
+T00239,TH06,coach_team,,handled_well,agent_only,email,en,CL086,U02095,requester,2025-04-18 07:36,2025-04-19 02:22,ST09,3-12 months,no,,no,3,12,3,,False,,correct,approval-routing,False,,71,F5
+T00240,TH01,other,,handled_well,bot_only,in_app_chat,en,CL024,U00543,ap_clerk,2025-04-18 11:48,2025-04-18 11:53,,,no,,no,,0,3,C001,True,boundary_case,correct,e-invoice,False,,900,
+T00241,TH07,code,,wrong_answer_bot,bot_then_agent,in_app_chat,de,CL032,U00762,finance_admin,2025-04-18 12:43,2025-04-18 15:02,ST01,12+ months,no,,no,,17,7,C006,False,,correct,datev-export,False,,814,
+T00242,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL084,U02032,ap_clerk,2025-04-21 08:45,2025-04-27 05:43,ST03,12+ months,yes,bug_confirmed,no,,24,8,C001,False,,missing,,False,,147,F3
+T00243,TH13,code,,handled_well,bot_then_agent,in_app_chat,en,CL039,U00965,ap_clerk,2025-04-21 10:52,2025-04-29 19:47,ST04,0-3 months,yes,bug_confirmed,no,,43,7,C011,False,,correct,"duplicate-invoice, bug",False,,671,
+T00244,TH03,coach_team,,wrong_answer_agent,bot_then_agent,in_app_chat,de,CL036,U00864,ap_clerk,2025-04-21 12:43,2025-04-23 04:16,ST01,12+ months,no,,yes,2,25,7,C003,True,boundary_case,correct,matching-block,False,,733,
+T00245,TH07,other,,too_many_back_and_forths,agent_only,email,de,CL052,U01278,finance_admin,2025-04-21 16:34,2025-04-26 10:56,ST03,12+ months,no,,no,,49,10,,False,,correct,datev-export,False,,546,
+T00246,TH01,code,,handled_well,agent_only,email,en,CL014,U00313,ap_clerk,2025-04-22 13:56,2025-04-30 05:00,ST01,12+ months,yes,bug_confirmed,no,4,18,3,,False,,wrong,bug,False,,1175,F3
+T00247,TH01,code,,handled_well,bot_only,in_app_chat,en,CL045,U01112,supplier,2025-04-22 14:02,2025-04-22 14:16,,,no,,no,3,0,3,C001,False,,wrong,invoice-data,False,,634,F3
+T00248,TH02,other,,handled_well,bot_only,in_app_chat,en,CL058,U01446,ap_clerk,2025-04-22 17:57,2025-04-22 18:14,,,no,,no,5,0,4,C002,False,,correct,invoice-data,True,iban,456,
+T00249,TH13,code,,handled_well,agent_only,email,en,CL049,U01230,ap_clerk,2025-04-22 18:56,2025-04-26 12:18,ST01,12+ months,yes,bug_confirmed,no,5,8,5,,False,,wrong,e-invoice,False,,589,F8
+T00250,TH01,code,,handled_well,bot_then_agent,in_app_chat,de,CL017,U00388,supplier,2025-04-23 09:46,2025-04-23 12:47,ST01,12+ months,no,,no,3,8,8,C001,False,,correct,e-invoice,False,,1140,F3
+T00251,TH14,code,,wrong_answer_agent,bot_then_agent,in_app_chat,de,CL051,U01271,approver,2025-04-23 15:15,2025-05-06 18:34,ST10,3-12 months,yes,bug_confirmed,yes,2,20,7,C012,False,,correct,permissions,False,,548,
+T00252,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL039,U00965,ap_clerk,2025-04-23 17:09,2025-05-02 03:47,ST03,12+ months,yes,bug_confirmed,no,,11,5,C001,False,,correct,e-invoice,False,,673,F3
+T00253,TH03,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL014,U00313,ap_clerk,2025-04-24 15:11,2025-04-24 23:20,ST02,12+ months,no,,no,4,10,6,C003,False,,correct,matching-block,True,name,1177,
+T00254,TH01,code,,handled_well,agent_only,email,en,CL085,U02060,supplier,2025-04-24 17:04,2025-05-02 22:31,ST02,12+ months,yes,bug_confirmed,no,,16,4,,False,,wrong,duplicate-invoice,False,,147,F3
+T00255,TH15,other,,handled_well,bot_then_agent,in_app_chat,en,CL033,U00790,supplier,2025-04-25 08:21,2025-04-25 12:26,ST07,12+ months,no,,no,,18,5,,False,,correct,payment-question,False,,799,
+T00256,TH03,coach_users,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL035,U00841,ap_clerk,2025-04-25 10:56,2025-05-05 11:06,ST02,12+ months,yes,works_as_designed,no,3,29,8,C003,False,,correct,matching-block,False,,739,F7
+T00257,TH01,other,,handled_well,bot_only,in_app_chat,en,CL051,U01266,supplier,2025-04-25 14:26,2025-04-25 14:33,,,no,,no,4,0,3,C001,False,,correct,e-invoice,False,,550,
+T00258,TH10,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL057,U01403,supplier,2025-04-25 17:48,2025-04-28 19:20,ST09,3-12 months,no,,yes,4,17,6,C009,False,,correct,bank-details,True,iban,480,
+T00259,TH01,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL092,U02287,ap_clerk,2025-04-27 11:37,2025-04-27 16:03,ST03,12+ months,no,,no,,8,8,C001,False,,correct,e-invoice,True,name,34,
+T00260,TH03,coach_users,,wrong_answer_agent,bot_then_agent,in_app_chat,de,CL001,U00022,ap_clerk,2025-04-27 13:32,2025-04-27 19:31,ST01,12+ months,no,,no,,36,10,C003,False,,wrong,urgent,False,,1703,F8
+T00261,TH14,code,,handled_well,bot_then_agent,in_app_chat,en,CL067,U01623,approver,2025-04-27 14:38,2025-04-27 21:06,ST10,3-12 months,no,,no,,26,8,C012,False,,correct,permissions,False,,328,
+T00262,TH14,coach_team,,handled_well,bot_then_agent,in_app_chat,en,CL086,U02099,approver,2025-04-28 11:34,2025-04-28 18:14,ST09,3-12 months,no,,no,4,4,8,C012,False,,wrong,approval-rules,False,,81,F5
+T00263,TH03,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL046,U01173,ap_clerk,2025-04-28 16:19,2025-04-29 10:37,ST01,12+ months,no,,no,4,7,7,C003,False,,missing,,False,,630,F8
+T00264,TH12,other,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL023,U00527,finance_admin,2025-04-28 17:43,2025-04-28 23:27,ST11,3-12 months,no,,no,,23,7,C021,False,,correct,billing,False,,915,
+T00265,TH12,other,,wrong_answer_agent,agent_only,email,en,CL029,U00671,finance_admin,2025-04-28 18:53,2025-04-30 01:41,ST09,3-12 months,no,,no,3,38,4,,False,,correct,billing,False,,840,
+T00266,TH03,coach_users,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL025,U00588,ap_clerk,2025-04-29 09:13,2025-04-29 14:02,ST04,0-3 months,no,,no,2,18,8,C003,False,,correct,matching-block,False,,911,F6
+T00267,TH07,coach_team,,unnecessary_escalation,agent_only,email,en,CL039,U00975,finance_admin,2025-04-29 10:37,2025-05-10 08:06,ST02,12+ months,yes,works_as_designed,no,,32,5,,False,,correct,datev-export,False,,679,
+T00268,TH07,coach_team,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL088,U02166,finance_admin,2025-04-29 14:06,2025-05-01 12:31,ST04,0-3 months,no,,yes,3,49,9,C006,False,,correct,datev-export,False,,69,F5;F6
+T00269,TH13,code,,handled_well,bot_then_agent,in_app_chat,en,CL039,U00988,ap_clerk,2025-04-29 14:34,2025-05-05 09:00,ST01,12+ months,yes,bug_confirmed,no,5,8,7,C011,False,,correct,duplicate-invoice,False,,679,
+T00270,TH07,code,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL060,U01473,finance_admin,2025-04-29 15:59,2025-05-01 23:44,ST01,12+ months,no,,no,,22,12,C006,False,,correct,datev-export,False,,426,
+T00271,TH11,coach_users,,handled_well,bot_only,in_app_chat,en,CL045,U01118,requester,2025-04-29 16:22,2025-04-29 16:31,,,no,,no,5,0,3,C010,False,,missing,,False,,641,
+T00272,TH04,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL067,U01630,requester,2025-04-29 18:11,2025-04-29 21:07,ST10,3-12 months,no,,no,,9,7,,False,,correct,approval-stuck,False,,330,
+T00273,TH02,code,,handled_well,agent_only,email,en,CL093,U02317,ap_clerk,2025-04-30 08:10,2025-04-30 15:56,ST03,12+ months,no,,no,,17,4,,False,,correct,"invoice-data, bug",False,,26,
+T00274,TH02,code,,wrong_answer_bot,bot_only,in_app_chat,en,CL082,U01988,ap_clerk,2025-04-30 14:11,2025-04-30 14:19,,,no,,no,1,0,4,C002,True,two_problems,missing,,False,,184,
+T00275,TH12,other,,wrong_answer_agent,agent_only,email,en,CL042,U01050,finance_admin,2025-04-30 15:05,2025-05-01 10:11,ST12,0-3 months,no,,no,2,26,5,,True,misleading_wording,correct,billing,False,,665,F6
+T00276,TH07,coach_team,,too_many_back_and_forths,agent_only,email,de,CL039,U01004,finance_admin,2025-05-01 09:24,2025-05-06 11:40,ST01,12+ months,no,,yes,,68,8,,False,,correct,datev-export,False,,681,
+T00277,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL003,U00044,ap_clerk,2025-05-01 09:42,2025-05-06 11:58,ST03,12+ months,yes,bug_confirmed,no,4,5,6,C001,False,,correct,e-invoice,True,name,1520,F3
+T00278,TH01,code,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL075,U01813,ap_clerk,2025-05-02 09:45,2025-05-07 19:37,ST01,12+ months,yes,bug_confirmed,no,2,22,8,C022,False,,correct,e-invoice,False,,287,F3
+T00279,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL019,U00446,requester,2025-05-02 12:22,2025-05-02 16:30,ST07,12+ months,no,,no,,33,7,,False,,correct,approval-stuck,False,,1050,F2
+T00280,TH09,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL065,U01574,supplier,2025-05-02 13:19,2025-05-03 20:58,ST07,12+ months,no,,no,3,26,9,C008,True,two_problems,correct,"portal-login, how-to",True,email,366,
+T00281,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL068,U01639,ap_clerk,2025-05-02 14:18,2025-05-02 15:42,ST04,0-3 months,no,,no,,34,6,C001,False,,missing,,False,,309,F3
+T00282,TH01,code,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL077,U01901,supplier,2025-05-02 14:42,2025-05-06 11:12,ST01,12+ months,yes,bug_confirmed,no,2,21,7,C001,False,,wrong,bug,False,,281,F3
+T00283,TH03,coach_team,,handled_well,agent_only,email,en,CL043,U01065,ap_clerk,2025-05-02 17:12,2025-05-03 12:23,ST02,12+ months,no,,no,,8,4,,False,,missing,,True,name,655,F8
+T00284,TH15,other,,handled_well,agent_only,email,en,CL067,U01607,supplier,2025-05-03 16:32,2025-05-04 06:50,ST09,3-12 months,no,,no,,14,5,,False,,correct,"payment-question, urgent",True,phone,334,
+T00285,TH12,other,,handled_well,bot_only,in_app_chat,en,CL068,U01673,finance_admin,2025-05-05 08:47,2025-05-05 09:04,,,no,,no,4,0,5,,False,,correct,billing,False,,312,
+T00286,TH13,coach_users,,wrong_answer_bot,bot_only,in_app_chat,en,CL003,U00056,ap_clerk,2025-05-05 08:55,2025-05-05 09:11,,,no,,no,2,0,3,C011,False,,correct,"duplicate-invoice, how-to",False,,1524,
+T00287,TH01,coach_users,,handled_well,bot_only,in_app_chat,en,CL014,U00333,supplier,2025-05-05 13:40,2025-05-05 13:43,,,no,,no,,0,4,C001,False,,correct,e-invoice,False,,1188,
+T00288,TH12,other,,handled_well,bot_then_agent,in_app_chat,en,CL053,U01318,finance_admin,2025-05-05 18:08,2025-05-06 04:14,ST09,3-12 months,no,,no,4,15,6,,False,,correct,billing,False,,545,
+T00289,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL058,U01448,requester,2025-05-05 18:35,2025-05-05 20:18,ST11,3-12 months,no,,no,2,7,6,,False,,missing,,False,,469,F2
+T00290,TH11,code,,handled_well,agent_only,email,en,CL039,U00971,requester,2025-05-07 16:46,2025-05-18 20:07,ST11,3-12 months,yes,bug_confirmed,no,4,14,4,,True,boundary_case,correct,free-text-request,False,,687,
+T00291,TH04,coach_users,,handled_well,bot_only,in_app_chat,en,CL041,U01038,requester,2025-05-08 07:52,2025-05-08 07:57,,,no,,no,,0,3,,False,,wrong,"permissions, urgent",False,,674,
+T00292,TH07,coach_team,,handled_well,agent_only,email,en,CL088,U02157,finance_admin,2025-05-08 10:06,2025-05-09 00:52,ST04,3-12 months,no,,no,,29,4,,False,,missing,,False,,78,F5
+T00293,TH09,coach_users,,handled_well,bot_only,in_app_chat,de,CL020,U00465,supplier,2025-05-08 14:03,2025-05-08 14:14,,,no,,no,,0,3,C008,False,,correct,portal-login,False,,1037,
+T00294,TH15,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL069,U01688,supplier,2025-05-08 14:04,2025-05-08 16:49,ST09,12+ months,no,,no,,12,9,,False,,missing,,False,,304,F2
+T00295,TH01,code,,wrong_answer_agent,bot_then_agent,in_app_chat,de,CL073,U01790,supplier,2025-05-08 15:27,2025-05-18 14:28,ST01,12+ months,yes,bug_confirmed,yes,,25,8,C001,False,,correct,e-invoice,False,,297,F3
+T00296,TH10,coach_users,,handled_well,bot_only,in_app_chat,en,CL039,U01003,supplier,2025-05-12 10:13,2025-05-12 10:29,,,no,,no,,0,4,C009,False,,wrong,portal-login,False,,692,
+T00297,TH07,code,,handled_well,bot_only,in_app_chat,de,CL051,U01261,finance_admin,2025-05-12 12:28,2025-05-12 12:36,,,no,,no,,0,5,C006,True,two_problems,correct,datev-export,False,,567,
+T00298,TH01,other,,handled_well,agent_only,email,en,CL011,U00265,supplier,2025-05-12 17:44,2025-05-13 03:28,ST04,3-12 months,no,,no,,8,5,,False,,correct,e-invoice,False,,1244,
+T00299,TH15,other,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL016,U00378,supplier,2025-05-12 18:07,2025-05-20 20:50,ST11,3-12 months,yes,works_as_designed,no,2,16,7,,True,misleading_wording,correct,payment-question,True,name,1175,
+T00300,TH01,code,,handled_well,agent_only,email,en,CL063,U01528,supplier,2025-05-13 18:19,2025-05-18 20:34,ST04,3-12 months,yes,bug_confirmed,no,4,11,4,,False,,correct,e-invoice,False,,390,F3
+T00301,TH06,coach_team,,handled_well,bot_only,in_app_chat,en,CL096,U02405,requester,2025-05-14 08:12,2025-05-14 08:27,,,no,,no,,0,3,C005,False,,correct,approval-routing,False,,7,F5
+T00302,TH11,unclear,coach_users,handled_well,bot_only,in_app_chat,de,CL076,U01863,requester,2025-05-14 09:08,2025-05-14 09:19,,,no,,no,,0,4,,False,,correct,free-text-request,True,email,296,
+T00303,TH09,unclear,coach_users,handled_well,bot_only,in_app_chat,en,CL016,U00378,supplier,2025-05-14 14:18,2025-05-14 14:33,,,no,,no,4,0,3,,False,,correct,portal-login,False,,1177,
+T00304,TH09,other,,handled_well,bot_only,in_app_chat,en,CL062,U01515,supplier,2025-05-14 16:59,2025-05-17 15:13,,,no,,yes,4,0,3,C008,False,,correct,portal-login,False,,401,
+T00305,TH13,code,,handled_well,bot_then_agent,in_app_chat,en,CL080,U01950,ap_clerk,2025-05-15 07:02,2025-05-15 10:10,ST01,12+ months,no,,no,,20,7,C011,False,,correct,duplicate-invoice,False,,245,
+T00306,TH02,unclear,code,handled_well,agent_only,email,en,CL050,U01239,ap_clerk,2025-05-15 12:19,2025-05-16 16:42,ST04,3-12 months,no,,no,3,24,3,,False,,correct,invoice-data,False,,605,
+T00307,TH12,other,,wrong_answer_agent,agent_only,email,en,CL044,U01091,finance_admin,2025-05-16 18:23,2025-05-19 20:23,ST10,3-12 months,no,,yes,,6,4,,False,,wrong,urgent,False,,668,
+T00308,TH13,code,,handled_well,agent_only,email,en,CL003,U00056,ap_clerk,2025-05-16 18:50,2025-05-27 01:50,ST02,12+ months,yes,bug_confirmed,no,4,22,3,,False,,correct,duplicate-invoice,False,,1535,
+T00309,TH14,coach_team,,handled_well,agent_only,email,en,CL088,U02175,approver,2025-05-17 07:31,2025-05-18 10:01,ST10,3-12 months,no,,no,,36,4,,False,,correct,permissions,False,,87,F5
+T00310,TH04,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL083,U02018,requester,2025-05-18 17:31,2025-05-18 22:25,ST08,12+ months,no,,no,4,5,8,,False,,missing,,False,,177,
+T00311,TH03,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,de,CL012,U00275,ap_clerk,2025-05-19 08:49,2025-05-19 12:01,ST03,12+ months,no,,no,4,11,8,C003,False,,correct,matching-block,False,,1231,
+T00312,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL066,U01581,supplier,2025-05-19 11:33,2025-05-19 11:45,,,no,,no,4,0,3,C008,False,,correct,portal-login,False,,378,
+T00313,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL063,U01539,supplier,2025-05-19 12:14,2025-05-23 08:29,ST01,12+ months,yes,bug_confirmed,no,,8,7,C001,False,,wrong,duplicate-invoice,False,,396,F3
+T00314,TH03,coach_users,,handled_well,bot_only,in_app_chat,en,CL050,U01245,ap_clerk,2025-05-19 12:21,2025-05-19 12:35,,,no,,no,,0,5,C003,False,,correct,matching-block,False,,609,
+T00315,TH02,code,,handled_well,bot_only,in_app_chat,en,CL050,U01249,ap_clerk,2025-05-19 13:14,2025-05-19 13:20,,,no,,no,,0,5,C002,False,,correct,"invoice-data, bug",False,,609,
+T00316,TH02,code,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL053,U01319,ap_clerk,2025-05-19 13:43,2025-05-29 05:44,ST01,12+ months,yes,bug_confirmed,no,,9,12,C002,False,,missing,,False,,559,
+T00317,TH02,other,,handled_well,bot_only,in_app_chat,de,CL076,U01834,ap_clerk,2025-05-19 16:13,2025-05-19 16:22,,,no,,no,4,0,5,C002,False,,correct,invoice-data,False,,301,
+T00318,TH11,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL050,U01255,requester,2025-05-19 17:42,2025-05-20 02:04,ST11,3-12 months,no,,no,,10,8,C010,False,,correct,"free-text-request, how-to",False,,609,
+T00319,TH01,coach_users,,handled_well,bot_only,in_app_chat,en,CL022,U00501,ap_clerk,2025-05-20 07:22,2025-05-22 03:54,,,no,,yes,3,0,5,C001,False,,correct,e-invoice,False,,967,
+T00320,TH01,code,,handled_well,bot_then_agent,in_app_chat,de,CL007,U00146,ap_clerk,2025-05-20 10:36,2025-05-30 00:24,ST03,12+ months,yes,bug_confirmed,no,,13,7,C001,False,,correct,"e-invoice, urgent",False,,1414,F3
+T00321,TH11,coach_users,,handled_well,bot_only,in_app_chat,en,CL025,U00563,requester,2025-05-20 11:10,2025-05-20 11:21,,,no,,no,,0,3,C010,False,,correct,free-text-request,False,,932,
+T00322,TH15,coach_users,,handled_well,bot_only,in_app_chat,de,CL068,U01654,supplier,2025-05-20 11:47,2025-05-20 12:04,,,no,,no,3,0,5,,False,,correct,payment-question,False,,327,
+T00323,TH07,code,,handled_well,bot_then_agent,in_app_chat,en,CL093,U02316,finance_admin,2025-05-20 13:42,2025-05-29 04:38,ST03,12+ months,yes,bug_confirmed,no,,13,8,C006,False,,correct,datev-export,False,,46,
+T00324,TH13,coach_users,,handled_well,bot_only,in_app_chat,en,CL025,U00588,ap_clerk,2025-05-20 15:53,2025-05-20 16:03,,,no,,no,,0,5,C011,True,boundary_case,missing,,False,,932,F8
+T00325,TH15,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL062,U01512,supplier,2025-05-20 17:33,2025-05-20 22:38,ST10,3-12 months,no,,no,2,31,8,C020,False,,correct,payment-question,False,,407,F2
+T00326,TH07,other,,handled_well,bot_then_agent,in_app_chat,de,CL074,U01791,finance_admin,2025-05-21 14:03,2025-05-21 16:09,ST01,12+ months,no,,no,3,20,7,C006,False,,correct,datev-export,False,,310,
+T00327,TH01,code,,handled_well,bot_only,in_app_chat,de,CL010,U00232,ap_clerk,2025-05-21 16:27,2025-05-21 16:37,,,no,,no,,0,3,C001,False,,missing,,False,,1304,F3
+T00328,TH03,code,,handled_well,agent_only,email,en,CL033,U00780,ap_clerk,2025-05-23 07:56,2025-05-24 13:56,ST03,12+ months,no,,no,4,7,4,,False,,wrong,urgent,False,,827,F8
+T00329,TH01,code,,handled_well,agent_only,email,en,CL012,U00273,supplier,2025-05-23 08:09,2025-05-30 10:45,ST03,12+ months,yes,bug_confirmed,yes,4,11,4,,True,misleading_wording,correct,e-invoice,False,,1235,F3
+T00330,TH12,other,,handled_well,agent_only,email,en,CL045,U01117,finance_admin,2025-05-23 08:32,2025-05-24 04:20,ST07,12+ months,no,,no,,17,3,,True,two_problems,correct,billing,False,,665,
+T00331,TH02,code,,handled_well,bot_only,in_app_chat,en,CL087,U02141,ap_clerk,2025-05-23 12:48,2025-05-23 13:03,,,no,,no,,0,5,C002,False,,correct,invoice-data,False,,100,
+T00332,TH01,code,,handled_well,agent_only,email,de,CL032,U00767,supplier,2025-05-23 17:03,2025-06-04 03:37,ST01,12+ months,yes,bug_confirmed,yes,,23,4,,False,,correct,e-invoice,False,,849,F3
+T00333,TH03,coach_users,,handled_well,agent_only,email,en,CL064,U01561,ap_clerk,2025-05-24 13:34,2025-05-25 14:32,ST03,12+ months,no,,no,,16,4,,False,,correct,"matching-block, how-to",False,,393,
+T00334,TH07,code,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL039,U00997,finance_admin,2025-05-25 11:31,2025-05-25 15:49,ST04,3-12 months,no,,no,,80,6,C025,False,,missing,,False,,705,
+T00335,TH06,coach_team,,handled_well,bot_only,in_app_chat,en,CL053,U01321,requester,2025-05-26 09:51,2025-05-26 10:03,,,no,,no,5,0,3,C005,False,,correct,approval-routing,False,,566,
+T00336,TH14,unclear,coach_users,handled_well,bot_then_agent,in_app_chat,en,CL007,U00135,approver,2025-05-27 09:49,2025-05-29 22:19,ST08,12+ months,no,,yes,5,9,6,,False,,correct,permissions,False,,1421,
+T00337,TH06,coach_team,,too_many_back_and_forths,bot_then_agent,in_app_chat,de,CL095,U02372,requester,2025-05-27 09:52,2025-05-29 11:20,ST10,3-12 months,no,,no,,35,12,C005,False,,correct,approval-routing,False,,36,F5
+T00338,TH07,other,,too_many_back_and_forths,agent_only,email,en,CL082,U01987,finance_admin,2025-05-27 12:20,2025-05-30 10:33,ST04,3-12 months,no,,no,2,21,8,,False,,correct,datev-export,False,,211,
+T00339,TH03,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,de,CL016,U00369,ap_clerk,2025-05-27 15:04,2025-05-27 18:18,ST01,12+ months,no,,no,,12,7,C003,False,,missing,,True,name,1190,F8
+T00340,TH02,code,,handled_well,bot_then_agent,in_app_chat,de,CL009,U00181,ap_clerk,2025-05-27 17:02,2025-06-01 00:30,ST01,12+ months,yes,bug_confirmed,no,,9,6,C002,False,,wrong,"e-invoice, bug",False,,1322,
+T00341,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL083,U02023,requester,2025-05-28 07:23,2025-05-28 11:35,ST11,3-12 months,no,,no,,14,8,C015,False,,correct,approval-stuck,False,,187,F2
+T00342,TH13,code,,handled_well,bot_then_agent,in_app_chat,en,CL090,U02218,ap_clerk,2025-05-28 09:52,2025-05-28 12:03,ST04,3-12 months,no,,no,3,11,7,C011,False,,missing,,False,,72,F8
+T00343,TH10,coach_users,,handled_well,agent_only,email,de,CL012,U00268,ap_clerk,2025-05-28 11:15,2025-05-29 14:29,ST10,3-12 months,no,,no,,11,5,,False,,wrong,portal-login,False,,1240,
+T00344,TH01,other,,handled_well,bot_then_agent,in_app_chat,en,CL021,U00491,ap_clerk,2025-05-28 13:36,2025-05-28 17:01,ST03,12+ months,no,,no,5,7,8,C001,False,,correct,e-invoice,False,,994,
+T00345,TH01,code,,handled_well,agent_only,email,de,CL076,U01842,supplier,2025-05-28 13:39,2025-05-29 15:48,ST03,12+ months,no,,no,,25,3,,False,,correct,e-invoice,True,email,310,F3
+T00346,TH01,coach_users,,handled_well,bot_only,in_app_chat,de,CL039,U00968,supplier,2025-05-28 15:14,2025-05-28 15:31,,,no,,no,,0,5,C001,False,,wrong,duplicate-invoice,False,,708,
+T00347,TH02,code,,handled_well,bot_only,in_app_chat,en,CL092,U02293,ap_clerk,2025-05-29 09:34,2025-05-29 09:38,,,no,,no,3,0,3,C002,False,,correct,invoice-data,False,,66,
+T00348,TH01,code,,handled_well,bot_only,in_app_chat,en,CL014,U00313,ap_clerk,2025-05-29 10:34,2025-05-29 10:40,,,no,,no,,0,5,C001,False,,correct,e-invoice,False,,1212,F3
+T00349,TH02,code,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL040,U01008,ap_clerk,2025-05-30 09:26,2025-06-03 03:56,ST04,3-12 months,yes,bug_confirmed,no,2,15,8,C025,False,,correct,invoice-data,False,,700,
+T00350,TH02,coach_users,,handled_well,bot_only,in_app_chat,en,CL014,U00336,ap_clerk,2025-05-30 09:48,2025-05-30 10:04,,,no,,no,,0,5,C002,True,boundary_case,correct,invoice-data,False,,1213,
+T00351,TH04,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL074,U01797,requester,2025-05-30 10:38,2025-05-30 12:36,ST10,3-12 months,no,,no,3,10,7,,False,,correct,approval-stuck,False,,319,
+T00352,TH09,code,,handled_well,bot_then_agent,in_app_chat,en,CL046,U01167,supplier,2025-05-30 12:15,2025-06-08 13:37,ST08,12+ months,yes,bug_confirmed,yes,4,15,6,C008,False,,correct,"portal-login, urgent",False,,662,
+T00353,TH12,other,,handled_well,bot_then_agent,in_app_chat,en,CL046,U01150,finance_admin,2025-05-30 14:25,2025-05-30 20:16,ST10,3-12 months,no,,no,,12,5,,False,,correct,billing,False,,662,
+T00354,TH02,coach_users,,handled_well,bot_only,in_app_chat,de,CL086,U02110,ap_clerk,2025-05-30 15:27,2025-05-30 15:40,,,no,,no,,0,3,C002,True,boundary_case,correct,"invoice-data, urgent",False,,113,
+T00355,TH01,code,,handled_well,agent_only,email,en,CL052,U01292,supplier,2025-05-30 16:30,2025-06-04 16:03,ST04,3-12 months,yes,bug_confirmed,no,3,5,4,,True,two_problems,correct,e-invoice,False,,585,F3
+T00356,TH03,coach_users,,handled_well,bot_only,in_app_chat,de,CL025,U00557,ap_clerk,2025-05-30 17:00,2025-05-30 17:14,,,no,,no,5,0,3,C003,False,,wrong,setup,False,,942,F8
+T00357,TH06,code,,handled_well,bot_then_agent,in_app_chat,en,CL082,U02005,requester,2025-05-31 07:47,2025-06-09 00:06,ST12,0-3 months,yes,bug_confirmed,no,3,29,7,C005,False,,correct,approval-routing,False,,215,
+T00358,TH03,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL063,U01536,ap_clerk,2025-06-02 10:40,2025-06-02 12:23,ST01,12+ months,no,,no,,10,6,C003,False,,missing,,False,,410,F8
+T00359,TH12,other,,handled_well,bot_then_agent,in_app_chat,en,CL015,U00344,finance_admin,2025-06-02 10:58,2025-06-04 11:56,ST11,3-12 months,no,,yes,,16,5,,False,,correct,billing,False,,1211,
+T00360,TH14,unclear,coach_team,handled_well,bot_only,in_app_chat,en,CL065,U01573,approver,2025-06-02 12:03,2025-06-02 12:06,,,no,,no,,0,5,,False,,correct,permissions,True,name,397,
+T00361,TH10,coach_users,,wrong_answer_bot,bot_only,in_app_chat,en,CL061,U01494,supplier,2025-06-02 13:29,2025-06-02 13:41,,,no,,no,2,0,4,C009,False,,wrong,urgent,True,iban,427,
+T00362,TH13,code,,wrong_answer_agent,agent_only,email,en,CL044,U01084,ap_clerk,2025-06-02 16:39,2025-06-09 22:21,ST03,12+ months,yes,bug_confirmed,yes,1,15,4,,False,,correct,duplicate-invoice,False,,685,
+T00363,TH01,code,,handled_well,bot_then_agent,in_app_chat,de,CL028,U00657,ap_clerk,2025-06-02 17:27,2025-06-03 03:48,ST01,12+ months,no,,no,,12,7,C001,False,,correct,e-invoice,False,,903,F3
+T00364,TH12,other,,handled_well,bot_then_agent,in_app_chat,en,CL021,U00478,finance_admin,2025-06-02 17:47,2025-06-02 19:25,ST12,0-3 months,no,,no,4,22,5,,False,,correct,billing,False,,999,
+T00365,TH01,code,,handled_well,agent_only,email,de,CL024,U00554,supplier,2025-06-03 09:04,2025-06-05 00:54,ST03,12+ months,no,,no,4,17,4,,False,,missing,,True,email,946,F3
+T00366,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL047,U01183,supplier,2025-06-03 11:13,2025-06-03 11:18,,,no,,no,,0,4,C008,False,,correct,"portal-login, how-to",False,,662,
+T00367,TH12,other,,handled_well,agent_only,email,en,CL096,U02395,finance_admin,2025-06-03 17:48,2025-06-04 04:22,ST10,3-12 months,no,,no,,5,5,,False,,correct,billing,False,,27,
+T00368,TH04,coach_team,,too_many_back_and_forths,agent_only,email,en,CL091,U02267,requester,2025-06-04 13:43,2025-06-07 05:27,ST08,12+ months,no,,no,1,10,8,,True,boundary_case,correct,approval-stuck,False,,78,F5
+T00369,TH12,other,,handled_well,bot_then_agent,in_app_chat,en,CL088,U02166,finance_admin,2025-06-05 07:31,2025-06-05 08:44,ST11,3-12 months,no,,no,,14,8,,False,,correct,billing,False,,106,
+T00370,TH01,coach_users,,handled_well,bot_only,in_app_chat,en,CL072,U01763,supplier,2025-06-05 08:19,2025-06-05 08:30,,,no,,no,4,0,3,C001,False,,correct,e-invoice,False,,329,
+T00371,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL083,U02021,requester,2025-06-05 08:55,2025-06-05 15:28,ST09,12+ months,no,,no,4,8,7,,False,,correct,"approval-stuck, urgent",False,,195,F2
+T00372,TH02,code,,handled_well,agent_only,email,en,CL092,U02295,ap_clerk,2025-06-05 10:00,2025-06-07 02:00,ST01,12+ months,no,,no,,28,4,,False,,correct,"invoice-data, bug",False,,73,
+T00373,TH05,code,,wrong_answer_agent,bot_then_agent,in_app_chat,de,CL086,U02086,finance_admin,2025-06-05 11:13,2025-06-10 20:19,ST10,3-12 months,yes,bug_confirmed,yes,2,40,7,C004,False,,correct,approval-rules,False,,119,
+T00374,TH12,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL025,U00601,finance_admin,2025-06-05 13:28,2025-06-05 18:40,ST08,12+ months,no,,no,5,9,5,,False,,missing,,False,,948,
+T00375,TH05,coach_users,,wrong_answer_bot,bot_only,in_app_chat,en,CL028,U00635,finance_admin,2025-06-05 14:05,2025-06-05 14:22,,,no,,no,1,0,5,C017,False,,correct,approval-rules,False,,906,F1
+T00376,TH12,other,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL096,U02400,finance_admin,2025-06-05 14:15,2025-06-05 18:40,ST09,12+ months,no,,no,,22,6,,False,,correct,billing,False,,29,
+T00377,TH02,code,,handled_well,bot_then_agent,in_app_chat,en,CL056,U01385,ap_clerk,2025-06-06 07:41,2025-06-13 23:39,ST01,12+ months,yes,bug_confirmed,no,4,12,7,C002,False,,missing,,False,,533,
+T00378,TH01,code,,too_many_back_and_forths,agent_only,email,en,CL024,U00542,supplier,2025-06-06 08:17,2025-06-15 04:12,ST02,12+ months,yes,bug_confirmed,no,,80,10,,False,,correct,e-invoice,False,,949,F3
+T00379,TH09,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL048,U01213,supplier,2025-06-06 11:45,2025-06-07 07:06,ST07,12+ months,no,,no,3,51,7,C008,False,,correct,"portal-login, urgent",False,,647,
+T00380,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL003,U00050,supplier,2025-06-06 16:37,2025-06-15 21:11,ST04,3-12 months,yes,bug_confirmed,no,,18,9,C001,False,,correct,e-invoice,False,,1556,F3
+T00381,TH09,coach_users,,wrong_answer_bot,bot_only,in_app_chat,en,CL057,U01424,supplier,2025-06-06 18:11,2025-06-06 18:25,,,no,,no,,0,4,C008,False,,missing,,False,,522,
+T00382,TH02,other,,handled_well,bot_only,in_app_chat,en,CL041,U01028,ap_clerk,2025-06-09 07:07,2025-06-09 07:13,,,no,,no,3,0,5,C002,True,two_problems,correct,invoice-data,False,,706,
+T00383,TH09,unclear,coach_users,handled_well,bot_only,in_app_chat,en,CL063,U01539,supplier,2025-06-09 17:13,2025-06-09 17:20,,,no,,no,4,0,5,,False,,correct,portal-login,False,,417,
+T00384,TH05,coach_users,,handled_well,bot_only,in_app_chat,de,CL017,U00384,finance_admin,2025-06-10 10:10,2025-06-10 10:14,,,no,,no,,0,5,C004,False,,correct,approval-rules,False,,1188,F1
+T00385,TH09,coach_team,,handled_well,agent_only,email,en,CL025,U00591,supplier,2025-06-10 11:14,2025-06-11 05:01,ST07,12+ months,no,,no,4,9,5,,False,,correct,portal-login,False,,953,
+T00386,TH03,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL063,U01536,ap_clerk,2025-06-10 13:14,2025-06-12 07:56,ST02,12+ months,no,,yes,2,10,7,C003,False,,missing,,False,,418,F8
+T00387,TH10,coach_users,,handled_well,bot_only,in_app_chat,en,CL022,U00501,ap_clerk,2025-06-10 16:09,2025-06-10 16:15,,,no,,no,3,0,4,C009,False,,correct,bank-details,True,phone,988,
+T00388,TH03,coach_users,,handled_well,agent_only,email,en,CL016,U00380,ap_clerk,2025-06-10 18:53,2025-06-11 04:47,ST03,12+ months,no,,no,,12,4,,False,,wrong,setup,False,,1204,F8
+T00389,TH03,coach_team,,handled_well,agent_only,email,en,CL038,U00930,ap_clerk,2025-06-11 07:08,2025-06-12 09:46,ST05,0-3 months,no,,no,5,7,5,,False,,correct,matching-block,False,,737,
+T00390,TH02,code,,handled_well,bot_then_agent,in_app_chat,en,CL088,U02174,ap_clerk,2025-06-11 08:06,2025-06-11 13:00,ST01,12+ months,no,,no,,49,7,C002,False,,correct,invoice-data,False,,112,
+T00391,TH06,coach_users,,handled_well,bot_only,in_app_chat,en,CL044,U01099,requester,2025-06-11 08:11,2025-06-11 08:26,,,no,,no,5,0,5,C005,False,,correct,approval-routing,False,,694,
+T00392,TH02,coach_users,,handled_well,bot_only,in_app_chat,en,CL090,U02218,ap_clerk,2025-06-11 12:02,2025-06-11 12:19,,,no,,no,4,0,4,C002,False,,wrong,e-invoice,False,,86,
+T00393,TH03,coach_team,,handled_well,agent_only,email,en,CL092,U02293,ap_clerk,2025-06-11 12:21,2025-06-13 07:11,ST04,3-12 months,no,,no,,10,5,,False,,correct,matching-block,False,,79,F5
+T00394,TH03,other,,unnecessary_escalation,bot_then_agent,in_app_chat,de,CL018,U00427,ap_clerk,2025-06-11 14:21,2025-06-18 20:27,ST03,12+ months,yes,works_as_designed,no,,10,9,C003,False,,correct,matching-block,False,,1134,F7
+T00395,TH05,other,,handled_well,bot_then_agent,in_app_chat,en,CL072,U01746,finance_admin,2025-06-11 17:23,2025-06-11 19:04,ST07,12+ months,no,,no,4,11,5,C004,False,,correct,approval-rules,False,,335,
+T00396,TH05,unclear,coach_users,handled_well,bot_only,in_app_chat,de,CL086,U02111,finance_admin,2025-06-12 12:15,2025-06-12 12:20,,,no,,no,,0,4,,False,,missing,,True,name,126,
+T00397,TH10,coach_users,,handled_well,bot_only,in_app_chat,de,CL080,U01965,supplier,2025-06-12 15:29,2025-06-12 15:32,,,no,,no,3,0,4,C009,False,,correct,bank-details,True,name,273,
+T00398,TH04,other,,handled_well,bot_then_agent,in_app_chat,en,CL072,U01755,requester,2025-06-12 16:50,2025-06-12 18:54,ST11,3-12 months,no,,no,4,11,7,,False,,missing,,False,,336,
+T00399,TH05,code,,handled_well,bot_then_agent,in_app_chat,en,CL086,U02092,finance_admin,2025-06-12 17:13,2025-06-22 15:50,ST12,0-3 months,yes,bug_confirmed,no,4,9,6,C004,False,,missing,,False,,126,
+T00400,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL088,U02157,finance_admin,2025-06-13 16:34,2025-06-13 16:39,,,no,,no,4,0,4,C004,False,,correct,approval-rules,False,,114,F1
+T00401,TH11,code,,handled_well,bot_only,in_app_chat,en,CL003,U00053,requester,2025-06-13 16:57,2025-06-13 17:14,,,no,,no,4,0,5,C010,False,,wrong,bug,False,,1563,
+T00402,TH15,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL038,U00948,supplier,2025-06-13 18:12,2025-06-13 21:18,ST09,12+ months,no,,no,,3,9,C020,False,,missing,,False,,739,F2
+T00403,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL086,U02097,finance_admin,2025-06-13 18:58,2025-06-13 19:14,,,no,,no,,0,4,C004,False,,correct,approval-rules,False,,127,F1
+T00404,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL034,U00836,supplier,2025-06-15 08:06,2025-06-15 08:11,,,no,,no,,0,3,C008,False,,missing,,False,,844,
+T00405,TH05,unclear,code,handled_well,bot_only,in_app_chat,en,CL060,U01473,finance_admin,2025-06-15 14:26,2025-06-15 14:35,,,no,,no,,0,4,,False,,missing,,False,,473,
+T00406,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL064,U01558,supplier,2025-06-16 09:49,2025-06-16 09:53,,,no,,no,,0,4,C008,False,,wrong,setup,False,,416,
+T00407,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL021,U00478,finance_admin,2025-06-16 11:08,2025-06-16 11:11,,,no,,no,,0,5,C004,False,,correct,"approval-rules, urgent",False,,1013,F1
+T00408,TH02,unclear,code,handled_well,bot_only,in_app_chat,en,CL053,U01319,ap_clerk,2025-06-16 11:18,2025-06-16 11:22,,,no,,no,,0,3,,False,,correct,"invoice-data, urgent",False,,587,
+T00409,TH09,coach_team,,handled_well,agent_only,email,en,CL101,U02518,supplier,2025-06-16 16:18,2025-06-17 00:01,ST10,3-12 months,no,,no,5,22,4,,False,,correct,portal-login,False,,5,F5
+T00410,TH01,coach_users,,handled_well,bot_only,in_app_chat,en,CL088,U02176,supplier,2025-06-16 16:23,2025-06-16 16:34,,,no,,no,,0,4,C001,False,,correct,e-invoice,False,,117,
+T00411,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL068,U01667,supplier,2025-06-16 16:36,2025-06-16 16:52,,,no,,no,5,0,3,C008,False,,correct,"portal-login, how-to",False,,354,
+T00412,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL029,U00704,supplier,2025-06-17 12:02,2025-06-17 12:12,,,no,,no,5,0,5,C008,False,,wrong,bank-details,False,,890,
+T00413,TH01,coach_team,,wrong_answer_agent,agent_only,email,en,CL101,U02531,ap_clerk,2025-06-17 15:18,2025-06-19 14:16,ST01,12+ months,no,,yes,,44,4,,False,,wrong,invoice-data,False,,6,F5
+T00414,TH12,other,,handled_well,agent_only,email,en,CL086,U02104,finance_admin,2025-06-18 11:41,2025-06-19 16:35,ST09,12+ months,no,,no,,17,5,,True,two_problems,correct,billing,False,,132,
+T00415,TH07,code,,handled_well,bot_then_agent,in_app_chat,en,CL084,U02043,finance_admin,2025-06-18 11:42,2025-06-18 16:40,ST03,12+ months,no,,no,,13,8,C006,False,,correct,datev-export,False,,205,
+T00416,TH04,coach_users,,handled_well,bot_only,in_app_chat,en,CL043,U01076,requester,2025-06-18 13:42,2025-06-18 13:56,,,no,,no,,0,5,,True,two_problems,correct,approval-stuck,True,iban,702,
+T00417,TH12,other,,handled_well,bot_then_agent,in_app_chat,en,CL023,U00527,finance_admin,2025-06-18 14:36,2025-06-18 18:20,ST08,12+ months,no,,no,,13,7,,False,,correct,billing,False,,966,
+T00418,TH14,coach_team,,handled_well,bot_then_agent,in_app_chat,en,CL095,U02369,approver,2025-06-19 08:07,2025-06-22 02:24,ST10,3-12 months,no,,yes,,10,7,C012,True,boundary_case,correct,permissions,False,,59,F5
+T00419,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL067,U01603,finance_admin,2025-06-19 16:12,2025-06-19 16:25,,,no,,no,4,0,3,C004,False,,correct,"approval-rules, urgent",False,,381,F1
+T00420,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL085,U02075,requester,2025-06-20 11:00,2025-06-20 16:10,ST08,12+ months,no,,no,4,13,9,,False,,missing,,False,,204,F2
+T00421,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL014,U00342,finance_admin,2025-06-20 12:41,2025-06-20 12:52,,,no,,no,3,0,5,C004,False,,correct,"approval-rules, urgent",False,,1234,F1
+T00422,TH03,coach_team,,unnecessary_escalation,agent_only,email,en,CL101,U02531,ap_clerk,2025-06-20 17:44,2025-06-24 22:33,ST05,0-3 months,yes,works_as_designed,no,2,37,5,,True,boundary_case,correct,matching-block,False,,9,F5;F7
+T00423,TH01,code,,handled_well,bot_then_agent,in_app_chat,de,CL007,U00143,ap_clerk,2025-06-22 14:17,2025-06-30 18:04,ST05,0-3 months,yes,bug_confirmed,no,4,16,7,C001,False,,correct,e-invoice,False,,1447,F3
+T00424,TH10,coach_team,,handled_well,agent_only,email,en,CL084,U02035,supplier,2025-06-22 17:35,2025-06-23 15:23,ST08,12+ months,no,,no,,16,3,,False,,correct,bank-details,True,iban,209,
+T00425,TH04,coach_users,,handled_well,bot_only,in_app_chat,en,CL025,U00562,requester,2025-06-23 11:14,2025-06-23 11:29,,,no,,no,4,0,4,,False,,correct,approval-stuck,False,,966,
+T00426,TH02,code,,handled_well,bot_only,in_app_chat,en,CL083,U02009,ap_clerk,2025-06-23 11:32,2025-06-23 11:40,,,no,,no,4,0,3,C002,False,,missing,,False,,213,
+T00427,TH03,coach_users,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL028,U00652,ap_clerk,2025-06-23 14:41,2025-06-25 04:29,ST03,12+ months,no,,no,,13,8,C003,False,,wrong,other,False,,924,F8
+T00428,TH05,coach_users,,handled_well,bot_only,in_app_chat,de,CL017,U00384,finance_admin,2025-06-23 14:47,2025-06-23 14:54,,,no,,no,,0,4,C004,False,,correct,approval-rules,False,,1201,F1
+T00429,TH03,coach_users,,handled_well,agent_only,email,de,CL076,U01834,ap_clerk,2025-06-24 13:08,2025-06-25 03:09,ST03,12+ months,no,,no,5,18,3,,False,,missing,,True,phone,337,F8
+T00430,TH14,other,,handled_well,bot_only,in_app_chat,en,CL029,U00693,approver,2025-06-24 15:27,2025-06-24 15:40,,,no,,no,,0,3,C012,False,,correct,permissions,True,name,897,
+T00431,TH03,coach_users,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL021,U00491,ap_clerk,2025-06-24 15:34,2025-07-03 11:23,ST02,12+ months,yes,works_as_designed,no,,28,7,C003,False,,wrong,other,False,,1021,F7;F8
+T00432,TH02,code,,handled_well,agent_only,email,en,CL076,U01860,ap_clerk,2025-06-25 12:45,2025-07-04 13:40,ST01,12+ months,yes,bug_confirmed,no,,9,5,,False,,correct,invoice-data,False,,338,
+T00433,TH12,other,,handled_well,agent_only,email,en,CL067,U01603,finance_admin,2025-06-25 14:20,2025-06-26 17:30,ST09,12+ months,no,,no,,19,5,,False,,correct,billing,False,,387,
+T00434,TH03,coach_users,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL039,U00986,ap_clerk,2025-06-25 16:52,2025-07-02 03:28,ST04,3-12 months,yes,works_as_designed,no,3,17,10,C003,False,,wrong,bug,True,email,736,F7;F8
+T00435,TH05,code,,handled_well,bot_then_agent,in_app_chat,de,CL080,U01949,finance_admin,2025-06-25 16:58,2025-07-04 21:40,ST07,12+ months,yes,bug_confirmed,no,4,18,8,C004,False,,correct,"approval-rules, bug",False,,286,
+T00436,TH09,other,,handled_well,bot_then_agent,in_app_chat,en,CL024,U00555,supplier,2025-06-25 17:03,2025-06-25 20:03,ST07,12+ months,no,,no,,21,7,C008,False,,correct,portal-login,False,,968,
+T00437,TH07,coach_team,,handled_well,bot_only,in_app_chat,en,CL093,U02316,finance_admin,2025-06-26 09:32,2025-06-26 09:41,,,no,,no,3,0,3,C006,False,,wrong,sap-sync,False,,83,F5
+T00438,TH05,coach_users,,wrong_answer_bot,bot_only,in_app_chat,en,CL038,U00950,finance_admin,2025-06-26 10:04,2025-06-26 10:08,,,no,,no,2,0,3,C004,False,,correct,approval-rules,False,,752,F1
+T00439,TH01,code,,handled_well,bot_only,in_app_chat,en,CL042,U01055,supplier,2025-06-26 14:01,2025-06-26 14:08,,,no,,no,,0,3,C001,False,,correct,"e-invoice, urgent",False,,722,F3
+T00440,TH01,code,,handled_well,agent_only,email,de,CL070,U01709,supplier,2025-06-26 16:42,2025-07-01 08:59,ST05,0-3 months,yes,bug_confirmed,no,,25,3,,True,misleading_wording,correct,e-invoice,True,email,353,F3
+T00441,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL001,U00010,finance_admin,2025-06-26 18:14,2025-06-26 18:26,,,no,,no,,0,3,C004,False,,correct,approval-rules,False,,1763,F1
+T00442,TH15,code,,handled_well,bot_then_agent,in_app_chat,en,CL019,U00435,supplier,2025-06-27 10:34,2025-07-03 14:00,ST08,12+ months,yes,bug_confirmed,no,4,31,5,,False,,wrong,bank-details,False,,1106,
+T00443,TH05,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL043,U01082,finance_admin,2025-06-27 15:42,2025-06-28 13:18,ST10,3-12 months,no,,no,3,13,7,C004,False,,correct,approval-rules,True,name,711,F1
+T00444,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL039,U00997,finance_admin,2025-06-27 18:22,2025-06-27 18:27,,,no,,no,3,0,3,C004,False,,correct,"approval-rules, how-to",True,phone,738,F1
+T00445,TH03,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL069,U01684,ap_clerk,2025-06-28 14:19,2025-06-28 19:55,ST03,12+ months,no,,no,,8,6,C003,False,,missing,,False,,355,F8
+T00446,TH13,other,,handled_well,bot_then_agent,in_app_chat,en,CL066,U01594,ap_clerk,2025-06-29 18:15,2025-06-29 21:33,ST01,12+ months,no,,no,,16,7,C011,False,,missing,,False,,419,F8
+T00447,TH09,code,,handled_well,bot_then_agent,in_app_chat,en,CL008,U00165,supplier,2025-06-30 08:32,2025-07-06 22:15,ST12,0-3 months,yes,bug_confirmed,no,,16,8,C008,False,,correct,portal-login,False,,1442,
+T00448,TH01,code,,handled_well,agent_only,email,en,CL050,U01247,supplier,2025-06-30 11:11,2025-07-06 10:18,ST04,3-12 months,yes,bug_confirmed,no,,16,4,,False,,correct,e-invoice,False,,651,F3
+T00449,TH07,coach_team,,handled_well,agent_only,email,en,CL017,U00410,finance_admin,2025-07-02 11:28,2025-07-03 03:31,ST04,3-12 months,no,,no,,22,3,,False,,correct,datev-export,False,,1210,
+T00450,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL040,U01019,requester,2025-07-02 11:56,2025-07-02 15:36,ST12,3-12 months,no,,no,3,8,5,C015,False,,correct,approval-stuck,False,,733,F2
+T00451,TH03,coach_users,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL039,U00965,ap_clerk,2025-07-02 12:25,2025-07-02 14:06,ST05,0-3 months,no,,no,,18,8,C003,False,,wrong,"other, how-to",False,,743,F6;F8
+T00452,TH05,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL063,U01523,finance_admin,2025-07-03 07:16,2025-07-03 10:37,ST12,3-12 months,no,,no,3,18,7,C004,False,,correct,approval-rules,False,,441,F1
+T00453,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL087,U02133,requester,2025-07-03 09:21,2025-07-03 12:56,ST08,12+ months,no,,no,,8,7,,False,,correct,approval-stuck,True,name,141,F2
+T00454,TH12,other,,handled_well,bot_then_agent,in_app_chat,en,CL041,U01039,finance_admin,2025-07-03 17:26,2025-07-03 20:59,ST10,12+ months,no,,no,,27,7,,False,,wrong,other,False,,730,
+T00455,TH05,coach_users,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL033,U00799,finance_admin,2025-07-03 18:23,2025-07-11 04:02,ST09,12+ months,yes,works_as_designed,no,,27,9,C004,False,,correct,approval-rules,False,,868,F1
+T00456,TH13,code,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL039,U00999,ap_clerk,2025-07-04 08:26,2025-07-08 13:03,ST04,3-12 months,yes,bug_confirmed,no,,10,7,C011,False,,correct,duplicate-invoice,False,,745,
+T00457,TH07,coach_team,,handled_well,bot_then_agent,in_app_chat,en,CL102,U02551,finance_admin,2025-07-04 15:13,2025-07-04 23:24,ST04,3-12 months,no,,no,,36,5,C006,False,,correct,datev-export,False,,11,F5
+T00458,TH05,code,,handled_well,agent_only,email,en,CL065,U01569,finance_admin,2025-07-06 17:03,2025-07-13 15:56,ST09,12+ months,yes,bug_confirmed,no,3,21,5,,False,,wrong,approval-routing,False,,431,
+T00459,TH05,other,,handled_well,agent_only,email,de,CL071,U01739,finance_admin,2025-07-07 10:34,2025-07-08 13:14,ST10,12+ months,no,,no,,9,3,,False,,correct,approval-rules,False,,363,
+T00460,TH13,code,,handled_well,bot_only,in_app_chat,de,CL045,U01110,ap_clerk,2025-07-07 11:28,2025-07-10 06:01,,,no,,yes,,0,4,C011,False,,correct,duplicate-invoice,False,,710,
+T00461,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL009,U00191,supplier,2025-07-07 13:25,2025-07-16 10:01,ST05,0-3 months,yes,bug_confirmed,no,4,8,7,C001,False,,correct,"e-invoice, bug",False,,1363,F3
+T00462,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL039,U00975,finance_admin,2025-07-07 13:39,2025-07-07 13:52,,,no,,no,,0,4,C004,False,,correct,approval-rules,False,,748,F1
+T00463,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL084,U02046,requester,2025-07-07 15:42,2025-07-07 18:56,ST12,3-12 months,no,,no,4,9,6,C015,False,,correct,"approval-stuck, how-to",False,,224,F2
+T00464,TH02,code,,handled_well,agent_only,email,en,CL039,U00986,ap_clerk,2025-07-08 09:52,2025-07-09 10:09,ST01,12+ months,no,,no,,26,3,,True,two_problems,correct,invoice-data,False,,749,
+T00465,TH05,coach_users,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL030,U00720,finance_admin,2025-07-08 12:35,2025-07-09 22:07,ST11,3-12 months,no,,no,,26,10,C004,False,,correct,approval-rules,True,email,904,F1
+T00466,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL016,U00368,finance_admin,2025-07-08 16:07,2025-07-08 16:24,,,no,,no,,0,3,C004,False,,correct,approval-rules,False,,1232,F1
+T00467,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL056,U01397,requester,2025-07-08 17:11,2025-07-09 00:00,ST08,12+ months,no,,no,2,7,5,C015,False,,correct,approval-stuck,False,,565,F2
+T00468,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL010,U00241,supplier,2025-07-08 17:39,2025-07-15 14:56,ST03,12+ months,yes,bug_confirmed,no,4,14,6,C001,False,,correct,e-invoice,True,email,1352,F3
+T00469,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,de,CL025,U00598,requester,2025-07-08 17:42,2025-07-11 05:13,ST10,12+ months,no,,yes,,17,9,,False,,correct,approval-stuck,False,,981,F2
+T00470,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL056,U01395,supplier,2025-07-09 08:39,2025-07-16 07:09,ST05,0-3 months,yes,bug_confirmed,no,4,16,7,C001,False,,correct,"e-invoice, bug",False,,566,F3
+T00471,TH01,unclear,code,handled_well,bot_only,in_app_chat,en,CL003,U00058,supplier,2025-07-09 14:28,2025-07-09 14:31,,,no,,no,3,0,4,,False,,correct,"e-invoice, urgent",False,,1589,
+T00472,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL092,U02297,requester,2025-07-09 18:28,2025-07-09 21:17,ST09,12+ months,no,,no,2,11,6,C015,True,two_problems,correct,approval-stuck,False,,107,F2
+T00473,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL084,U02048,finance_admin,2025-07-10 07:28,2025-07-10 07:33,,,no,,no,,0,5,C004,False,,correct,approval-rules,False,,227,F1
+T00474,TH01,code,,handled_well,bot_only,in_app_chat,en,CL061,U01500,supplier,2025-07-10 09:20,2025-07-10 09:24,,,no,,no,,0,4,C001,False,,correct,e-invoice,False,,465,F3
+T00475,TH06,unclear,coach_team,handled_well,bot_only,in_app_chat,en,CL068,U01681,requester,2025-07-10 09:25,2025-07-10 09:31,,,no,,no,,0,4,,False,,correct,approval-routing,False,,378,
+T00476,TH01,unclear,code,handled_well,bot_only,in_app_chat,de,CL038,U00947,supplier,2025-07-10 14:38,2025-07-10 14:55,,,no,,no,,0,5,,False,,correct,e-invoice,True,name,766,
+T00477,TH06,coach_team,,handled_well,bot_only,in_app_chat,en,CL101,U02527,requester,2025-07-10 18:07,2025-07-10 18:19,,,no,,no,,0,4,C005,False,,wrong,bug,False,,29,F5
+T00478,TH03,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL035,U00851,ap_clerk,2025-07-11 07:44,2025-07-11 12:00,ST03,12+ months,no,,no,4,9,7,C003,False,,wrong,other,False,,816,F8
+T00479,TH10,coach_users,,handled_well,bot_only,in_app_chat,en,CL075,U01820,supplier,2025-07-11 09:26,2025-07-11 09:33,,,no,,no,5,0,3,C009,False,,correct,"bank-details, how-to",True,name,357,
+T00480,TH04,coach_users,,handled_well,bot_then_agent,in_app_chat,de,CL045,U01130,requester,2025-07-11 11:18,2025-07-11 12:12,ST10,12+ months,no,,no,3,13,8,,False,,correct,approval-stuck,False,,714,
+T00481,TH03,coach_users,,wrong_answer_agent,agent_only,email,en,CL094,U02338,ap_clerk,2025-07-11 12:07,2025-07-12 07:32,ST05,0-3 months,no,,no,,20,5,,False,,correct,matching-block,True,email,84,F6
+T00482,TH11,code,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL090,U02247,requester,2025-07-11 13:04,2025-07-13 00:04,ST11,3-12 months,no,,no,2,30,11,C010,False,,correct,free-text-request,False,,116,
+T00483,TH01,coach_users,,handled_well,bot_only,in_app_chat,de,CL094,U02348,supplier,2025-07-12 07:03,2025-07-12 07:13,,,no,,no,4,0,5,C001,False,,wrong,other,False,,85,
+T00484,TH05,code,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL093,U02326,finance_admin,2025-07-14 09:01,2025-07-20 09:16,ST10,12+ months,yes,bug_confirmed,no,,50,12,C004,False,,wrong,"urgent, bug",True,name,101,
+T00485,TH07,coach_team,,wrong_answer_bot,bot_then_agent,in_app_chat,de,CL104,U02617,finance_admin,2025-07-14 10:07,2025-07-14 17:28,ST03,12+ months,no,,no,1,15,6,C006,False,,correct,datev-export,False,,0,F5
+T00486,TH03,coach_users,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL013,U00304,ap_clerk,2025-07-14 10:45,2025-07-14 12:17,ST04,3-12 months,no,,no,,16,8,C003,False,,missing,,False,,1280,F8
+T00487,TH04,coach_users,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL064,U01551,requester,2025-07-14 10:59,2025-07-19 04:25,ST11,3-12 months,yes,works_as_designed,no,3,27,8,,False,,correct,"approval-stuck, how-to",False,,444,
+T00488,TH09,coach_users,,wrong_answer_bot,bot_only,in_app_chat,en,CL021,U00499,supplier,2025-07-14 12:50,2025-07-14 13:03,,,no,,no,,0,5,C008,False,,correct,portal-login,False,,1041,
+T00489,TH11,coach_team,,too_many_back_and_forths,agent_only,email,en,CL054,U01344,requester,2025-07-14 12:54,2025-07-19 03:51,ST12,3-12 months,no,,no,,43,9,,False,,correct,free-text-request,False,,587,
+T00490,TH02,code,,handled_well,bot_then_agent,in_app_chat,en,CL029,U00672,ap_clerk,2025-07-14 18:04,2025-07-14 20:26,ST05,0-3 months,no,,no,4,21,7,C002,False,,correct,invoice-data,False,,917,
+T00491,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL076,U01844,supplier,2025-07-15 10:51,2025-07-15 11:08,,,no,,no,,0,5,C008,False,,correct,portal-login,True,phone,358,
+T00492,TH05,code,,handled_well,bot_then_agent,in_app_chat,en,CL023,U00527,finance_admin,2025-07-15 11:01,2025-07-22 10:09,ST08,12+ months,yes,bug_confirmed,no,,10,7,C004,False,,correct,"approval-rules, urgent",False,,993,
+T00493,TH01,code,,handled_well,bot_then_agent,in_app_chat,de,CL068,U01672,supplier,2025-07-16 09:55,2025-07-16 12:12,ST03,12+ months,no,,no,,15,9,C001,False,,correct,e-invoice,False,,384,F3
+T00494,TH11,other,,handled_well,bot_only,in_app_chat,en,CL056,U01386,requester,2025-07-16 12:54,2025-07-16 13:02,,,no,,no,5,0,4,C010,False,,correct,free-text-request,False,,573,
+T00495,TH14,coach_team,,handled_well,agent_only,email,en,CL102,U02546,approver,2025-07-17 08:06,2025-07-18 15:06,ST12,3-12 months,no,,no,,8,4,,False,,correct,permissions,False,,24,F5
+T00496,TH03,coach_users,,unnecessary_escalation,agent_only,email,en,CL074,U01792,ap_clerk,2025-07-17 16:35,2025-07-24 06:04,ST04,3-12 months,yes,works_as_designed,no,,22,5,,False,,wrong,setup,False,,367,F7;F8
+T00497,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,de,CL007,U00154,requester,2025-07-18 12:00,2025-07-18 16:18,ST07,12+ months,no,,no,,9,6,C015,False,,missing,,False,,1473,F2
+T00498,TH15,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL050,U01260,supplier,2025-07-19 17:28,2025-07-19 23:01,ST12,3-12 months,no,,no,,13,6,,False,,wrong,how-to,False,,670,F2
+T00499,TH05,coach_users,,wrong_answer_bot,bot_only,in_app_chat,de,CL086,U02111,finance_admin,2025-07-21 08:20,2025-07-21 08:29,,,no,,no,,0,5,C004,False,,correct,approval-rules,True,phone,165,F1
+T00500,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL040,U01025,requester,2025-07-21 08:39,2025-07-22 02:42,ST11,3-12 months,no,,no,,8,9,C015,False,,correct,approval-stuck,False,,752,F2
+T00501,TH03,unclear,coach_users,handled_well,bot_then_agent,in_app_chat,en,CL044,U01084,ap_clerk,2025-07-21 11:40,2025-07-21 21:56,ST02,12+ months,no,,no,,7,9,,False,,correct,matching-block,False,,734,
+T00502,TH13,code,,handled_well,bot_only,in_app_chat,en,CL063,U01536,ap_clerk,2025-07-21 13:56,2025-07-21 14:05,,,no,,no,4,0,5,C011,False,,missing,,False,,459,F8
+T00503,TH03,coach_team,,unnecessary_escalation,agent_only,email,en,CL102,U02554,ap_clerk,2025-07-21 16:11,2025-07-31 01:14,ST04,3-12 months,yes,works_as_designed,no,3,17,5,,True,misleading_wording,correct,matching-block,False,,28,F5;F7
+T00504,TH02,code,,handled_well,agent_only,email,en,CL010,U00203,ap_clerk,2025-07-22 07:40,2025-07-31 09:14,ST01,12+ months,yes,bug_confirmed,no,4,16,5,,False,,correct,invoice-data,False,,1366,
+T00505,TH03,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL093,U02323,ap_clerk,2025-07-22 07:57,2025-07-22 09:46,ST05,0-3 months,no,,no,3,10,7,C003,False,,correct,matching-block,False,,109,
+T00506,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL041,U01027,finance_admin,2025-07-22 11:28,2025-07-22 11:42,,,no,,no,,0,4,C004,False,,correct,approval-rules,True,email,749,F1
+T00507,TH14,coach_team,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL100,U02489,finance_admin,2025-07-22 15:55,2025-07-22 23:43,ST11,3-12 months,no,,no,2,4,5,C012,False,,wrong,other,False,,42,F5
+T00508,TH03,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL023,U00536,ap_clerk,2025-07-22 16:38,2025-07-22 23:57,ST03,12+ months,no,,no,,4,6,C003,True,misleading_wording,missing,,False,,1000,F8
+T00509,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL069,U01701,finance_admin,2025-07-23 07:32,2025-07-23 07:46,,,no,,no,,0,4,C004,False,,correct,approval-rules,True,name,380,F1
+T00510,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL037,U00901,supplier,2025-07-23 08:53,2025-07-23 09:10,,,no,,no,4,0,3,C008,False,,correct,portal-login,False,,807,
+T00511,TH11,coach_users,,handled_well,bot_only,in_app_chat,en,CL037,U00907,requester,2025-07-23 09:23,2025-07-23 09:32,,,no,,no,3,0,4,C010,False,,correct,"free-text-request, how-to",False,,807,
+T00512,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL030,U00720,finance_admin,2025-07-23 13:44,2025-07-23 13:57,,,no,,no,3,0,4,C004,False,,correct,approval-rules,True,email,919,F1
+T00513,TH12,other,,handled_well,agent_only,email,en,CL068,U01638,finance_admin,2025-07-23 14:02,2025-07-28 10:24,ST09,12+ months,no,,yes,5,14,5,,False,,correct,billing,False,,391,
+T00514,TH09,code,,handled_well,bot_then_agent,in_app_chat,de,CL077,U01896,supplier,2025-07-23 17:04,2025-07-23 21:45,ST10,12+ months,no,,no,,18,5,C008,False,,correct,"portal-login, bug",False,,363,
+T00515,TH10,code,,handled_well,bot_only,in_app_chat,de,CL078,U01914,ap_clerk,2025-07-23 17:06,2025-07-23 17:16,,,no,,no,,0,3,C009,False,,wrong,payment-question,False,,335,
+T00516,TH10,code,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL088,U02174,ap_clerk,2025-07-24 08:50,2025-07-24 13:33,ST10,12+ months,no,,no,,69,9,C009,False,,missing,,True,iban,155,
+T00517,TH01,code,,wrong_answer_agent,agent_only,email,de,CL076,U01858,supplier,2025-07-24 09:12,2025-07-27 17:51,ST05,0-3 months,no,,yes,,23,4,,False,,wrong,duplicate-invoice,False,,367,F3;F6
+T00518,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL033,U00796,requester,2025-07-24 10:40,2025-07-24 18:48,ST10,12+ months,no,,no,,15,7,C015,False,,correct,approval-stuck,False,,889,F2
+T00519,TH13,code,,handled_well,bot_then_agent,in_app_chat,de,CL077,U01899,ap_clerk,2025-07-24 11:55,2025-08-02 16:05,ST01,12+ months,yes,bug_confirmed,no,4,8,8,C011,False,,missing,,False,,364,F8
+T00520,TH03,coach_users,,handled_well,bot_only,in_app_chat,en,CL066,U01594,ap_clerk,2025-07-24 16:26,2025-07-27 06:05,,,no,,yes,,0,3,C003,False,,wrong,"setup, how-to",False,,444,F8
+T00521,TH01,code,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL051,U01265,supplier,2025-07-25 08:00,2025-07-31 10:18,ST05,0-3 months,yes,bug_confirmed,yes,1,14,8,C001,False,,correct,e-invoice,False,,641,F3;F6
+T00522,TH01,code,,handled_well,bot_then_agent,in_app_chat,de,CL030,U00724,supplier,2025-07-25 09:20,2025-07-29 08:33,ST05,0-3 months,yes,bug_confirmed,no,4,16,7,C001,False,,missing,,False,,921,F3
+T00523,TH11,coach_users,,wrong_answer_agent,bot_then_agent,in_app_chat,de,CL085,U02066,requester,2025-07-25 12:02,2025-07-27 23:01,ST10,12+ months,no,,yes,3,26,6,C010,False,,wrong,"bug, urgent",False,,239,
+T00524,TH12,other,,handled_well,agent_only,email,en,CL011,U00254,finance_admin,2025-07-25 14:08,2025-07-26 15:56,ST10,12+ months,no,,no,,4,5,,False,,correct,billing,False,,1318,
+T00525,TH09,coach_users,,handled_well,bot_only,in_app_chat,de,CL034,U00804,supplier,2025-07-25 15:24,2025-07-25 15:29,,,no,,no,,0,3,C008,False,,correct,portal-login,False,,884,
+T00526,TH03,coach_users,,handled_well,agent_only,email,en,CL014,U00336,ap_clerk,2025-07-25 15:35,2025-07-27 15:20,ST02,12+ months,no,,no,,4,4,,False,,missing,,False,,1269,F8
+T00527,TH01,coach_users,,handled_well,bot_only,in_app_chat,de,CL070,U01709,supplier,2025-07-25 17:20,2025-07-25 17:35,,,no,,no,5,0,4,C001,False,,wrong,invoice-data,False,,382,
+T00528,TH02,other,,handled_well,bot_only,in_app_chat,de,CL007,U00146,ap_clerk,2025-07-25 17:45,2025-07-25 17:49,,,no,,no,,0,3,C002,False,,missing,,True,name,1480,
+T00529,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL054,U01351,requester,2025-07-25 17:49,2025-07-25 20:05,ST08,12+ months,no,,no,3,7,8,,False,,correct,"approval-stuck, urgent",False,,598,F2
+T00530,TH05,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL025,U00601,finance_admin,2025-07-28 07:13,2025-07-28 09:49,ST10,12+ months,no,,no,,8,7,C004,False,,correct,"approval-rules, urgent",False,,1001,F1
+T00531,TH03,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL021,U00495,ap_clerk,2025-07-28 11:54,2025-07-28 13:18,ST05,0-3 months,no,,no,,14,8,C003,False,,correct,matching-block,False,,1055,
+T00532,TH05,unclear,coach_users,handled_well,bot_then_agent,in_app_chat,en,CL045,U01104,finance_admin,2025-07-28 12:00,2025-07-29 00:17,ST10,12+ months,no,,no,,7,7,,False,,correct,approval-rules,True,iban,731,
+T00533,TH06,coach_team,,handled_well,bot_then_agent,in_app_chat,de,CL102,U02571,requester,2025-07-28 16:56,2025-07-29 03:23,ST10,12+ months,no,,no,,8,6,C005,False,,wrong,how-to,False,,35,F5
+T00534,TH04,coach_users,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL031,U00743,requester,2025-07-28 17:35,2025-07-28 22:42,ST07,12+ months,no,,no,,27,8,,False,,wrong,approval-routing,False,,923,
+T00535,TH07,coach_team,,handled_well,bot_then_agent,in_app_chat,de,CL104,U02617,finance_admin,2025-07-29 07:01,2025-07-29 17:42,ST05,0-3 months,no,,no,,16,8,C006,False,,correct,datev-export,False,,15,F5
+T00536,TH01,other,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL032,U00771,supplier,2025-07-29 11:35,2025-07-31 07:31,ST02,12+ months,no,,no,4,33,13,C001,False,,correct,e-invoice,True,phone,916,
+T00537,TH02,code,,wrong_answer_bot,bot_only,in_app_chat,en,CL090,U02218,ap_clerk,2025-07-29 15:05,2025-07-29 15:08,,,no,,no,3,0,4,C014,False,,wrong,duplicate-invoice,False,,134,
+T00538,TH07,coach_team,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL084,U02031,finance_admin,2025-07-29 15:54,2025-08-02 00:57,ST01,12+ months,yes,works_as_designed,no,,65,8,C006,True,boundary_case,correct,datev-export,False,,246,
+T00539,TH13,code,,handled_well,bot_only,in_app_chat,en,CL087,U02141,ap_clerk,2025-07-30 14:35,2025-07-30 14:47,,,no,,no,,0,5,C011,False,,correct,"duplicate-invoice, bug",False,,168,
+T00540,TH02,code,,handled_well,bot_only,in_app_chat,en,CL043,U01073,ap_clerk,2025-07-30 16:28,2025-07-30 16:41,,,no,,no,,0,5,C002,False,,wrong,duplicate-invoice,False,,744,
+T00541,TH07,code,,handled_well,bot_then_agent,in_app_chat,de,CL057,U01398,finance_admin,2025-07-30 17:47,2025-08-08 09:34,ST01,12+ months,yes,bug_confirmed,no,5,17,5,C006,True,boundary_case,correct,datev-export,False,,576,
+T00542,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL027,U00620,finance_admin,2025-07-30 18:31,2025-07-30 18:36,,,no,,no,2,0,4,C004,False,,correct,approval-rules,False,,967,F1
+T00543,TH01,code,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL021,U00489,ap_clerk,2025-07-31 07:48,2025-08-05 17:34,ST01,12+ months,yes,bug_confirmed,no,,28,10,C001,False,,missing,,True,phone,1058,F3
+T00544,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL034,U00836,supplier,2025-07-31 08:42,2025-07-31 08:58,,,no,,no,3,0,5,C008,False,,correct,portal-login,False,,890,
+T00545,TH06,coach_team,,handled_well,bot_only,in_app_chat,en,CL100,U02489,finance_admin,2025-07-31 10:38,2025-07-31 10:43,,,no,,no,,0,4,C005,False,,correct,approval-routing,True,name,51,F5
+T00546,TH01,other,,handled_well,bot_only,in_app_chat,de,CL070,U01703,ap_clerk,2025-07-31 12:38,2025-07-31 12:54,,,no,,no,4,0,4,C001,False,,missing,,False,,388,
+T00547,TH13,code,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL001,U00002,ap_clerk,2025-07-31 17:07,2025-08-10 01:11,ST04,3-12 months,yes,bug_confirmed,yes,,23,10,C011,False,,missing,,False,,1798,F8
+T00548,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL066,U01598,requester,2025-08-01 07:34,2025-08-01 13:10,ST11,3-12 months,no,,no,,22,9,,False,,correct,approval-stuck,False,,452,F2
+T00549,TH06,coach_users,,too_many_back_and_forths,bot_then_agent,in_app_chat,de,CL099,U02475,requester,2025-08-01 08:27,2025-08-03 04:05,ST07,12+ months,no,,no,,20,12,C005,True,two_problems,correct,approval-routing,False,,66,
+T00550,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL027,U00620,finance_admin,2025-08-01 17:52,2025-08-03 22:12,,,no,,yes,,0,4,C004,False,,correct,approval-rules,False,,969,F1
+T00551,TH07,coach_team,,handled_well,agent_only,email,de,CL104,U02617,finance_admin,2025-08-04 08:32,2025-08-05 09:53,ST03,12+ months,no,,no,5,11,5,,False,,correct,datev-export,False,,21,F5
+T00552,TH03,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL064,U01561,ap_clerk,2025-08-04 08:38,2025-08-04 11:52,ST06,0-3 months,no,,no,1,13,8,C003,False,,correct,matching-block,False,,465,
+T00553,TH12,other,,handled_well,agent_only,email,de,CL086,U02111,finance_admin,2025-08-04 08:55,2025-08-05 07:59,ST10,12+ months,no,,no,4,16,3,,False,,correct,billing,False,,179,
+T00554,TH11,coach_team,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL012,U00282,requester,2025-08-04 08:59,2025-08-04 11:58,ST10,12+ months,no,,no,,8,7,C010,False,,correct,"free-text-request, urgent",False,,1308,
+T00555,TH05,coach_users,,handled_well,bot_only,in_app_chat,de,CL057,U01398,finance_admin,2025-08-04 09:21,2025-08-04 09:36,,,no,,no,,0,4,C004,False,,correct,approval-rules,False,,581,F1
+T00556,TH05,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL058,U01437,finance_admin,2025-08-04 10:45,2025-08-04 11:53,ST08,12+ months,no,,no,,9,7,C004,False,,missing,,False,,560,F1
+T00557,TH05,code,,handled_well,bot_then_agent,in_app_chat,en,CL029,U00671,finance_admin,2025-08-04 12:08,2025-08-14 00:10,ST08,12+ months,yes,bug_confirmed,no,4,25,8,C004,False,,correct,"approval-rules, bug",False,,938,
+T00558,TH01,coach_users,,handled_well,bot_only,in_app_chat,en,CL014,U00328,supplier,2025-08-04 16:21,2025-08-04 16:32,,,no,,no,4,0,3,C001,False,,correct,"e-invoice, how-to",False,,1279,
+T00559,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL029,U00712,requester,2025-08-05 10:02,2025-08-05 14:04,ST08,12+ months,no,,no,,14,6,,False,,correct,approval-stuck,True,email,939,F2
+T00560,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,de,CL052,U01294,requester,2025-08-05 11:54,2025-08-05 15:44,ST10,12+ months,no,,no,2,15,7,,False,,wrong,"bug, urgent",False,,652,F2
+T00561,TH02,code,,handled_well,bot_then_agent,in_app_chat,en,CL029,U00688,ap_clerk,2025-08-05 16:14,2025-08-13 14:06,ST02,12+ months,yes,bug_confirmed,no,,14,9,C002,False,,correct,invoice-data,False,,939,
+T00562,TH13,coach_users,,wrong_answer_bot,bot_only,in_app_chat,en,CL021,U00495,ap_clerk,2025-08-06 11:45,2025-08-06 12:02,,,no,,no,,0,3,C018,False,,correct,duplicate-invoice,False,,1064,
+T00563,TH03,coach_team,,wrong_answer_agent,agent_only,email,en,CL101,U02541,ap_clerk,2025-08-06 13:39,2025-08-06 21:45,ST06,0-3 months,no,,no,,18,4,,False,,correct,matching-block,False,,56,F5;F6
+T00564,TH07,coach_team,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL102,U02551,finance_admin,2025-08-06 17:26,2025-08-11 13:23,ST04,3-12 months,yes,works_as_designed,no,3,23,9,C006,False,,correct,datev-export,True,name,44,F5
+T00565,TH06,coach_team,,handled_well,agent_only,email,en,CL037,U00887,requester,2025-08-07 16:26,2025-08-08 16:17,ST09,12+ months,no,,no,,18,4,,False,,correct,approval-routing,False,,822,
+T00566,TH09,code,,handled_well,bot_only,in_app_chat,en,CL038,U00934,supplier,2025-08-07 16:27,2025-08-07 16:31,,,no,,no,,0,3,C008,False,,correct,portal-login,False,,794,
+T00567,TH14,coach_team,,handled_well,agent_only,email,en,CL103,U02591,approver,2025-08-08 07:02,2025-08-08 21:48,ST11,3-12 months,no,,no,,7,4,,True,boundary_case,wrong,other,True,name,37,F5
+T00568,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL061,U01506,requester,2025-08-08 10:46,2025-08-08 13:32,ST07,12+ months,no,,no,2,9,8,C015,False,,correct,approval-stuck,False,,494,F2
+T00569,TH05,code,,handled_well,agent_only,email,en,CL079,U01934,finance_admin,2025-08-08 11:26,2025-08-14 08:42,ST07,12+ months,yes,bug_confirmed,no,,6,3,,False,,correct,"approval-rules, urgent",False,,332,
+T00570,TH09,coach_users,,handled_well,bot_only,in_app_chat,de,CL017,U00396,supplier,2025-08-08 12:24,2025-08-08 12:36,,,no,,no,3,0,5,C008,False,,wrong,payment-question,False,,1247,
+T00571,TH05,coach_users,,handled_well,bot_only,in_app_chat,de,CL057,U01398,finance_admin,2025-08-11 09:18,2025-08-11 09:26,,,no,,no,,0,3,C004,False,,correct,approval-rules,False,,588,F1
+T00572,TH03,other,,unnecessary_escalation,bot_then_agent,in_app_chat,de,CL034,U00801,ap_clerk,2025-08-11 14:55,2025-08-17 18:37,ST01,12+ months,yes,works_as_designed,no,3,33,7,C003,False,,missing,,False,,901,F7;F8
+T00573,TH03,unclear,coach_team,handled_well,bot_only,in_app_chat,en,CL046,U01151,ap_clerk,2025-08-11 15:28,2025-08-11 15:42,,,no,,no,,0,4,,False,,wrong,how-to,False,,735,F8
+T00574,TH11,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL043,U01076,requester,2025-08-11 16:01,2025-08-11 19:48,ST08,12+ months,no,,no,4,13,6,C010,False,,correct,free-text-request,False,,756,
+T00575,TH15,other,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL067,U01608,supplier,2025-08-11 18:35,2025-08-11 21:51,ST10,12+ months,no,,no,3,11,6,,True,boundary_case,correct,payment-question,False,,434,
+T00576,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL034,U00811,requester,2025-08-12 07:53,2025-08-12 14:18,ST11,3-12 months,no,,no,3,19,8,C015,True,boundary_case,correct,approval-stuck,False,,902,F2
+T00577,TH01,code,,handled_well,agent_only,email,en,CL029,U00697,supplier,2025-08-12 08:23,2025-08-13 22:54,ST02,12+ months,no,,no,4,22,5,,False,,missing,,False,,946,F3
+T00578,TH11,coach_users,,handled_well,bot_only,in_app_chat,en,CL022,U00512,requester,2025-08-12 11:23,2025-08-12 11:40,,,no,,no,5,0,4,C010,False,,correct,free-text-request,False,,1051,
+T00579,TH03,coach_users,,handled_well,bot_only,in_app_chat,en,CL011,U00246,ap_clerk,2025-08-12 12:33,2025-08-12 12:49,,,no,,no,,0,5,C003,False,,missing,,False,,1336,F8
+T00580,TH03,code,,handled_well,bot_then_agent,in_app_chat,en,CL034,U00817,ap_clerk,2025-08-13 07:44,2025-08-17 02:07,ST03,12+ months,yes,bug_confirmed,no,,19,7,C003,False,,missing,,True,email,903,F8
+T00581,TH13,code,,handled_well,agent_only,email,de,CL012,U00268,ap_clerk,2025-08-13 08:19,2025-08-13 22:38,ST01,12+ months,no,,no,,21,4,,False,,wrong,e-invoice,False,,1317,F8
+T00582,TH03,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,de,CL095,U02361,ap_clerk,2025-08-13 08:34,2025-08-13 10:30,ST05,0-3 months,no,,no,3,14,7,C003,False,,correct,matching-block,False,,114,
+T00583,TH09,other,,handled_well,bot_only,in_app_chat,en,CL052,U01293,supplier,2025-08-13 08:55,2025-08-13 09:12,,,no,,no,3,0,4,C008,False,,correct,portal-login,False,,660,
+T00584,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL041,U01039,finance_admin,2025-08-13 09:47,2025-08-13 10:03,,,no,,no,4,0,3,C004,False,,missing,,False,,771,F1
+T00585,TH03,coach_users,,handled_well,bot_only,in_app_chat,de,CL077,U01873,ap_clerk,2025-08-13 09:55,2025-08-13 09:58,,,no,,no,,0,5,C003,False,,wrong,urgent,False,,384,F8
+T00586,TH06,coach_team,,too_many_back_and_forths,agent_only,email,en,CL101,U02527,requester,2025-08-13 13:06,2025-08-17 13:34,ST08,12+ months,no,,no,3,29,8,,False,,missing,,True,email,63,F5
+T00587,TH02,code,,handled_well,bot_then_agent,in_app_chat,de,CL007,U00134,ap_clerk,2025-08-13 15:29,2025-08-17 15:15,ST05,0-3 months,yes,bug_confirmed,no,,15,6,C002,False,,missing,,False,,1499,
+T00588,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL077,U01893,finance_admin,2025-08-13 16:08,2025-08-13 16:15,,,no,,no,3,0,4,C004,False,,correct,approval-rules,False,,384,F1
+T00589,TH03,coach_team,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL102,U02558,ap_clerk,2025-08-14 17:17,2025-08-14 18:41,ST05,0-3 months,no,,no,,14,8,C003,False,,correct,matching-block,False,,52,F5;F6
+T00590,TH09,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL071,U01732,supplier,2025-08-15 10:09,2025-08-15 14:03,ST10,12+ months,no,,no,4,12,5,C008,False,,correct,"portal-login, how-to",False,,402,
+T00591,TH07,coach_team,,handled_well,agent_only,email,de,CL101,U02509,finance_admin,2025-08-15 13:27,2025-08-16 17:15,ST01,12+ months,no,,no,4,8,5,,False,,correct,datev-export,True,name,65,F5
+T00592,TH05,coach_users,,too_many_back_and_forths,agent_only,email,de,CL038,U00929,finance_admin,2025-08-15 14:51,2025-08-23 03:44,ST07,12+ months,no,,yes,,17,8,,False,,correct,approval-rules,False,,802,F1
+T00593,TH05,coach_users,,handled_well,bot_only,in_app_chat,de,CL075,U01819,finance_admin,2025-08-15 16:10,2025-08-15 16:18,,,no,,no,3,0,4,C004,False,,correct,approval-rules,False,,392,F1
+T00594,TH04,coach_users,,wrong_answer_agent,bot_then_agent,in_app_chat,de,CL076,U01841,requester,2025-08-18 07:52,2025-08-18 11:54,ST07,12+ months,no,,no,3,11,8,,False,,correct,"approval-stuck, how-to",False,,392,
+T00595,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL067,U01634,requester,2025-08-18 09:28,2025-08-18 12:58,ST11,3-12 months,no,,no,4,15,6,C015,False,,correct,approval-stuck,False,,441,F2
+T00596,TH06,coach_team,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL101,U02521,requester,2025-08-18 09:59,2025-08-24 14:23,ST11,3-12 months,yes,works_as_designed,no,4,21,7,C005,False,,missing,,False,,68,F5
+T00597,TH03,unclear,coach_users,handled_well,bot_only,in_app_chat,en,CL054,U01348,ap_clerk,2025-08-18 12:17,2025-08-18 12:29,,,no,,no,4,0,4,,False,,missing,,False,,622,F8
+T00598,TH12,other,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL068,U01673,finance_admin,2025-08-18 16:08,2025-08-22 09:30,ST07,12+ months,yes,works_as_designed,no,,16,9,,True,boundary_case,correct,billing,False,,417,
+T00599,TH01,unclear,coach_users,handled_well,bot_only,in_app_chat,en,CL048,U01215,supplier,2025-08-18 16:56,2025-08-18 17:12,,,no,,no,,0,5,,False,,correct,e-invoice,False,,720,
+T00600,TH11,coach_users,,wrong_answer_bot,bot_only,in_app_chat,en,CL041,U01047,requester,2025-08-19 10:43,2025-08-19 10:56,,,no,,no,3,0,3,C010,False,,correct,free-text-request,False,,777,
+T00601,TH10,unclear,coach_users,handled_well,bot_only,in_app_chat,en,CL013,U00297,supplier,2025-08-19 11:32,2025-08-19 11:48,,,no,,no,5,0,3,,False,,correct,bank-details,False,,1316,
+T00602,TH01,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL075,U01820,supplier,2025-08-19 12:14,2025-08-19 13:56,ST05,0-3 months,no,,no,,10,7,C001,False,,missing,,False,,396,
+T00603,TH10,coach_team,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL102,U02559,supplier,2025-08-19 17:34,2025-08-20 02:22,ST11,3-12 months,no,,no,4,7,6,C019,False,,correct,bank-details,False,,57,F5
+T00604,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL089,U02205,finance_admin,2025-08-21 11:26,2025-08-21 11:33,,,no,,no,,0,4,C004,False,,correct,approval-rules,False,,171,F1
+T00605,TH01,coach_team,,handled_well,bot_only,in_app_chat,en,CL100,U02490,supplier,2025-08-22 08:17,2025-08-22 08:28,,,no,,no,5,0,5,C001,False,,correct,"e-invoice, urgent",True,phone,73,F5
+T00606,TH13,code,,handled_well,bot_only,in_app_chat,en,CL003,U00063,ap_clerk,2025-08-22 12:56,2025-08-22 13:10,,,no,,no,4,0,5,C011,False,,wrong,e-invoice,False,,1633,F8
+T00607,TH14,coach_team,,handled_well,bot_then_agent,in_app_chat,en,CL102,U02584,approver,2025-08-22 14:14,2025-08-22 16:33,ST08,12+ months,no,,no,,4,5,C012,False,,correct,permissions,False,,60,F5
+T00608,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL017,U00389,supplier,2025-08-22 18:44,2025-08-22 18:55,,,no,,no,,0,5,C008,False,,wrong,bank-details,False,,1261,
+T00609,TH03,coach_team,,handled_well,bot_then_agent,in_app_chat,en,CL101,U02531,ap_clerk,2025-08-25 08:48,2025-08-25 12:19,ST01,12+ months,no,,no,,10,7,C003,False,,correct,matching-block,False,,75,F5
+T00610,TH09,other,,handled_well,bot_then_agent,in_app_chat,de,CL007,U00144,supplier,2025-08-25 09:03,2025-08-25 16:52,ST10,12+ months,no,,no,,6,7,C008,False,,wrong,bank-details,True,iban,1511,
+T00611,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL103,U02594,requester,2025-08-25 09:48,2025-08-25 12:46,ST12,3-12 months,no,,no,4,7,9,,False,,correct,approval-stuck,False,,54,F2
+T00612,TH02,code,,handled_well,bot_then_agent,in_app_chat,en,CL067,U01637,ap_clerk,2025-08-25 18:12,2025-08-30 00:50,ST03,12+ months,yes,bug_confirmed,no,2,19,6,C002,False,,missing,,False,,448,
+T00613,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL069,U01700,requester,2025-08-26 11:10,2025-08-26 12:11,ST11,3-12 months,no,,no,3,5,7,,False,,correct,"approval-stuck, how-to",False,,414,F2
+T00614,TH03,coach_users,,handled_well,bot_only,in_app_chat,en,CL070,U01713,ap_clerk,2025-08-26 15:25,2025-08-26 15:36,,,no,,no,,0,5,C003,False,,correct,matching-block,False,,414,
+T00615,TH15,other,,handled_well,bot_then_agent,in_app_chat,en,CL074,U01801,supplier,2025-08-26 15:37,2025-08-26 21:09,ST07,12+ months,no,,no,5,10,6,,False,,correct,payment-question,False,,407,
+T00616,TH05,code,,handled_well,agent_only,email,en,CL080,U01966,finance_admin,2025-08-27 08:25,2025-09-02 06:32,ST12,3-12 months,yes,bug_confirmed,no,,29,4,,False,,correct,approval-rules,True,phone,349,
+T00617,TH11,coach_users,,handled_well,bot_only,in_app_chat,de,CL026,U00613,requester,2025-08-27 08:31,2025-08-27 08:43,,,no,,no,,0,5,C010,False,,wrong,urgent,False,,1001,
+T00618,TH07,other,,handled_well,bot_only,in_app_chat,en,CL093,U02316,finance_admin,2025-08-27 12:20,2025-08-27 12:29,,,no,,no,4,0,5,C006,True,misleading_wording,correct,datev-export,False,,145,
+T00619,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL012,U00272,supplier,2025-08-27 14:43,2025-08-31 12:51,ST05,0-3 months,yes,bug_confirmed,no,,6,7,C001,False,,correct,"e-invoice, bug",True,email,1331,F3
+T00620,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL039,U00993,finance_admin,2025-08-27 14:45,2025-08-27 14:57,,,no,,no,5,0,3,C004,False,,correct,approval-rules,False,,799,F1
+T00621,TH06,coach_team,,handled_well,agent_only,email,en,CL103,U02611,requester,2025-08-27 16:49,2025-08-29 02:52,ST08,12+ months,no,,no,4,12,5,,False,,missing,,False,,56,F5
+T00622,TH05,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL033,U00779,finance_admin,2025-08-27 18:14,2025-08-27 21:08,ST09,12+ months,no,,no,3,7,8,C004,False,,correct,approval-rules,False,,923,F1
+T00623,TH07,coach_team,,handled_well,bot_only,in_app_chat,de,CL006,U00116,finance_admin,2025-08-27 18:24,2025-08-27 18:32,,,no,,no,,0,3,C006,False,,correct,datev-export,True,name,1538,
+T00624,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL082,U01987,finance_admin,2025-08-28 15:00,2025-08-28 15:15,,,no,,no,,0,5,C004,False,,correct,"approval-rules, how-to",False,,304,F1
+T00625,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,de,CL001,U00021,requester,2025-08-28 17:46,2025-08-28 23:19,ST07,12+ months,no,,no,2,10,6,,True,two_problems,wrong,"bug, how-to",False,,1826,F2
+T00626,TH09,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL090,U02243,supplier,2025-08-28 17:51,2025-08-28 21:16,ST07,12+ months,no,,no,4,18,7,C008,False,,correct,"portal-login, how-to",False,,164,
+T00627,TH07,coach_team,,handled_well,bot_only,in_app_chat,en,CL102,U02551,finance_admin,2025-08-29 07:44,2025-08-31 01:45,,,no,,yes,,0,3,C006,True,two_problems,correct,datev-export,False,,67,F5
+T00628,TH07,unclear,coach_team,handled_well,bot_only,in_app_chat,de,CL017,U00384,finance_admin,2025-08-29 16:30,2025-08-29 16:36,,,no,,no,,0,3,,False,,missing,,False,,1268,
+T00629,TH15,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL095,U02377,supplier,2025-08-31 11:14,2025-08-31 13:12,ST12,3-12 months,no,,no,,9,5,,False,,missing,,False,,132,F2
+T00630,TH11,coach_users,,handled_well,bot_only,in_app_chat,en,CL011,U00256,requester,2025-09-01 08:50,2025-09-01 09:01,,,no,,no,4,0,4,C010,False,,correct,free-text-request,False,,1356,
+T00631,TH14,coach_team,,handled_well,bot_then_agent,in_app_chat,en,CL100,U02499,approver,2025-09-01 13:37,2025-09-01 21:52,ST11,3-12 months,no,,no,,9,6,C012,False,,correct,permissions,False,,83,F5
+T00632,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL079,U01934,finance_admin,2025-09-01 14:53,2025-09-01 15:00,,,no,,no,,0,3,C004,False,,correct,approval-rules,False,,356,F1
+T00633,TH04,code,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL031,U00749,requester,2025-09-01 17:32,2025-09-01 20:16,ST10,12+ months,no,,no,1,9,5,C013,True,misleading_wording,correct,approval-stuck,False,,958,
+T00634,TH10,coach_users,,handled_well,bot_only,in_app_chat,de,CL075,U01816,supplier,2025-09-01 17:56,2025-09-01 18:11,,,no,,no,,0,4,C009,False,,correct,bank-details,False,,409,
+T00635,TH08,coach_team,,wrong_answer_agent,agent_only,email,en,CL100,U02489,finance_admin,2025-09-02 10:13,2025-09-02 17:56,ST01,12+ months,no,,no,2,20,5,,False,,correct,sap-sync,False,,84,F4;F5
+T00636,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL067,U01621,requester,2025-09-02 11:00,2025-09-02 17:30,ST11,12+ months,no,,no,,6,9,C015,False,,missing,,False,,456,F2
+T00637,TH03,coach_team,,unnecessary_escalation,agent_only,email,en,CL100,U02481,ap_clerk,2025-09-02 11:24,2025-09-06 14:50,ST01,12+ months,yes,works_as_designed,no,,17,5,,True,boundary_case,missing,,False,,84,F5;F7;F8
+T00638,TH08,code,,handled_well,bot_then_agent,in_app_chat,en,CL089,U02205,finance_admin,2025-09-02 13:41,2025-09-11 11:08,ST04,3-12 months,yes,bug_confirmed,no,,18,6,C007,False,,wrong,"datev-export, bug",False,,183,F4
+T00639,TH03,coach_users,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL068,U01669,ap_clerk,2025-09-02 15:25,2025-09-02 21:00,ST06,0-3 months,no,,no,,23,6,C003,False,,correct,matching-block,False,,432,F6
+T00640,TH11,coach_users,,handled_well,bot_only,in_app_chat,en,CL098,U02452,requester,2025-09-02 16:58,2025-09-02 17:03,,,no,,no,4,0,4,C010,False,,correct,free-text-request,False,,104,
+T00641,TH07,coach_team,,unnecessary_escalation,bot_then_agent,in_app_chat,de,CL104,U02617,finance_admin,2025-09-02 17:44,2025-09-07 04:09,ST01,12+ months,yes,works_as_designed,no,,32,8,C006,False,,correct,datev-export,False,,50,F5
+T00642,TH08,coach_team,,handled_well,bot_then_agent,in_app_chat,de,CL100,U02480,finance_admin,2025-09-02 18:01,2025-09-02 22:48,ST01,12+ months,no,,no,,29,7,C007,False,,wrong,how-to,True,name,84,F4;F5
+T00643,TH13,coach_users,,handled_well,bot_only,in_app_chat,de,CL006,U00131,ap_clerk,2025-09-03 08:06,2025-09-03 08:22,,,no,,no,,0,3,C011,False,,wrong,"e-invoice, urgent",True,phone,1545,F8
+T00644,TH01,code,,handled_well,agent_only,email,en,CL064,U01561,ap_clerk,2025-09-03 08:22,2025-09-07 22:37,ST04,3-12 months,yes,bug_confirmed,no,5,15,3,,False,,correct,e-invoice,False,,495,F3
+T00645,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL088,U02157,finance_admin,2025-09-03 08:29,2025-09-03 08:35,,,no,,no,,0,5,C004,False,,correct,approval-rules,False,,196,F1
+T00646,TH08,code,,handled_well,bot_then_agent,in_app_chat,en,CL098,U02428,finance_admin,2025-09-03 11:40,2025-09-08 09:04,ST01,12+ months,yes,bug_confirmed,no,3,22,9,C007,False,,correct,"sap-sync, urgent",True,email,105,F4
+T00647,TH11,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL090,U02247,requester,2025-09-03 11:56,2025-09-04 03:46,ST11,12+ months,no,,no,2,21,7,C010,False,,correct,free-text-request,False,,170,
+T00648,TH10,coach_users,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL029,U00675,supplier,2025-09-03 16:10,2025-09-03 18:36,ST07,12+ months,no,,no,3,10,10,C009,False,,missing,,False,,968,
+T00649,TH08,coach_team,,handled_well,bot_then_agent,in_app_chat,en,CL100,U02489,finance_admin,2025-09-03 17:25,2025-09-04 00:04,ST06,0-3 months,no,,no,,33,7,C007,False,,correct,sap-sync,False,,85,F4;F5
+T00650,TH08,coach_team,,handled_well,bot_only,in_app_chat,en,CL100,U02489,finance_admin,2025-09-04 16:35,2025-09-04 16:44,,,no,,no,,0,5,C007,False,,correct,sap-sync,False,,86,F4;F5
+T00651,TH08,coach_team,,handled_well,bot_only,in_app_chat,en,CL100,U02489,finance_admin,2025-09-04 16:37,2025-09-04 16:51,,,no,,no,,0,4,C007,False,,correct,"sap-sync, urgent",True,iban,86,F4;F5
+T00652,TH09,coach_users,,too_many_back_and_forths,agent_only,email,en,CL101,U02514,supplier,2025-09-05 08:24,2025-09-07 21:47,ST07,12+ months,no,,no,3,47,9,,False,,wrong,"setup, urgent",False,,86,
+T00653,TH04,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL103,U02607,requester,2025-09-05 09:01,2025-09-05 10:49,ST11,12+ months,no,,no,4,12,7,,False,,correct,approval-stuck,False,,65,
+T00654,TH08,coach_team,,handled_well,bot_only,in_app_chat,de,CL100,U02496,finance_admin,2025-09-05 11:00,2025-09-05 11:04,,,no,,no,5,0,3,C007,False,,correct,sap-sync,False,,87,F4;F5
+T00655,TH11,coach_users,,wrong_answer_agent,bot_then_agent,in_app_chat,de,CL075,U01824,requester,2025-09-05 12:34,2025-09-05 19:51,ST10,12+ months,no,,no,2,24,9,C010,False,,correct,free-text-request,True,name,413,
+T00656,TH10,coach_users,,handled_well,bot_only,in_app_chat,en,CL090,U02234,supplier,2025-09-05 12:58,2025-09-05 13:03,,,no,,no,,0,4,C009,False,,correct,bank-details,True,iban,172,
+T00657,TH15,other,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL089,U02202,supplier,2025-09-05 14:16,2025-09-07 03:05,ST07,12+ months,no,,no,1,22,12,,False,,correct,"payment-question, urgent",False,,186,
+T00658,TH03,coach_users,,handled_well,bot_only,in_app_chat,en,CL063,U01524,ap_clerk,2025-09-05 16:56,2025-09-05 17:12,,,no,,no,5,0,5,C003,False,,correct,matching-block,False,,505,
+T00659,TH06,code,,wrong_answer_agent,agent_only,email,en,CL070,U01723,requester,2025-09-05 17:52,2025-09-14 18:29,ST11,12+ months,yes,bug_confirmed,yes,2,36,4,,False,,correct,"approval-routing, bug",False,,424,
+T00660,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL001,U00023,requester,2025-09-08 08:08,2025-09-08 11:30,ST08,12+ months,no,,no,3,7,5,,False,,correct,approval-stuck,False,,1837,F2
+T00661,TH06,coach_team,,handled_well,bot_only,in_app_chat,en,CL048,U01214,requester,2025-09-08 11:27,2025-09-08 11:33,,,no,,no,4,0,3,C005,False,,correct,approval-routing,False,,741,
+T00662,TH05,code,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL028,U00635,finance_admin,2025-09-08 15:11,2025-09-16 09:24,ST12,3-12 months,yes,bug_confirmed,yes,1,41,8,C004,False,,wrong,permissions,False,,1001,
+T00663,TH01,code,,handled_well,bot_only,in_app_chat,de,CL059,U01452,ap_clerk,2025-09-08 18:12,2025-09-08 18:23,,,no,,no,2,0,4,C001,False,,correct,e-invoice,False,,577,F3
+T00664,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL096,U02390,finance_admin,2025-09-09 07:42,2025-09-09 07:46,,,no,,no,2,0,4,C004,False,,correct,approval-rules,False,,125,F1
+T00665,TH08,coach_team,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL105,U02652,finance_admin,2025-09-09 11:17,2025-09-10 22:40,ST02,12+ months,no,,no,3,58,12,C007,False,,missing,,False,,50,F4;F5
+T00666,TH08,code,,handled_well,agent_only,email,en,CL069,U01701,finance_admin,2025-09-09 11:54,2025-09-19 10:47,ST03,12+ months,yes,bug_confirmed,no,4,23,3,,False,,correct,"sap-sync, bug",False,,428,F4
+T00667,TH03,coach_team,,unnecessary_escalation,agent_only,email,en,CL102,U02558,ap_clerk,2025-09-10 09:37,2025-09-20 01:21,ST02,12+ months,yes,works_as_designed,no,,46,4,,False,,correct,"matching-block, urgent",False,,79,F5;F7
+T00668,TH08,coach_team,,wrong_answer_bot,bot_only,in_app_chat,de,CL071,U01739,finance_admin,2025-09-10 13:18,2025-09-10 13:27,,,no,,no,,0,3,C007,False,,correct,sap-sync,False,,428,F4
+T00669,TH08,code,,handled_well,bot_then_agent,in_app_chat,en,CL007,U00133,finance_admin,2025-09-11 08:09,2025-09-17 20:12,ST02,12+ months,yes,bug_confirmed,no,3,16,8,C007,False,,correct,sap-sync,True,phone,1528,F4
+T00670,TH01,coach_users,,handled_well,bot_only,in_app_chat,de,CL027,U00625,supplier,2025-09-11 11:11,2025-09-11 11:22,,,no,,no,,0,5,C001,True,two_problems,correct,"e-invoice, how-to",True,email,1010,
+T00671,TH15,coach_users,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL041,U01031,supplier,2025-09-12 08:54,2025-09-21 08:01,ST10,12+ months,yes,works_as_designed,no,,21,8,,True,two_problems,correct,"payment-question, how-to",False,,801,
+T00672,TH06,coach_team,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL105,U02640,requester,2025-09-12 11:34,2025-09-20 21:35,ST12,3-12 months,yes,works_as_designed,no,2,23,10,C005,False,,correct,approval-routing,False,,53,F5
+T00673,TH05,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL082,U02006,finance_admin,2025-09-12 15:23,2025-09-12 21:00,ST07,12+ months,no,,no,4,9,7,C004,True,boundary_case,correct,"approval-rules, urgent",False,,319,F1
+T00674,TH02,code,,handled_well,agent_only,email,en,CL084,U02050,ap_clerk,2025-09-12 17:08,2025-09-21 18:17,ST05,3-12 months,yes,bug_confirmed,no,3,31,3,,True,two_problems,correct,invoice-data,False,,291,
+T00675,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL077,U01903,finance_admin,2025-09-14 09:57,2025-09-14 10:07,,,no,,no,2,0,3,C004,True,misleading_wording,correct,"approval-rules, how-to",False,,416,F1
+T00676,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL064,U01559,supplier,2025-09-15 08:06,2025-09-15 08:18,,,no,,no,5,0,5,C008,False,,missing,,False,,507,
+T00677,TH08,code,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL027,U00620,finance_admin,2025-09-15 11:49,2025-09-30 06:15,ST02,12+ months,yes,bug_confirmed,yes,,124,13,C007,False,,wrong,datev-export,False,,1014,F4
+T00678,TH11,coach_users,,handled_well,bot_only,in_app_chat,en,CL063,U01538,requester,2025-09-15 13:04,2025-09-15 13:08,,,no,,no,4,0,3,C010,False,,correct,"free-text-request, urgent",False,,515,
+T00679,TH08,unclear,coach_team,handled_well,bot_then_agent,in_app_chat,en,CL098,U02428,finance_admin,2025-09-15 13:27,2025-09-15 17:32,ST06,0-3 months,no,,no,4,33,6,,False,,wrong,"setup, urgent",False,,117,
+T00680,TH05,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL044,U01083,finance_admin,2025-09-15 14:52,2025-09-16 21:11,ST10,12+ months,no,,yes,,10,8,C004,False,,correct,"approval-rules, how-to",True,email,790,F1
+T00681,TH01,code,,too_many_back_and_forths,agent_only,email,en,CL054,U01336,supplier,2025-09-16 07:49,2025-09-26 00:21,ST04,3-12 months,yes,bug_confirmed,no,,79,8,,False,,correct,"e-invoice, urgent",False,,651,F3
+T00682,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL069,U01701,finance_admin,2025-09-16 10:35,2025-09-16 10:49,,,no,,no,,0,5,C004,False,,correct,approval-rules,False,,435,F1
+T00683,TH01,code,,handled_well,bot_only,in_app_chat,en,CL029,U00672,ap_clerk,2025-09-16 12:47,2025-09-16 12:53,,,no,,no,,0,5,C001,False,,correct,e-invoice,False,,981,F3
+T00684,TH05,code,,handled_well,bot_then_agent,in_app_chat,en,CL093,U02316,finance_admin,2025-09-16 15:36,2025-09-22 11:36,ST09,12+ months,yes,bug_confirmed,no,,18,8,C004,False,,correct,approval-rules,False,,165,
+T00685,TH06,coach_team,,handled_well,bot_then_agent,in_app_chat,de,CL104,U02629,requester,2025-09-16 16:07,2025-09-16 21:31,ST10,12+ months,no,,no,,12,7,C005,False,,missing,,False,,64,F5
+T00686,TH08,coach_team,,too_many_back_and_forths,agent_only,email,en,CL105,U02652,finance_admin,2025-09-16 16:39,2025-09-19 15:46,ST05,3-12 months,no,,no,,68,8,,False,,correct,"sap-sync, urgent",False,,57,F4;F5
+T00687,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL011,U00261,supplier,2025-09-17 07:06,2025-09-17 07:13,,,no,,no,,0,5,C008,False,,correct,portal-login,False,,1372,
+T00688,TH01,code,,wrong_answer_agent,agent_only,email,en,CL045,U01123,ap_clerk,2025-09-17 08:28,2025-09-23 09:57,ST06,0-3 months,yes,bug_confirmed,no,,51,4,,False,,correct,e-invoice,False,,782,F3;F6
+T00689,TH08,code,,handled_well,bot_only,in_app_chat,en,CL062,U01507,finance_admin,2025-09-17 12:04,2025-09-17 12:18,,,no,,no,,0,5,C007,False,,correct,sap-sync,False,,527,F4
+T00690,TH05,coach_users,,handled_well,bot_only,in_app_chat,de,CL047,U01175,finance_admin,2025-09-17 17:10,2025-09-17 17:19,,,no,,no,3,0,3,C004,False,,wrong,"permissions, how-to",False,,768,F1
+T00691,TH08,code,,handled_well,bot_then_agent,in_app_chat,en,CL062,U01507,finance_admin,2025-09-18 13:18,2025-09-27 00:23,ST03,12+ months,yes,bug_confirmed,no,,19,6,C007,False,,correct,sap-sync,False,,528,F4
+T00692,TH14,coach_team,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL102,U02584,approver,2025-09-18 14:23,2025-09-20 21:54,ST08,12+ months,no,,no,,36,14,C012,False,,correct,permissions,False,,87,F5
+T00693,TH14,coach_users,,handled_well,bot_only,in_app_chat,en,CL066,U01580,approver,2025-09-18 16:43,2025-09-18 16:54,,,no,,no,4,0,3,C012,False,,correct,"permissions, urgent",True,iban,500,
+T00694,TH08,code,,handled_well,bot_only,in_app_chat,en,CL048,U01201,finance_admin,2025-09-19 07:27,2025-09-19 07:36,,,no,,no,,0,4,C007,False,,correct,"sap-sync, bug",False,,752,F4
+T00695,TH08,code,,too_many_back_and_forths,agent_only,email,en,CL100,U02489,finance_admin,2025-09-19 07:40,2025-09-22 21:14,ST05,3-12 months,no,,no,2,60,8,,False,,correct,sap-sync,False,,101,F4
+T00696,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL032,U00766,supplier,2025-09-19 12:57,2025-09-19 13:00,,,no,,no,,0,3,C008,True,two_problems,missing,,False,,968,
+T00697,TH01,code,,wrong_answer_bot,bot_then_agent,in_app_chat,de,CL064,U01554,supplier,2025-09-19 16:56,2025-09-25 04:54,ST03,12+ months,yes,bug_confirmed,no,,5,7,C001,False,,wrong,duplicate-invoice,False,,511,F3
+T00698,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL065,U01562,finance_admin,2025-09-20 15:02,2025-09-20 15:08,,,no,,no,3,0,5,C004,False,,correct,"approval-rules, how-to",True,email,507,F1
+T00699,TH09,other,,handled_well,bot_only,in_app_chat,en,CL023,U00534,supplier,2025-09-20 15:18,2025-09-20 15:28,,,no,,no,4,0,3,C008,False,,correct,portal-login,True,phone,1060,
+T00700,TH02,code,,handled_well,bot_then_agent,in_app_chat,en,CL005,U00098,ap_clerk,2025-09-21 18:53,2025-09-22 05:41,ST04,3-12 months,no,,no,4,20,5,C002,False,,correct,"invoice-data, urgent",False,,1609,
+T00701,TH09,coach_users,,handled_well,bot_only,in_app_chat,de,CL024,U00554,supplier,2025-09-22 12:02,2025-09-22 12:17,,,no,,no,5,0,5,C008,False,,correct,portal-login,False,,1057,
+T00702,TH02,code,,handled_well,bot_then_agent,in_app_chat,en,CL043,U01065,ap_clerk,2025-09-22 13:39,2025-09-22 23:08,ST06,0-3 months,no,,no,5,25,8,C002,False,,correct,"invoice-data, bug",False,,798,
+T00703,TH03,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL098,U02438,ap_clerk,2025-09-22 16:52,2025-09-22 20:36,ST02,12+ months,no,,no,3,21,7,C003,False,,missing,,False,,124,F8
+T00704,TH08,code,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL029,U00671,finance_admin,2025-09-23 09:11,2025-10-02 15:26,ST04,3-12 months,yes,bug_confirmed,no,3,16,7,C007,False,,correct,sap-sync,False,,988,F4
+T00705,TH05,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL058,U01437,finance_admin,2025-09-23 09:24,2025-09-23 10:19,ST12,3-12 months,no,,no,,55,8,C004,False,,wrong,how-to,False,,610,F1
+T00706,TH01,other,,handled_well,bot_only,in_app_chat,de,CL072,U01758,supplier,2025-09-24 18:37,2025-09-24 18:53,,,no,,no,,0,5,C001,True,misleading_wording,wrong,duplicate-invoice,False,,440,
+T00707,TH14,code,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL088,U02166,finance_admin,2025-09-25 08:52,2025-10-06 19:57,ST12,3-12 months,yes,bug_confirmed,no,,44,13,C012,False,,missing,,False,,218,
+T00708,TH03,other,,wrong_answer_agent,agent_only,email,en,CL109,U02731,ap_clerk,2025-09-25 09:41,2025-09-28 10:04,ST03,12+ months,no,,yes,,15,4,,False,,correct,matching-block,False,,30,
+T00709,TH08,code,,handled_well,bot_then_agent,in_app_chat,en,CL044,U01091,finance_admin,2025-09-25 11:11,2025-09-25 12:33,ST05,3-12 months,no,,no,,19,7,C007,False,,missing,,False,,800,F4
+T00710,TH08,unclear,coach_team,handled_well,bot_only,in_app_chat,en,CL020,U00456,finance_admin,2025-09-26 10:59,2025-09-26 11:11,,,no,,no,,0,5,,False,,correct,sap-sync,False,,1178,
+T00711,TH05,coach_users,,wrong_answer_bot,bot_only,in_app_chat,en,CL098,U02428,finance_admin,2025-09-26 16:05,2025-09-26 16:22,,,no,,no,1,0,5,C004,False,,missing,,True,name,128,F1
+T00712,TH01,code,,handled_well,agent_only,email,en,CL053,U01304,ap_clerk,2025-09-26 16:17,2025-09-27 03:14,ST03,12+ months,no,,no,4,10,5,,False,,correct,e-invoice,False,,689,F3
+T00713,TH15,code,,handled_well,bot_then_agent,in_app_chat,de,CL006,U00120,supplier,2025-09-27 17:38,2025-10-07 17:15,ST10,12+ months,yes,bug_confirmed,no,,16,9,,False,,correct,payment-question,False,,1569,
+T00714,TH08,code,,handled_well,bot_only,in_app_chat,de,CL078,U01913,finance_admin,2025-09-28 07:13,2025-09-28 07:16,,,no,,no,,0,3,C007,False,,correct,"sap-sync, bug",False,,402,F4
+T00715,TH08,coach_team,,handled_well,bot_then_agent,in_app_chat,en,CL105,U02652,finance_admin,2025-09-28 17:52,2025-09-28 19:01,ST03,12+ months,no,,no,,22,7,C007,True,misleading_wording,correct,sap-sync,False,,69,F4;F5
+T00716,TH13,coach_users,,wrong_answer_bot,bot_only,in_app_chat,en,CL061,U01490,ap_clerk,2025-09-29 13:56,2025-09-29 14:08,,,no,,no,2,0,3,C016,False,,missing,,False,,546,F8
+T00717,TH08,code,,handled_well,bot_only,in_app_chat,en,CL092,U02298,finance_admin,2025-09-29 17:27,2025-09-29 17:33,,,no,,no,5,0,3,C007,False,,correct,sap-sync,False,,189,F4
+T00718,TH02,code,,wrong_answer_agent,bot_then_agent,in_app_chat,de,CL070,U01703,ap_clerk,2025-09-29 18:30,2025-10-11 21:32,ST05,3-12 months,yes,bug_confirmed,yes,,23,9,C002,False,,correct,"invoice-data, bug",False,,448,
+T00719,TH08,other,,handled_well,bot_then_agent,in_app_chat,en,CL062,U01507,finance_admin,2025-09-30 13:36,2025-09-30 14:47,ST02,12+ months,no,,no,,35,7,C007,False,,correct,sap-sync,True,name,540,
+T00720,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL062,U01507,finance_admin,2025-09-30 16:10,2025-09-30 16:20,,,no,,no,4,0,3,C004,False,,wrong,approval-stuck,False,,540,F1
+T00721,TH10,coach_users,,handled_well,bot_only,in_app_chat,en,CL047,U01185,supplier,2025-09-30 17:26,2025-09-30 17:29,,,no,,no,,0,5,C009,False,,correct,bank-details,True,iban,781,
+T00722,TH13,code,,handled_well,bot_only,in_app_chat,en,CL056,U01384,ap_clerk,2025-09-30 18:09,2025-09-30 18:17,,,no,,no,4,0,4,C011,False,,wrong,"e-invoice, bug",False,,649,F8
+T00723,TH04,other,,handled_well,agent_only,email,en,CL019,U00444,requester,2025-10-01 10:36,2025-10-02 07:38,ST11,12+ months,no,,no,5,18,4,,False,,correct,approval-stuck,False,,1202,
+T00724,TH02,code,,handled_well,bot_then_agent,in_app_chat,de,CL002,U00027,ap_clerk,2025-10-02 11:43,2025-10-11 20:34,ST01,12+ months,yes,bug_confirmed,no,,14,7,C002,False,,wrong,duplicate-invoice,False,,1830,
+T00725,TH04,code,,handled_well,bot_then_agent,in_app_chat,de,CL005,U00115,requester,2025-10-02 14:54,2025-10-02 17:09,ST10,12+ months,no,,no,,13,6,,True,two_problems,correct,approval-stuck,False,,1620,
+T00726,TH06,unclear,coach_team,handled_well,bot_only,in_app_chat,en,CL045,U01104,finance_admin,2025-10-02 15:42,2025-10-02 15:56,,,no,,no,,0,3,,False,,missing,,False,,797,
+T00727,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL086,U02104,finance_admin,2025-10-03 08:41,2025-10-03 08:55,,,no,,no,,0,4,C004,False,,correct,approval-rules,False,,239,F1
+T00728,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL035,U00854,supplier,2025-10-03 09:14,2025-10-03 09:29,,,no,,no,,0,4,C008,True,misleading_wording,missing,,False,,900,
+T00729,TH11,code,,handled_well,bot_then_agent,in_app_chat,en,CL035,U00855,requester,2025-10-03 15:20,2025-10-03 21:35,ST07,12+ months,no,,no,4,20,8,C010,False,,correct,free-text-request,False,,900,
+T00730,TH11,coach_team,,handled_well,agent_only,email,en,CL026,U00615,requester,2025-10-04 08:29,2025-10-06 19:40,ST08,12+ months,no,,no,,29,4,,False,,correct,free-text-request,False,,1039,
+T00731,TH14,coach_team,,handled_well,bot_then_agent,in_app_chat,de,CL110,U02758,finance_admin,2025-10-04 14:10,2025-10-04 20:48,ST10,12+ months,no,,no,5,13,7,C012,False,,correct,permissions,True,name,33,F5
+T00732,TH08,coach_team,,wrong_answer_agent,agent_only,email,en,CL110,U02775,finance_admin,2025-10-06 07:31,2025-10-10 19:57,ST04,3-12 months,no,,yes,3,20,6,,False,,wrong,datev-export,True,email,35,F4;F5
+T00733,TH05,coach_users,,handled_well,agent_only,email,en,CL082,U02006,finance_admin,2025-10-06 14:58,2025-10-06 19:21,ST11,12+ months,no,,no,4,11,3,,False,,correct,"approval-rules, urgent",False,,343,F1
+T00734,TH14,coach_users,,handled_well,bot_only,in_app_chat,en,CL007,U00140,approver,2025-10-06 15:47,2025-10-06 15:54,,,no,,no,,0,3,C012,False,,missing,,False,,1553,
+T00735,TH02,code,,wrong_answer_agent,bot_then_agent,in_app_chat,de,CL051,U01262,ap_clerk,2025-10-07 10:13,2025-10-11 17:52,ST05,3-12 months,yes,bug_confirmed,no,,43,7,C002,False,,correct,invoice-data,True,name,715,
+T00736,TH11,other,,wrong_answer_bot,bot_only,in_app_chat,en,CL108,U02727,requester,2025-10-07 11:42,2025-10-07 11:54,,,no,,no,3,0,4,C022,False,,correct,free-text-request,False,,56,
+T00737,TH08,code,,too_many_back_and_forths,agent_only,email,en,CL025,U00601,finance_admin,2025-10-07 12:28,2025-10-20 10:06,ST04,3-12 months,yes,bug_confirmed,yes,,54,10,,False,,correct,sap-sync,False,,1072,F4
+T00738,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL036,U00868,supplier,2025-10-08 13:01,2025-10-16 19:34,ST04,3-12 months,yes,bug_confirmed,no,,22,6,C001,False,,correct,e-invoice,False,,903,F3
+T00739,TH08,code,,handled_well,bot_then_agent,in_app_chat,en,CL033,U00779,finance_admin,2025-10-08 13:26,2025-10-08 22:21,ST02,12+ months,no,,no,3,16,8,C007,False,,correct,sap-sync,False,,965,F4
+T00740,TH08,code,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL027,U00620,finance_admin,2025-10-09 08:48,2025-10-15 20:32,ST05,3-12 months,yes,bug_confirmed,no,,61,7,C007,False,,correct,sap-sync,False,,1038,F4
+T00741,TH05,coach_users,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL019,U00430,finance_admin,2025-10-09 11:25,2025-10-09 12:23,ST07,12+ months,no,,no,1,24,8,C004,False,,wrong,"approval-stuck, urgent",False,,1210,F1
+T00742,TH10,coach_users,,handled_well,agent_only,email,en,CL011,U00265,supplier,2025-10-09 15:38,2025-10-10 14:06,ST11,12+ months,no,,no,,19,3,,False,,correct,bank-details,False,,1394,
+T00743,TH05,code,,handled_well,bot_then_agent,in_app_chat,en,CL072,U01746,finance_admin,2025-10-09 18:47,2025-10-17 16:59,ST07,12+ months,yes,bug_confirmed,no,,18,7,C004,True,two_problems,correct,approval-rules,False,,455,
+T00744,TH06,coach_users,,handled_well,bot_only,in_app_chat,en,CL039,U00989,requester,2025-10-10 09:44,2025-10-10 09:57,,,no,,no,5,0,3,C005,False,,correct,approval-routing,False,,843,
+T00745,TH07,unclear,coach_team,handled_well,bot_only,in_app_chat,de,CL057,U01398,finance_admin,2025-10-10 13:53,2025-10-10 14:10,,,no,,no,4,0,3,,False,,missing,,False,,648,
+T00746,TH09,coach_users,,handled_well,bot_only,in_app_chat,de,CL102,U02567,supplier,2025-10-10 17:02,2025-10-10 17:19,,,no,,no,,0,5,C008,False,,correct,portal-login,False,,109,
+T00747,TH05,coach_users,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL042,U01059,finance_admin,2025-10-13 10:21,2025-10-13 14:16,ST07,12+ months,no,,no,,11,7,C004,False,,missing,,False,,831,F1
+T00748,TH03,coach_users,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL103,U02597,ap_clerk,2025-10-13 11:52,2025-10-13 14:07,ST06,0-3 months,no,,no,3,20,8,C003,False,,wrong,urgent,False,,103,F6;F8
+T00749,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL002,U00026,finance_admin,2025-10-13 18:39,2025-10-13 18:47,,,no,,no,3,0,4,C004,False,,correct,approval-rules,True,email,1841,F1
+T00750,TH10,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL007,U00157,supplier,2025-10-14 08:19,2025-10-14 13:30,ST08,12+ months,no,,no,4,17,7,C009,False,,correct,bank-details,True,name,1561,
+T00751,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL061,U01495,finance_admin,2025-10-14 12:52,2025-10-14 13:09,,,no,,no,,0,5,C004,False,,correct,"approval-rules, urgent",False,,561,F1
+T00752,TH09,coach_team,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL105,U02645,supplier,2025-10-14 17:13,2025-10-21 23:49,ST07,12+ months,yes,works_as_designed,no,,26,7,C008,False,,correct,portal-login,True,phone,85,F5
+T00753,TH03,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL053,U01319,ap_clerk,2025-10-15 07:26,2025-10-15 13:06,ST01,12+ months,no,,no,,23,6,C003,False,,wrong,urgent,False,,708,F8
+T00754,TH03,coach_users,,handled_well,agent_only,email,en,CL035,U00841,ap_clerk,2025-10-15 09:02,2025-10-16 06:33,ST05,3-12 months,no,,no,,9,3,,False,,wrong,setup,False,,912,F8
+T00755,TH08,coach_team,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL105,U02652,finance_admin,2025-10-15 13:25,2025-10-17 05:01,ST06,0-3 months,no,,yes,1,63,9,C007,False,,wrong,datev-export,False,,86,F4;F5;F6
+T00756,TH06,coach_team,,handled_well,agent_only,email,en,CL112,U02807,requester,2025-10-16 07:22,2025-10-17 08:02,ST10,12+ months,no,,no,5,19,3,,False,,wrong,"bug, urgent",True,name,24,F5
+T00757,TH08,coach_team,,handled_well,bot_then_agent,in_app_chat,en,CL110,U02775,finance_admin,2025-10-16 08:17,2025-10-16 20:25,ST03,12+ months,no,,no,3,46,9,C007,True,boundary_case,wrong,other,False,,45,F4;F5
+T00758,TH08,unclear,code,handled_well,bot_then_agent,in_app_chat,en,CL020,U00456,finance_admin,2025-10-16 09:24,2025-10-16 20:13,ST06,0-3 months,no,,no,2,39,6,,False,,correct,sap-sync,False,,1198,
+T00759,TH03,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,de,CL057,U01413,ap_clerk,2025-10-16 11:24,2025-10-17 02:12,ST05,3-12 months,no,,no,2,9,7,C003,True,boundary_case,missing,,False,,654,F8
+T00760,TH12,other,,too_many_back_and_forths,agent_only,email,en,CL094,U02337,finance_admin,2025-10-16 12:13,2025-10-19 11:33,ST09,12+ months,no,,no,4,15,10,,False,,correct,"billing, urgent",False,,181,
+T00761,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL037,U00886,supplier,2025-10-16 13:17,2025-10-21 22:51,ST01,12+ months,yes,bug_confirmed,no,,14,6,C001,False,,correct,"e-invoice, bug",False,,892,F3
+T00762,TH11,coach_users,,handled_well,bot_only,in_app_chat,en,CL041,U01049,requester,2025-10-16 18:04,2025-10-19 05:16,,,no,,yes,,0,3,C010,True,misleading_wording,correct,free-text-request,False,,835,
+T00763,TH12,other,,wrong_answer_agent,agent_only,email,en,CL021,U00478,finance_admin,2025-10-17 07:36,2025-10-21 09:49,ST09,12+ months,no,,yes,3,18,5,,False,,correct,billing,False,,1136,
+T00764,TH03,coach_users,,wrong_answer_bot,bot_only,in_app_chat,en,CL080,U01968,ap_clerk,2025-10-17 07:41,2025-10-17 07:47,,,no,,no,,0,5,C003,False,,correct,matching-block,False,,400,
+T00765,TH14,coach_users,,handled_well,bot_only,in_app_chat,en,CL008,U00177,approver,2025-10-17 10:19,2025-10-17 10:33,,,no,,no,4,0,3,C012,False,,missing,,False,,1551,
+T00766,TH05,coach_users,,wrong_answer_bot,bot_only,in_app_chat,de,CL052,U01278,finance_admin,2025-10-17 15:26,2025-10-17 15:35,,,no,,no,,0,5,C004,False,,correct,approval-rules,False,,725,F1
+T00767,TH08,code,,wrong_answer_agent,agent_only,email,en,CL029,U00707,finance_admin,2025-10-17 16:14,2025-10-28 13:39,ST05,3-12 months,yes,bug_confirmed,no,1,30,4,,False,,correct,sap-sync,False,,1012,F4
+T00768,TH08,coach_team,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL110,U02775,finance_admin,2025-10-20 14:16,2025-10-23 01:35,ST01,12+ months,no,,yes,1,49,6,C007,False,,correct,sap-sync,False,,49,F4;F5
+T00769,TH15,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL010,U00230,supplier,2025-10-21 07:19,2025-10-24 00:33,ST09,12+ months,no,,yes,4,18,6,C020,False,,wrong,"bank-details, urgent",False,,1457,F2
+T00770,TH14,coach_team,,handled_well,bot_then_agent,in_app_chat,en,CL109,U02733,approver,2025-10-21 08:16,2025-10-22 07:10,ST11,12+ months,no,,no,,10,6,C012,False,,correct,permissions,False,,56,F5
+T00771,TH05,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL061,U01495,finance_admin,2025-10-21 15:08,2025-10-21 17:30,ST08,12+ months,no,,no,3,6,7,C004,False,,correct,"approval-rules, how-to",True,email,568,F1
+T00772,TH08,other,,handled_well,agent_only,email,en,CL089,U02205,finance_admin,2025-10-21 15:19,2025-10-21 18:41,ST01,12+ months,no,,no,,28,5,,False,,missing,,False,,232,
+T00773,TH09,code,,handled_well,bot_then_agent,in_app_chat,en,CL079,U01944,supplier,2025-10-22 07:35,2025-10-28 22:38,ST09,12+ months,yes,bug_confirmed,no,,20,6,C008,False,,correct,portal-login,True,phone,407,
+T00774,TH08,code,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL007,U00133,finance_admin,2025-10-22 12:36,2025-10-24 19:26,ST06,0-3 months,no,,no,,33,12,C007,False,,correct,sap-sync,False,,1569,F4
+T00775,TH08,unclear,code,handled_well,bot_only,in_app_chat,de,CL095,U02360,finance_admin,2025-10-22 16:48,2025-10-22 16:55,,,no,,no,3,0,3,,False,,correct,sap-sync,False,,184,
+T00776,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL098,U02451,supplier,2025-10-23 07:26,2025-10-23 10:01,ST04,3-12 months,no,,no,,11,6,C001,False,,correct,"e-invoice, bug",False,,155,F3
+T00777,TH08,code,,handled_well,agent_only,email,en,CL089,U02205,finance_admin,2025-10-23 07:32,2025-11-01 02:35,ST05,3-12 months,yes,bug_confirmed,no,3,16,4,,False,,correct,sap-sync,False,,234,F4
+T00778,TH02,code,,handled_well,bot_only,in_app_chat,en,CL064,U01542,ap_clerk,2025-10-23 10:29,2025-10-23 10:36,,,no,,no,,0,5,C002,False,,wrong,duplicate-invoice,False,,545,
+T00779,TH15,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL010,U00244,supplier,2025-10-23 12:37,2025-10-23 13:46,ST08,12+ months,no,,no,,10,7,,False,,wrong,other,False,,1459,
+T00780,TH09,coach_team,,handled_well,bot_only,in_app_chat,en,CL107,U02675,supplier,2025-10-24 07:09,2025-10-24 07:26,,,no,,no,,0,3,C008,False,,correct,portal-login,False,,81,F5
+T00781,TH14,coach_team,,handled_well,bot_only,in_app_chat,de,CL112,U02796,approver,2025-10-24 13:33,2025-10-24 13:45,,,no,,no,,0,3,C012,False,,correct,permissions,False,,32,F5
+T00782,TH03,coach_users,,handled_well,bot_only,in_app_chat,en,CL049,U01230,ap_clerk,2025-10-24 15:09,2025-10-24 15:15,,,no,,no,,0,3,C003,False,,correct,"matching-block, urgent",False,,774,
+T00783,TH03,coach_users,,handled_well,bot_only,in_app_chat,en,CL038,U00942,ap_clerk,2025-10-24 15:31,2025-10-24 15:48,,,no,,no,,0,4,C003,False,,correct,matching-block,False,,872,
+T00784,TH08,code,,handled_well,bot_only,in_app_chat,en,CL007,U00133,finance_admin,2025-10-24 16:22,2025-10-24 16:32,,,no,,no,4,0,5,C007,False,,correct,"sap-sync, bug",False,,1571,F4
+T00785,TH11,coach_users,,handled_well,bot_only,in_app_chat,en,CL047,U01188,requester,2025-10-24 18:56,2025-10-24 19:07,,,no,,no,5,0,4,C010,False,,wrong,how-to,False,,805,
+T00786,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL053,U01318,finance_admin,2025-10-25 07:21,2025-10-25 07:34,,,no,,no,4,0,3,C004,False,,correct,approval-rules,False,,718,F1
+T00787,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL068,U01655,requester,2025-10-25 13:07,2025-10-26 02:05,ST11,12+ months,no,,no,3,20,8,C015,False,,correct,approval-stuck,False,,485,F2
+T00788,TH11,code,,handled_well,bot_only,in_app_chat,de,CL026,U00611,requester,2025-10-25 15:05,2025-10-25 15:17,,,no,,no,,0,4,C010,False,,correct,free-text-request,False,,1060,
+T00789,TH02,code,,handled_well,bot_then_agent,in_app_chat,en,CL016,U00380,ap_clerk,2025-10-27 12:25,2025-10-31 10:23,ST01,12+ months,yes,bug_confirmed,no,4,8,7,C002,False,,correct,invoice-data,False,,1343,
+T00790,TH11,code,,handled_well,bot_then_agent,in_app_chat,en,CL107,U02683,requester,2025-10-27 15:24,2025-10-27 19:42,ST10,12+ months,no,,no,,11,6,C010,False,,wrong,bug,False,,84,
+T00791,TH01,code,,handled_well,agent_only,email,en,CL008,U00168,supplier,2025-10-27 15:49,2025-11-01 19:52,ST02,12+ months,yes,bug_confirmed,no,5,6,5,,False,,wrong,urgent,False,,1561,F3
+T00792,TH03,code,,wrong_answer_bot,bot_only,in_app_chat,en,CL098,U02429,ap_clerk,2025-10-28 11:33,2025-10-28 11:48,,,no,,no,,0,3,C003,False,,correct,matching-block,False,,160,
+T00793,TH02,code,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL089,U02216,ap_clerk,2025-10-28 13:36,2025-11-08 22:47,ST05,3-12 months,yes,bug_confirmed,yes,2,32,8,C002,True,two_problems,correct,"invoice-data, urgent",False,,239,
+T00794,TH14,coach_users,,wrong_answer_bot,bot_only,in_app_chat,en,CL082,U02004,approver,2025-10-28 15:10,2025-10-28 15:25,,,no,,no,3,0,3,C012,True,two_problems,wrong,urgent,False,,365,
+T00795,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL101,U02540,supplier,2025-10-28 15:54,2025-10-28 16:10,,,no,,no,5,0,4,C008,False,,wrong,other,True,phone,139,
+T00796,TH15,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL015,U00348,supplier,2025-10-29 08:18,2025-10-29 10:09,ST07,12+ months,no,,no,,23,7,,False,,correct,payment-question,True,name,1360,
+T00797,TH01,code,,handled_well,agent_only,email,en,CL003,U00056,ap_clerk,2025-10-29 11:45,2025-11-06 15:37,ST04,3-12 months,yes,bug_confirmed,no,4,17,4,,False,,correct,e-invoice,False,,1701,F3
+T00798,TH12,other,,wrong_answer_agent,agent_only,email,en,CL091,U02260,finance_admin,2025-10-29 12:20,2025-10-30 21:04,ST12,3-12 months,no,,no,,16,5,,False,,correct,billing,False,,225,
+T00799,TH02,code,,handled_well,bot_only,in_app_chat,en,CL025,U00588,ap_clerk,2025-10-29 14:01,2025-10-29 14:18,,,no,,no,,0,3,C002,False,,correct,invoice-data,False,,1094,
+T00800,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL029,U00705,finance_admin,2025-10-29 14:30,2025-10-29 14:42,,,no,,no,5,0,3,C004,False,,correct,approval-rules,False,,1024,F1
+T00801,TH08,code,,handled_well,agent_only,email,en,CL092,U02299,finance_admin,2025-10-30 07:16,2025-11-07 03:39,ST04,3-12 months,yes,bug_confirmed,no,,26,4,,False,,wrong,datev-export,False,,220,F4
+T00802,TH04,code,,handled_well,agent_only,email,en,CL031,U00756,requester,2025-10-30 07:47,2025-11-08 08:28,ST09,12+ months,yes,bug_confirmed,no,,16,4,,False,,correct,"approval-stuck, urgent",False,,1017,
+T00803,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL102,U02558,ap_clerk,2025-10-30 08:37,2025-11-05 12:24,ST01,12+ months,yes,bug_confirmed,no,,35,7,C001,False,,correct,e-invoice,True,phone,129,F3
+T00804,TH12,other,,handled_well,agent_only,email,en,CL010,U00202,finance_admin,2025-10-30 13:18,2025-10-31 19:14,ST12,3-12 months,no,,no,5,29,4,,False,,correct,billing,False,,1466,
+T00805,TH08,code,,handled_well,agent_only,email,en,CL069,U01701,finance_admin,2025-10-30 14:27,2025-11-13 05:22,ST04,3-12 months,yes,bug_confirmed,yes,5,26,4,,False,,missing,,True,email,479,F4
+T00806,TH03,coach_team,,unnecessary_escalation,bot_then_agent,in_app_chat,de,CL110,U02772,ap_clerk,2025-10-30 15:36,2025-11-06 05:45,ST05,3-12 months,yes,works_as_designed,no,,15,7,C003,False,,correct,matching-block,False,,59,F5;F7
+T00807,TH08,code,,handled_well,bot_then_agent,in_app_chat,en,CL105,U02652,finance_admin,2025-10-31 08:39,2025-11-04 13:20,ST03,12+ months,yes,bug_confirmed,no,3,55,7,C007,False,,correct,sap-sync,False,,102,F4
+T00808,TH08,coach_team,,handled_well,agent_only,email,en,CL089,U02205,finance_admin,2025-10-31 09:51,2025-10-31 16:26,ST03,12+ months,no,,no,,46,5,,False,,correct,sap-sync,False,,242,F4
+T00809,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL012,U00278,requester,2025-10-31 10:38,2025-10-31 23:24,ST08,12+ months,no,,no,,16,7,C015,False,,correct,approval-stuck,True,phone,1396,F2
+T00810,TH08,code,,handled_well,bot_only,in_app_chat,de,CL075,U01826,finance_admin,2025-10-31 15:27,2025-10-31 15:32,,,no,,no,2,0,4,C007,False,,correct,sap-sync,False,,469,F4
+T00811,TH07,code,,handled_well,bot_then_agent,in_app_chat,en,CL011,U00252,finance_admin,2025-10-31 17:38,2025-11-10 04:50,ST05,3-12 months,yes,bug_confirmed,no,,32,8,C006,False,,wrong,bug,False,,1416,
+T00812,TH14,coach_team,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL112,U02801,approver,2025-11-03 09:40,2025-11-05 21:03,ST07,12+ months,no,,yes,,15,8,C012,False,,correct,permissions,False,,42,F5
+T00813,TH03,coach_users,,handled_well,bot_then_agent,in_app_chat,de,CL012,U00268,ap_clerk,2025-11-03 09:40,2025-11-03 13:02,ST01,12+ months,no,,no,,8,7,C003,False,,correct,matching-block,False,,1399,
+T00814,TH06,coach_users,,handled_well,bot_only,in_app_chat,en,CL043,U01064,finance_admin,2025-11-03 13:34,2025-11-03 13:39,,,no,,no,3,0,5,C005,True,misleading_wording,correct,"approval-routing, how-to",False,,840,
+T00815,TH01,code,,handled_well,bot_then_agent,in_app_chat,de,CL077,U01900,supplier,2025-11-03 14:19,2025-11-03 21:32,ST03,12+ months,no,,no,,43,7,C001,False,,correct,e-invoice,False,,466,F3
+T00816,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL010,U00211,supplier,2025-11-03 16:51,2025-11-03 17:07,,,no,,no,,0,5,C008,False,,correct,portal-login,True,email,1470,
+T00817,TH03,coach_team,,handled_well,agent_only,email,en,CL053,U01315,ap_clerk,2025-11-03 17:28,2025-11-04 18:37,ST02,12+ months,no,,no,,13,4,,False,,missing,,False,,727,F8
+T00818,TH04,coach_team,,handled_well,agent_only,email,en,CL113,U02823,requester,2025-11-04 07:12,2025-11-04 23:22,ST09,12+ months,no,,no,,16,4,,False,,correct,approval-stuck,False,,33,F5
+T00819,TH01,unclear,code,handled_well,bot_only,in_app_chat,en,CL043,U01068,supplier,2025-11-04 12:22,2025-11-04 12:29,,,no,,no,4,0,5,,False,,correct,e-invoice,False,,841,
+T00820,TH04,unclear,coach_users,handled_well,agent_only,email,en,CL045,U01136,requester,2025-11-04 12:58,2025-11-05 07:37,ST07,12+ months,no,,no,,8,5,,False,,missing,,False,,830,
+T00821,TH11,coach_users,,handled_well,bot_only,in_app_chat,en,CL005,U00114,requester,2025-11-05 07:25,2025-11-05 07:37,,,no,,no,4,0,3,C010,False,,wrong,setup,False,,1654,
+T00822,TH08,code,,handled_well,bot_only,in_app_chat,en,CL098,U02428,finance_admin,2025-11-05 11:22,2025-11-05 11:36,,,no,,no,,0,5,C007,False,,correct,"sap-sync, bug",False,,168,F4
+T00823,TH15,coach_users,,handled_well,bot_then_agent,in_app_chat,de,CL083,U02012,supplier,2025-11-05 12:44,2025-11-05 23:54,ST07,12+ months,no,,no,4,17,6,,False,,correct,"payment-question, urgent",False,,348,
+T00824,TH06,coach_users,,handled_well,bot_only,in_app_chat,en,CL006,U00123,requester,2025-11-05 12:45,2025-11-05 12:48,,,no,,no,3,0,3,C005,False,,correct,approval-routing,False,,1608,
+T00825,TH11,coach_users,,handled_well,bot_only,in_app_chat,de,CL028,U00661,requester,2025-11-05 14:27,2025-11-05 14:37,,,no,,no,4,0,3,C010,False,,correct,free-text-request,False,,1059,
+T00826,TH04,code,,handled_well,bot_then_agent,in_app_chat,en,CL097,U02417,requester,2025-11-06 14:32,2025-11-11 16:58,ST12,3-12 months,yes,bug_confirmed,no,,11,7,,False,,correct,approval-stuck,False,,178,
+T00827,TH07,coach_team,,handled_well,agent_only,email,en,CL040,U01007,finance_admin,2025-11-07 07:40,2025-11-09 06:52,ST05,3-12 months,no,,no,,16,4,,False,,correct,"datev-export, urgent",False,,861,
+T00828,TH14,coach_team,,handled_well,bot_then_agent,in_app_chat,en,CL116,U02883,approver,2025-11-10 08:38,2025-11-10 11:49,ST07,12+ months,no,,no,,9,8,C012,False,,wrong,bug,False,,14,F5
+T00829,TH08,code,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL033,U00779,finance_admin,2025-11-10 08:59,2025-11-10 10:13,ST05,3-12 months,no,,no,2,112,8,C007,False,,correct,sap-sync,False,,998,F4
+T00830,TH11,coach_users,,handled_well,bot_only,in_app_chat,en,CL044,U01092,requester,2025-11-10 09:33,2025-11-10 09:45,,,no,,no,4,0,4,C010,False,,correct,free-text-request,False,,846,
+T00831,TH06,coach_team,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL113,U02823,requester,2025-11-10 12:12,2025-11-12 05:40,ST11,12+ months,no,,yes,,26,7,C005,False,,correct,approval-routing,False,,39,F5
+T00832,TH02,code,,too_many_back_and_forths,agent_only,email,de,CL097,U02423,ap_clerk,2025-11-10 16:45,2025-11-18 00:23,ST01,12+ months,yes,bug_confirmed,no,2,59,10,,False,,missing,,False,,182,
+T00833,TH08,code,,handled_well,bot_then_agent,in_app_chat,en,CL069,U01683,finance_admin,2025-11-10 17:06,2025-11-12 17:43,ST04,3-12 months,no,,yes,3,41,7,C007,False,,correct,"sap-sync, bug",False,,490,F4
+T00834,TH13,other,,handled_well,bot_only,in_app_chat,en,CL090,U02253,ap_clerk,2025-11-11 07:36,2025-11-11 07:43,,,no,,no,5,0,5,C011,False,,missing,,True,email,239,F8
+T00835,TH10,code,,too_many_back_and_forths,agent_only,email,de,CL055,U01373,supplier,2025-11-11 09:22,2025-11-20 18:57,ST07,12+ months,yes,bug_confirmed,no,,33,9,,False,,correct,"bank-details, urgent",False,,694,
+T00836,TH10,coach_users,,handled_well,bot_only,in_app_chat,en,CL038,U00960,supplier,2025-11-11 09:31,2025-11-11 09:42,,,no,,no,4,0,5,C009,False,,correct,"bank-details, how-to",False,,890,
+T00837,TH05,code,,handled_well,bot_only,in_app_chat,en,CL030,U00720,finance_admin,2025-11-11 09:42,2025-11-11 09:58,,,no,,no,,0,4,C004,False,,correct,approval-rules,False,,1030,
+T00838,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL012,U00282,requester,2025-11-11 11:54,2025-11-11 15:49,ST12,3-12 months,no,,no,,11,8,,False,,missing,,False,,1407,F2
+T00839,TH07,coach_team,,handled_well,bot_then_agent,in_app_chat,de,CL112,U02794,finance_admin,2025-11-11 17:31,2025-11-11 22:13,ST01,12+ months,no,,no,,36,8,C006,False,,missing,,False,,50,F5
+T00840,TH12,other,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL053,U01318,finance_admin,2025-11-12 07:25,2025-11-15 05:42,ST10,12+ months,no,,no,,32,13,,False,,wrong,setup,False,,736,
+T00841,TH03,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL075,U01813,ap_clerk,2025-11-12 11:39,2025-11-12 22:56,ST02,12+ months,no,,no,,14,8,C003,False,,correct,matching-block,False,,481,
+T00842,TH02,unclear,code,handled_well,bot_only,in_app_chat,en,CL082,U01988,ap_clerk,2025-11-12 14:41,2025-11-12 14:55,,,no,,no,5,0,4,,False,,wrong,e-invoice,True,name,380,
+T00843,TH14,coach_team,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL116,U02894,approver,2025-11-12 18:16,2025-11-15 07:38,ST10,12+ months,no,,no,2,23,13,C012,False,,correct,permissions,False,,16,F5
+T00844,TH08,code,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL098,U02428,finance_admin,2025-11-13 08:06,2025-11-24 19:12,ST04,3-12 months,yes,bug_confirmed,no,4,36,10,C007,True,misleading_wording,correct,"sap-sync, bug",False,,176,F4
+T00845,TH02,code,,handled_well,agent_only,email,en,CL041,U01028,ap_clerk,2025-11-13 12:16,2025-11-14 02:08,ST04,3-12 months,no,,no,,17,5,,False,,wrong,duplicate-invoice,False,,863,
+T00846,TH13,code,,handled_well,agent_only,email,en,CL022,U00501,ap_clerk,2025-11-13 12:44,2025-11-15 01:21,ST03,12+ months,no,,no,,27,4,,False,,correct,duplicate-invoice,False,,1144,
+T00847,TH06,other,,handled_well,bot_only,in_app_chat,en,CL005,U00092,finance_admin,2025-11-13 14:36,2025-11-13 14:51,,,no,,no,,0,5,C005,False,,correct,approval-routing,False,,1662,
+T00848,TH08,code,,handled_well,bot_only,in_app_chat,en,CL029,U00671,finance_admin,2025-11-14 10:11,2025-11-14 10:14,,,no,,no,,0,3,C007,False,,correct,"sap-sync, bug",False,,1040,F4
+T00849,TH14,coach_team,,handled_well,bot_then_agent,in_app_chat,de,CL112,U02794,finance_admin,2025-11-14 10:27,2025-11-14 12:36,ST07,12+ months,no,,no,,8,7,C012,False,,correct,"permissions, urgent",False,,53,F5
+T00850,TH08,coach_team,,handled_well,bot_only,in_app_chat,de,CL073,U01766,finance_admin,2025-11-14 10:54,2025-11-14 10:59,,,no,,no,,0,5,C007,False,,correct,sap-sync,True,email,487,F4
+T00851,TH03,coach_users,,handled_well,bot_only,in_app_chat,en,CL101,U02541,ap_clerk,2025-11-14 12:16,2025-11-14 12:22,,,no,,no,5,0,5,C003,False,,wrong,urgent,True,name,156,F8
+T00852,TH09,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL055,U01370,supplier,2025-11-14 16:56,2025-11-14 19:56,ST07,12+ months,no,,no,,19,9,C008,False,,correct,portal-login,False,,697,
+T00853,TH12,other,,too_many_back_and_forths,bot_then_agent,in_app_chat,de,CL017,U00384,finance_admin,2025-11-17 08:08,2025-11-19 23:07,ST07,12+ months,no,,no,,14,13,,False,,correct,billing,False,,1348,
+T00854,TH07,code,,handled_well,bot_then_agent,in_app_chat,de,CL036,U00863,finance_admin,2025-11-17 10:17,2025-11-22 13:47,ST01,12+ months,yes,bug_confirmed,no,4,17,5,C006,False,,correct,datev-export,True,phone,943,
+T00855,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,de,CL072,U01760,requester,2025-11-17 11:08,2025-11-17 16:53,ST07,12+ months,no,,no,2,13,9,C015,False,,correct,approval-stuck,False,,494,F2
+T00856,TH10,coach_team,,handled_well,bot_only,in_app_chat,en,CL110,U02765,supplier,2025-11-18 08:51,2025-11-18 09:02,,,no,,no,5,0,3,C009,False,,correct,"bank-details, urgent",False,,78,F5
+T00857,TH03,other,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL080,U01950,ap_clerk,2025-11-18 13:59,2025-11-23 07:38,ST03,12+ months,yes,works_as_designed,no,2,33,10,C003,False,,wrong,setup,False,,432,F7;F8
+T00858,TH05,unclear,coach_users,handled_well,bot_then_agent,in_app_chat,en,CL082,U01997,finance_admin,2025-11-18 16:21,2025-11-18 20:54,ST07,12+ months,no,,no,,8,7,,False,,correct,approval-rules,False,,386,
+T00859,TH03,coach_team,,unnecessary_escalation,agent_only,email,en,CL089,U02192,ap_clerk,2025-11-19 07:53,2025-11-28 04:56,ST06,3-12 months,yes,works_as_designed,no,,13,4,,False,,wrong,how-to,False,,261,F7;F8
+T00860,TH08,coach_team,,handled_well,agent_only,email,en,CL092,U02286,finance_admin,2025-11-19 08:55,2025-11-22 02:12,ST04,3-12 months,no,,yes,,11,5,,False,,missing,,False,,240,F4
+T00861,TH03,coach_users,,handled_well,bot_only,in_app_chat,en,CL066,U01578,ap_clerk,2025-11-19 15:53,2025-11-19 16:03,,,no,,no,,0,3,C003,False,,missing,,False,,562,F8
+T00862,TH07,other,,handled_well,bot_only,in_app_chat,en,CL064,U01541,finance_admin,2025-11-19 16:18,2025-11-19 16:25,,,no,,no,4,0,5,C006,False,,correct,datev-export,False,,572,
+T00863,TH05,code,,handled_well,bot_then_agent,in_app_chat,en,CL056,U01377,finance_admin,2025-11-19 18:54,2025-11-23 19:30,ST08,12+ months,yes,bug_confirmed,no,,9,6,C004,False,,correct,approval-rules,False,,699,
+T00864,TH01,other,,handled_well,agent_only,email,de,CL054,U01334,supplier,2025-11-20 07:06,2025-11-20 19:23,ST05,3-12 months,no,,no,,13,4,,False,,correct,e-invoice,True,iban,716,
+T00865,TH06,other,,handled_well,agent_only,email,en,CL088,U02157,finance_admin,2025-11-20 07:34,2025-11-21 09:42,ST09,12+ months,no,,no,,6,3,,False,,correct,approval-routing,False,,274,
+T00866,TH05,coach_users,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL088,U02157,finance_admin,2025-11-20 09:53,2025-11-20 18:53,ST08,12+ months,no,,no,,8,7,C004,False,,correct,approval-rules,False,,274,F1
+T00867,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL011,U00256,requester,2025-11-20 10:32,2025-11-20 11:45,ST09,12+ months,no,,no,,6,5,,False,,wrong,approval-rules,False,,1436,F2
+T00868,TH05,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL056,U01377,finance_admin,2025-11-20 11:28,2025-11-20 13:05,ST10,12+ months,no,,no,,15,5,C004,True,boundary_case,correct,"approval-rules, urgent",True,email,700,F1
+T00869,TH15,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,de,CL048,U01206,supplier,2025-11-20 12:34,2025-11-22 20:56,ST10,12+ months,no,,yes,,18,6,,False,,correct,payment-question,False,,814,F2
+T00870,TH02,code,,wrong_answer_bot,bot_only,in_app_chat,en,CL088,U02174,ap_clerk,2025-11-20 13:27,2025-11-20 13:44,,,no,,no,,0,3,C002,False,,correct,invoice-data,True,email,274,
+T00871,TH11,coach_users,,handled_well,bot_only,in_app_chat,en,CL074,U01798,requester,2025-11-20 13:51,2025-11-20 13:58,,,no,,no,,0,5,C010,False,,correct,"free-text-request, urgent",False,,493,
+T00872,TH13,code,,handled_well,agent_only,email,en,CL043,U01077,ap_clerk,2025-11-20 13:56,2025-11-26 03:56,ST01,12+ months,yes,bug_confirmed,no,,14,3,,False,,wrong,e-invoice,False,,857,F8
+T00873,TH01,code,,handled_well,bot_then_agent,in_app_chat,en,CL011,U00261,supplier,2025-11-20 14:45,2025-11-20 20:42,ST06,3-12 months,no,,no,,24,8,C001,False,,correct,"e-invoice, bug",False,,1436,F3
+T00874,TH01,code,,handled_well,agent_only,email,de,CL004,U00078,supplier,2025-11-20 18:21,2025-11-21 02:38,ST01,12+ months,no,,no,3,7,5,,False,,wrong,"duplicate-invoice, bug",True,phone,1680,F3
+T00875,TH05,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL014,U00320,finance_admin,2025-11-21 08:42,2025-11-21 12:04,ST09,12+ months,no,,no,,5,7,C004,False,,wrong,bug,True,phone,1388,F1
+T00876,TH09,coach_users,,handled_well,agent_only,email,de,CL089,U02195,supplier,2025-11-21 08:53,2025-11-22 09:41,ST10,12+ months,no,,no,5,14,4,,False,,correct,"portal-login, how-to",False,,263,
+T00877,TH03,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL039,U00965,ap_clerk,2025-11-21 10:38,2025-11-21 12:58,ST01,12+ months,no,,no,3,28,7,C003,False,,correct,matching-block,False,,885,
+T00878,TH01,code,,too_many_back_and_forths,bot_then_agent,in_app_chat,de,CL098,U02450,supplier,2025-11-21 15:10,2025-12-01 00:32,ST03,12+ months,yes,bug_confirmed,no,2,62,13,C001,False,,missing,,True,name,184,F3
+T00879,TH07,code,,handled_well,agent_only,email,en,CL082,U01997,finance_admin,2025-11-24 07:08,2025-11-24 23:56,ST01,12+ months,no,,no,3,26,5,,False,,correct,"datev-export, bug",False,,392,
+T00880,TH12,other,,too_many_back_and_forths,agent_only,email,en,CL019,U00430,finance_admin,2025-11-24 15:58,2025-11-29 10:16,ST12,3-12 months,no,,yes,2,14,8,,False,,correct,billing,False,,1256,
+T00881,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL058,U01450,requester,2025-11-24 18:49,2025-11-25 05:11,ST07,12+ months,no,,no,,17,7,,False,,correct,approval-stuck,False,,672,F2
+T00882,TH03,coach_team,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL118,U02951,ap_clerk,2025-11-25 09:34,2025-12-03 11:49,ST02,12+ months,yes,works_as_designed,no,3,12,6,C003,False,,correct,"matching-block, urgent",True,name,11,F5;F7
+T00883,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL014,U00320,finance_admin,2025-11-25 10:12,2025-11-25 10:24,,,no,,no,,0,4,C004,False,,correct,approval-rules,False,,1392,F1
+T00884,TH06,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL061,U01489,finance_admin,2025-11-25 11:31,2025-11-25 12:32,ST11,12+ months,no,,no,,7,7,C005,False,,correct,approval-routing,False,,603,
+T00885,TH12,other,,handled_well,agent_only,email,en,CL060,U01480,finance_admin,2025-11-25 12:16,2025-11-26 04:00,ST11,12+ months,no,,no,,10,5,,False,,correct,billing,False,,636,
+T00886,TH08,other,,handled_well,bot_only,in_app_chat,en,CL023,U00527,finance_admin,2025-11-26 10:44,2025-11-26 10:53,,,no,,no,,0,4,C007,True,boundary_case,correct,sap-sync,True,phone,1127,
+T00887,TH04,coach_team,,handled_well,bot_then_agent,in_app_chat,en,CL112,U02804,requester,2025-11-26 16:04,2025-11-26 17:13,ST07,12+ months,no,,no,,10,7,,False,,correct,approval-stuck,False,,65,F5
+T00888,TH02,code,,handled_well,bot_only,in_app_chat,en,CL039,U00988,ap_clerk,2025-11-27 08:16,2025-11-27 08:27,,,no,,no,4,0,4,C002,True,misleading_wording,correct,"invoice-data, bug",True,name,891,
+T00889,TH02,code,,handled_well,bot_then_agent,in_app_chat,en,CL040,U01008,ap_clerk,2025-11-27 08:37,2025-12-01 14:13,ST01,12+ months,yes,bug_confirmed,no,,40,8,C002,False,,correct,"invoice-data, urgent",False,,881,
+T00890,TH14,coach_team,,handled_well,agent_only,email,en,CL112,U02801,approver,2025-11-27 09:13,2025-11-28 10:27,ST08,12+ months,no,,no,,7,5,,False,,correct,permissions,False,,66,F5
+T00891,TH09,coach_users,,wrong_answer_bot,bot_only,in_app_chat,en,CL052,U01286,supplier,2025-11-27 09:55,2025-11-27 10:12,,,no,,no,,0,4,C022,False,,correct,portal-login,False,,766,
+T00892,TH03,coach_users,,unnecessary_escalation,bot_then_agent,in_app_chat,de,CL028,U00664,ap_clerk,2025-11-27 11:44,2025-12-03 05:13,ST05,3-12 months,yes,works_as_designed,no,,36,8,C003,False,,missing,,False,,1081,F7;F8
+T00893,TH03,code,,wrong_answer_agent,agent_only,email,en,CL092,U02295,ap_clerk,2025-11-27 16:08,2025-11-29 13:38,ST06,3-12 months,no,,yes,1,17,4,,False,,wrong,setup,False,,248,F8
+T00894,TH12,other,,handled_well,agent_only,email,en,CL079,U01934,finance_admin,2025-11-27 18:49,2025-11-29 14:58,ST09,12+ months,no,,no,,5,5,,False,,correct,billing,False,,443,
+T00895,TH02,code,,handled_well,bot_then_agent,in_app_chat,en,CL039,U00965,ap_clerk,2025-11-28 08:24,2025-12-04 16:38,ST05,3-12 months,yes,bug_confirmed,no,5,29,9,C002,False,,correct,invoice-data,False,,892,
+T00896,TH14,coach_team,,handled_well,bot_only,in_app_chat,en,CL119,U02956,approver,2025-11-28 09:05,2025-11-28 09:15,,,no,,no,,0,5,C012,False,,correct,permissions,False,,8,F5
+T00897,TH10,other,,handled_well,bot_only,in_app_chat,en,CL089,U02212,ap_clerk,2025-11-28 12:49,2025-11-28 12:55,,,no,,no,,0,4,C009,False,,missing,,False,,270,
+T00898,TH03,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL038,U00942,ap_clerk,2025-11-28 13:30,2025-11-28 14:13,ST04,3-12 months,no,,no,,9,9,C003,False,,missing,,False,,907,F8
+T00899,TH08,other,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL100,U02489,finance_admin,2025-11-28 13:53,2025-12-01 15:05,ST05,3-12 months,no,,yes,,14,8,C007,False,,correct,sap-sync,False,,171,
+T00900,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL046,U01157,requester,2025-11-28 18:26,2025-11-28 23:01,ST09,12+ months,no,,no,,19,5,,False,,missing,,True,phone,844,F2
+T00901,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL063,U01539,supplier,2025-12-01 07:56,2025-12-03 06:00,,,no,,yes,,0,3,C008,False,,correct,portal-login,True,name,592,
+T00902,TH14,coach_team,,unnecessary_escalation,agent_only,email,en,CL009,U00182,approver,2025-12-01 08:08,2025-12-06 19:13,ST10,12+ months,yes,works_as_designed,no,2,14,5,,False,,correct,permissions,False,,1510,
+T00903,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL009,U00195,requester,2025-12-01 10:41,2025-12-01 16:10,ST12,3-12 months,no,,no,,25,9,,False,,correct,approval-stuck,True,phone,1510,F2
+T00904,TH10,coach_users,,wrong_answer_bot,bot_only,in_app_chat,en,CL066,U01578,ap_clerk,2025-12-01 14:35,2025-12-01 14:46,,,no,,no,3,0,4,C009,False,,wrong,"payment-question, how-to",True,iban,574,
+T00905,TH14,coach_team,,handled_well,agent_only,email,en,CL119,U02956,approver,2025-12-01 14:53,2025-12-01 22:41,ST11,12+ months,no,,no,,13,5,,False,,correct,"permissions, urgent",False,,11,F5
+T00906,TH14,coach_team,,handled_well,bot_then_agent,in_app_chat,en,CL120,U02989,approver,2025-12-02 07:11,2025-12-02 08:52,ST11,12+ months,no,,no,,19,8,C012,False,,correct,permissions,True,phone,4,F5
+T00907,TH10,coach_users,,handled_well,bot_only,in_app_chat,en,CL042,U01057,supplier,2025-12-02 08:51,2025-12-02 09:04,,,no,,no,,0,5,C009,False,,correct,"bank-details, how-to",False,,881,
+T00908,TH12,other,,unnecessary_escalation,agent_only,email,de,CL073,U01766,finance_admin,2025-12-02 12:27,2025-12-09 12:45,ST10,12+ months,yes,works_as_designed,no,,18,4,,False,,correct,billing,False,,505,
+T00909,TH03,coach_users,,handled_well,bot_only,in_app_chat,en,CL054,U01348,ap_clerk,2025-12-02 12:31,2025-12-02 12:47,,,no,,no,,0,4,C003,False,,correct,matching-block,True,phone,728,
+T00910,TH14,other,,handled_well,bot_only,in_app_chat,en,CL040,U01013,approver,2025-12-03 13:32,2025-12-03 13:39,,,no,,no,,0,5,C012,False,,wrong,"approval-routing, urgent",True,name,887,
+T00911,TH01,coach_users,,handled_well,bot_only,in_app_chat,en,CL047,U01179,supplier,2025-12-03 18:43,2025-12-03 18:48,,,no,,no,,0,3,C001,True,misleading_wording,correct,e-invoice,True,phone,845,
+T00912,TH14,coach_users,,handled_well,bot_only,in_app_chat,en,CL059,U01451,finance_admin,2025-12-03 18:49,2025-12-03 18:54,,,no,,no,,0,5,C012,True,two_problems,missing,,False,,663,
+T00913,TH01,code,,wrong_answer_agent,agent_only,email,de,CL112,U02802,supplier,2025-12-03 18:55,2025-12-09 16:51,ST03,12+ months,no,,yes,,18,6,,False,,correct,e-invoice,False,,72,F3
+T00914,TH15,other,,handled_well,bot_then_agent,in_app_chat,en,CL029,U00682,supplier,2025-12-04 11:21,2025-12-07 06:04,ST07,12+ months,no,,yes,,13,7,,False,,wrong,portal-login,False,,1060,
+T00915,TH09,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL028,U00646,supplier,2025-12-04 13:36,2025-12-04 16:15,ST09,12+ months,no,,no,,6,8,C008,False,,correct,portal-login,False,,1088,
+T00916,TH03,coach_users,,handled_well,bot_only,in_app_chat,en,CL046,U01151,ap_clerk,2025-12-04 16:06,2025-12-04 16:12,,,no,,no,,0,3,C003,False,,correct,"matching-block, urgent",False,,850,
+T00917,TH02,code,,handled_well,bot_then_agent,in_app_chat,en,CL004,U00075,ap_clerk,2025-12-05 12:56,2025-12-10 10:38,ST06,3-12 months,yes,bug_confirmed,no,3,13,7,C002,False,,missing,,False,,1695,
+T00918,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL045,U01132,supplier,2025-12-05 17:14,2025-12-05 17:21,,,no,,no,,0,5,C008,False,,missing,,False,,861,
+T00919,TH11,coach_users,,wrong_answer_bot,bot_only,in_app_chat,en,CL070,U01708,requester,2025-12-06 07:01,2025-12-06 07:11,,,no,,no,,0,4,C010,False,,missing,,True,name,516,
+T00920,TH15,coach_users,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL004,U00084,supplier,2025-12-08 08:25,2025-12-12 19:35,ST11,12+ months,no,,yes,,24,11,,False,,correct,payment-question,True,name,1698,
+T00921,TH01,coach_users,,handled_well,bot_only,in_app_chat,de,CL028,U00640,supplier,2025-12-08 10:14,2025-12-08 10:21,,,no,,no,5,0,5,C001,False,,correct,e-invoice,True,email,1092,
+T00922,TH03,code,,handled_well,agent_only,email,en,CL017,U00385,ap_clerk,2025-12-08 11:09,2025-12-13 07:23,ST01,12+ months,yes,bug_confirmed,no,5,18,4,,False,,wrong,"how-to, bug",False,,1369,F8
+T00923,TH14,code,,handled_well,bot_only,in_app_chat,de,CL077,U01864,finance_admin,2025-12-08 11:24,2025-12-08 11:28,,,no,,no,,0,3,C012,False,,correct,"permissions, bug",False,,501,
+T00924,TH02,code,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL014,U00336,ap_clerk,2025-12-08 14:01,2025-12-12 16:36,ST04,3-12 months,yes,bug_confirmed,no,2,11,7,C021,False,,correct,invoice-data,False,,1405,
+T00925,TH14,coach_users,,handled_well,bot_only,in_app_chat,en,CL119,U02956,approver,2025-12-08 15:45,2025-12-08 16:01,,,no,,no,,0,3,C012,False,,correct,permissions,True,name,18,
+T00926,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL043,U01082,finance_admin,2025-12-08 15:51,2025-12-08 16:05,,,no,,no,3,0,5,C004,False,,correct,"approval-rules, how-to",False,,875,F1
+T00927,TH10,coach_users,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL069,U01697,supplier,2025-12-08 17:46,2025-12-10 16:14,ST11,12+ months,no,,yes,3,15,7,C023,False,,correct,bank-details,True,iban,518,
+T00928,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL024,U00542,supplier,2025-12-08 18:43,2025-12-08 18:50,,,no,,no,4,0,4,C008,False,,missing,,False,,1134,
+T00929,TH08,other,,handled_well,bot_only,in_app_chat,en,CL044,U01091,finance_admin,2025-12-09 08:36,2025-12-09 08:48,,,no,,no,5,0,3,C007,False,,correct,sap-sync,False,,875,
+T00930,TH02,code,,handled_well,agent_only,email,de,CL086,U02087,ap_clerk,2025-12-09 15:13,2025-12-10 03:48,ST05,3-12 months,no,,no,,38,5,,False,,correct,invoice-data,False,,306,
+T00931,TH03,coach_team,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL119,U02954,ap_clerk,2025-12-10 09:31,2025-12-10 12:01,ST01,12+ months,no,,no,2,21,7,C003,False,,missing,,True,name,20,F5;F8
+T00932,TH12,other,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL060,U01473,finance_admin,2025-12-10 09:51,2025-12-10 11:03,ST09,12+ months,no,,no,,22,7,,False,,correct,billing,False,,651,
+T00933,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL040,U01007,finance_admin,2025-12-10 14:16,2025-12-10 14:31,,,no,,no,5,0,3,C004,False,,missing,,False,,894,F1
+T00934,TH12,other,,handled_well,bot_then_agent,in_app_chat,en,CL106,U02654,finance_admin,2025-12-10 15:11,2025-12-10 16:39,ST08,12+ months,no,,no,,9,7,,False,,missing,,False,,135,
+T00935,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL015,U00363,finance_admin,2025-12-10 15:21,2025-12-10 15:30,,,no,,no,,0,5,C004,False,,missing,,False,,1402,F1
+T00936,TH13,unclear,code,handled_well,bot_only,in_app_chat,de,CL095,U02361,ap_clerk,2025-12-10 16:34,2025-12-10 16:48,,,no,,no,,0,3,,False,,correct,duplicate-invoice,False,,233,
+T00937,TH03,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL008,U00166,ap_clerk,2025-12-11 14:03,2025-12-11 17:43,ST04,3-12 months,no,,no,,9,9,C003,False,,wrong,bug,False,,1606,F8
+T00938,TH06,coach_team,,handled_well,bot_only,in_app_chat,en,CL039,U00994,requester,2025-12-11 16:23,2025-12-14 03:49,,,no,,yes,,0,4,C005,True,misleading_wording,missing,,False,,905,
+T00939,TH03,other,,too_many_back_and_forths,agent_only,email,en,CL023,U00532,ap_clerk,2025-12-12 09:05,2025-12-16 09:11,ST04,3-12 months,no,,no,4,22,10,,True,two_problems,correct,matching-block,False,,1143,
+T00940,TH03,coach_team,,unnecessary_escalation,agent_only,email,en,CL116,U02878,ap_clerk,2025-12-12 09:42,2025-12-16 21:19,ST04,3-12 months,yes,works_as_designed,no,,39,4,,False,,correct,matching-block,False,,46,F5;F7
+T00941,TH15,other,,handled_well,bot_then_agent,in_app_chat,en,CL035,U00854,supplier,2025-12-12 10:06,2025-12-12 15:45,ST12,3-12 months,no,,no,,12,8,,False,,correct,payment-question,False,,970,
+T00942,TH03,coach_users,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL102,U02554,ap_clerk,2025-12-12 11:47,2025-12-14 23:34,ST06,3-12 months,no,,yes,3,24,7,C003,False,,correct,"matching-block, urgent",False,,172,
+T00943,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL079,U01934,finance_admin,2025-12-12 14:56,2025-12-12 15:08,,,no,,no,,0,4,C004,False,,correct,"approval-rules, how-to",False,,458,F1
+T00944,TH07,coach_team,,handled_well,bot_then_agent,in_app_chat,de,CL119,U02967,finance_admin,2025-12-15 07:55,2025-12-15 14:44,ST01,12+ months,no,,no,4,27,5,C006,False,,correct,datev-export,False,,25,F5
+T00945,TH08,code,,handled_well,agent_only,email,de,CL110,U02758,finance_admin,2025-12-15 09:01,2025-12-23 13:23,ST05,3-12 months,yes,bug_confirmed,no,,22,5,,False,,wrong,datev-export,False,,105,F4
+T00946,TH05,coach_users,,handled_well,bot_only,in_app_chat,de,CL095,U02360,finance_admin,2025-12-15 10:21,2025-12-15 10:26,,,no,,no,,0,4,C004,False,,correct,approval-rules,False,,238,F1
+T00947,TH02,coach_users,,handled_well,bot_only,in_app_chat,en,CL045,U01133,ap_clerk,2025-12-15 10:26,2025-12-15 10:31,,,no,,no,,0,5,C002,False,,correct,invoice-data,False,,871,
+T00948,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL050,U01238,finance_admin,2025-12-15 15:17,2025-12-18 02:17,,,no,,yes,,0,4,C004,False,,correct,"approval-rules, urgent",True,iban,819,F1
+T00949,TH09,coach_users,,handled_well,bot_only,in_app_chat,de,CL030,U00724,supplier,2025-12-15 17:02,2025-12-15 17:08,,,no,,no,,0,3,C008,False,,correct,portal-login,False,,1064,
+T00950,TH05,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL004,U00074,finance_admin,2025-12-15 17:21,2025-12-15 19:09,ST11,12+ months,no,,no,,11,7,C004,False,,correct,approval-rules,True,name,1705,F1
+T00951,TH01,other,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL041,U01032,supplier,2025-12-16 13:55,2025-12-20 02:32,ST01,12+ months,no,,yes,,14,11,C001,True,two_problems,correct,e-invoice,False,,896,
+T00952,TH09,coach_users,,handled_well,bot_only,in_app_chat,en,CL027,U00624,supplier,2025-12-16 14:58,2025-12-16 15:14,,,no,,no,3,0,5,C008,False,,correct,"portal-login, how-to",True,email,1106,
+T00953,TH13,coach_users,,handled_well,bot_only,in_app_chat,en,CL033,U00780,ap_clerk,2025-12-16 17:55,2025-12-16 18:02,,,no,,no,,0,5,C011,False,,wrong,bug,False,,1034,F8
+T00954,TH07,code,,handled_well,bot_then_agent,in_app_chat,en,CL102,U02551,finance_admin,2025-12-17 08:28,2025-12-17 21:00,ST06,3-12 months,no,,no,,18,7,C006,True,two_problems,wrong,"sap-sync, urgent",False,,177,
+T00955,TH13,code,,wrong_answer_bot,bot_then_agent,in_app_chat,en,CL003,U00056,ap_clerk,2025-12-17 11:40,2025-12-25 09:09,ST05,3-12 months,yes,bug_confirmed,no,4,17,5,C011,False,,correct,duplicate-invoice,False,,1750,
+T00956,TH06,coach_team,,handled_well,bot_only,in_app_chat,en,CL112,U02804,requester,2025-12-17 13:54,2025-12-17 14:09,,,no,,no,,0,3,C005,False,,missing,,False,,86,F5
+T00957,TH07,other,,handled_well,bot_only,in_app_chat,en,CL063,U01537,finance_admin,2025-12-18 08:42,2025-12-18 08:51,,,no,,no,,0,4,C006,False,,correct,datev-export,False,,609,
+T00958,TH03,code,,wrong_answer_agent,bot_then_agent,in_app_chat,en,CL020,U00457,ap_clerk,2025-12-18 09:38,2025-12-26 06:38,ST05,3-12 months,yes,bug_confirmed,no,,17,8,C003,True,boundary_case,correct,"matching-block, bug",False,,1261,
+T00959,TH08,code,,handled_well,bot_only,in_app_chat,en,CL117,U02911,finance_admin,2025-12-18 11:34,2025-12-18 11:47,,,no,,no,4,0,3,C007,False,,correct,"sap-sync, urgent",False,,42,F4
+T00960,TH08,code,,handled_well,bot_then_agent,in_app_chat,en,CL044,U01083,finance_admin,2025-12-18 12:54,2025-12-26 16:36,ST02,12+ months,yes,bug_confirmed,no,,18,7,C007,False,,correct,sap-sync,False,,884,F4
+T00961,TH03,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL114,U02834,ap_clerk,2025-12-18 15:23,2025-12-18 17:04,ST04,3-12 months,no,,no,,21,9,C003,False,,missing,,False,,70,F8
+T00962,TH04,unclear,coach_users,handled_well,agent_only,email,en,CL107,U02683,requester,2025-12-19 08:47,2025-12-19 19:05,ST10,12+ months,no,,no,,10,5,,False,,correct,approval-stuck,False,,137,
+T00963,TH03,coach_users,,wrong_answer_agent,agent_only,email,de,CL100,U02503,ap_clerk,2025-12-19 10:25,2025-12-22 12:47,ST03,12+ months,no,,yes,,20,4,,False,,correct,"matching-block, how-to",False,,192,
+T00964,TH13,code,,handled_well,agent_only,email,en,CL037,U00928,ap_clerk,2025-12-19 13:45,2025-12-27 11:44,ST05,3-12 months,yes,bug_confirmed,no,4,13,5,,False,,correct,duplicate-invoice,False,,956,
+T00965,TH08,other,,handled_well,bot_then_agent,in_app_chat,de,CL078,U01924,finance_admin,2025-12-19 16:12,2025-12-19 17:38,ST01,12+ months,no,,no,,27,6,C007,True,two_problems,correct,sap-sync,False,,484,
+T00966,TH12,other,,handled_well,agent_only,email,en,CL030,U00720,finance_admin,2025-12-19 16:40,2025-12-20 07:00,ST07,12+ months,no,,no,4,10,5,,False,,missing,,False,,1068,
+T00967,TH04,coach_users,,handled_well,bot_then_agent,in_app_chat,de,CL077,U01898,requester,2025-12-20 11:06,2025-12-20 13:23,ST07,12+ months,no,,no,,10,7,,False,,correct,approval-stuck,False,,513,
+T00968,TH07,coach_team,,handled_well,bot_only,in_app_chat,en,CL120,U02995,finance_admin,2025-12-20 17:04,2025-12-20 17:17,,,no,,no,5,0,3,C006,False,,correct,datev-export,False,,22,F5
+T00969,TH08,coach_team,,handled_well,bot_then_agent,in_app_chat,en,CL117,U02929,finance_admin,2025-12-21 15:20,2025-12-21 18:23,ST02,12+ months,no,,no,4,23,5,C007,True,two_problems,correct,sap-sync,False,,45,F4;F5
+T00970,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL031,U00752,requester,2025-12-21 15:36,2025-12-22 01:04,ST12,3-12 months,no,,no,,12,6,C015,False,,correct,approval-stuck,False,,1069,F2
+T00971,TH09,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL010,U00210,supplier,2025-12-22 08:45,2025-12-22 22:18,ST07,12+ months,no,,no,,16,7,C008,False,,correct,portal-login,False,,1519,
+T00972,TH14,coach_team,,handled_well,bot_then_agent,in_app_chat,en,CL117,U02929,finance_admin,2025-12-22 11:53,2025-12-22 20:37,ST10,12+ months,no,,no,,18,8,C012,False,,correct,permissions,False,,46,F5
+T00973,TH15,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL099,U02472,supplier,2025-12-22 12:57,2025-12-22 14:38,ST12,3-12 months,no,,no,3,9,7,,False,,wrong,bank-details,False,,209,F2
+T00974,TH14,code,,handled_well,bot_then_agent,in_app_chat,en,CL021,U00484,approver,2025-12-22 15:00,2025-12-30 15:00,ST07,12+ months,yes,bug_confirmed,no,,12,8,C012,False,,correct,permissions,False,,1202,
+T00975,TH12,other,,handled_well,agent_only,email,de,CL032,U00762,finance_admin,2025-12-22 18:49,2025-12-23 12:25,ST07,12+ months,no,,no,5,27,5,,False,,wrong,setup,False,,1062,
+T00976,TH15,other,,handled_well,agent_only,email,en,CL087,U02135,supplier,2025-12-23 18:29,2025-12-25 02:35,ST12,3-12 months,no,,no,,16,4,,False,,correct,payment-question,False,,314,
+T00977,TH02,code,,wrong_answer_agent,agent_only,email,en,CL024,U00543,ap_clerk,2025-12-24 09:54,2025-12-29 16:09,ST01,12+ months,yes,bug_confirmed,no,,20,5,,False,,correct,"invoice-data, bug",False,,1150,
+T00978,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL089,U02199,requester,2025-12-24 17:54,2025-12-25 00:16,ST12,3-12 months,no,,no,,12,6,,False,,missing,,True,iban,296,F2
+T00979,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL090,U02227,requester,2025-12-24 18:50,2025-12-24 22:40,ST08,12+ months,no,,no,,11,8,C015,False,,correct,approval-stuck,False,,282,F2
+T00980,TH07,other,,wrong_answer_agent,agent_only,email,en,CL045,U01104,finance_admin,2025-12-25 08:01,2025-12-27 16:51,ST06,3-12 months,no,,yes,,40,4,,False,,correct,datev-export,False,,881,
+T00981,TH09,coach_users,,handled_well,agent_only,email,en,CL025,U00581,supplier,2025-12-25 08:54,2025-12-26 05:50,ST12,3-12 months,no,,no,,14,4,,False,,correct,portal-login,True,phone,1151,
+T00982,TH04,coach_users,,bot_couldnt_answer,bot_then_agent,in_app_chat,en,CL114,U02849,requester,2025-12-25 12:06,2025-12-25 22:23,ST10,12+ months,no,,no,,8,7,,False,,correct,approval-stuck,False,,77,F2
+T00983,TH13,code,,handled_well,agent_only,email,en,CL047,U01199,ap_clerk,2025-12-26 08:01,2026-01-02 04:43,ST02,12+ months,yes,bug_confirmed,no,3,16,5,,False,,correct,duplicate-invoice,True,name,868,
+T00984,TH11,coach_users,,wrong_answer_bot,bot_only,in_app_chat,en,CL028,U00649,requester,2025-12-26 08:51,2025-12-26 08:59,,,no,,no,,0,3,C010,False,,correct,free-text-request,False,,1110,
+T00985,TH07,coach_team,,handled_well,bot_only,in_app_chat,en,CL120,U02978,finance_admin,2025-12-26 08:54,2025-12-26 09:04,,,no,,no,5,0,4,C006,False,,correct,datev-export,False,,28,F5
+T00986,TH15,coach_users,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL012,U00285,supplier,2025-12-26 11:18,2025-12-28 19:32,ST09,12+ months,no,,no,,33,13,,False,,correct,"payment-question, urgent",False,,1452,
+T00987,TH03,coach_team,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL119,U02954,ap_clerk,2025-12-26 14:38,2026-01-05 13:32,ST06,3-12 months,yes,works_as_designed,no,3,13,8,C003,False,,correct,matching-block,False,,36,F5;F7
+T00988,TH05,coach_users,,handled_well,bot_only,in_app_chat,en,CL054,U01328,finance_admin,2025-12-26 16:02,2025-12-26 16:05,,,no,,no,3,0,4,C004,False,,correct,approval-rules,False,,752,F1
+T00989,TH01,coach_team,,handled_well,bot_then_agent,in_app_chat,de,CL119,U02971,supplier,2025-12-26 18:06,2025-12-27 00:08,ST01,12+ months,no,,no,,31,7,C001,False,,correct,e-invoice,True,name,36,F5
+T00990,TH06,code,,handled_well,bot_only,in_app_chat,en,CL046,U01157,requester,2025-12-29 08:52,2025-12-29 09:09,,,no,,no,,0,3,C005,False,,correct,"approval-routing, urgent",False,,875,
+T00991,TH03,coach_users,,handled_well,bot_only,in_app_chat,en,CL044,U01084,ap_clerk,2025-12-29 11:04,2025-12-29 11:12,,,no,,no,,0,3,C003,False,,correct,matching-block,False,,895,
+T00992,TH12,other,,handled_well,bot_only,in_app_chat,de,CL083,U02008,finance_admin,2025-12-29 15:02,2025-12-29 15:08,,,no,,no,,0,3,,True,boundary_case,correct,billing,False,,402,
+T00993,TH04,coach_users,,handled_well,agent_only,email,de,CL025,U00585,requester,2025-12-29 16:19,2025-12-30 03:34,ST10,12+ months,no,,no,5,9,4,,False,,correct,"approval-stuck, how-to",False,,1155,
+T00994,TH03,coach_users,,handled_well,bot_then_agent,in_app_chat,en,CL045,U01133,ap_clerk,2025-12-30 10:21,2025-12-30 11:19,ST01,12+ months,no,,no,,13,7,C003,False,,wrong,how-to,False,,886,F8
+T00995,TH03,coach_team,,too_many_back_and_forths,bot_then_agent,in_app_chat,en,CL114,U02834,ap_clerk,2025-12-30 14:34,2026-01-02 11:31,ST06,3-12 months,no,,no,,20,11,C003,True,misleading_wording,correct,matching-block,False,,82,F5
+T00996,TH09,code,,handled_well,bot_only,in_app_chat,en,CL021,U00482,supplier,2025-12-31 09:33,2025-12-31 09:38,,,no,,no,3,0,5,C008,False,,correct,portal-login,False,,1211,
+T00997,TH03,coach_users,,handled_well,bot_then_agent,in_app_chat,de,CL101,U02510,ap_clerk,2025-12-31 12:30,2025-12-31 14:06,ST05,3-12 months,no,,no,5,22,7,C003,False,,correct,"matching-block, how-to",False,,203,
+T00998,TH03,coach_users,,unnecessary_escalation,bot_then_agent,in_app_chat,en,CL030,U00721,ap_clerk,2025-12-31 13:44,2026-01-05 07:01,ST04,3-12 months,yes,works_as_designed,no,3,14,8,C003,False,,missing,,False,,1080,F7;F8
+T00999,TH03,coach_users,,handled_well,bot_only,in_app_chat,en,CL102,U02563,ap_clerk,2025-12-31 15:10,2025-12-31 15:23,,,no,,no,,0,3,C003,False,,correct,matching-block,False,,191,
+T01000,TH07,coach_team,,handled_well,bot_then_agent,in_app_chat,de,CL115,U02852,finance_admin,2025-12-31 18:51,2025-12-31 20:32,ST05,3-12 months,no,,no,,23,8,C006,False,,correct,datev-export,False,,72,F5
