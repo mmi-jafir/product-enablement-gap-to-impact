@@ -1,0 +1,16 @@
+theme_id,theme_name,module,who_asks,main_cause,sometimes_also,timing,active_from,tickets_2025,content_id
+TH01,E-invoice (XRechnung/ZUGFeRD) is rejected,Invoice Capture,"AP clerk, supplier",code,coach_users,"Only from March launch, spike in first months",2025-03-03,120,C001
+TH02,"Invoice data read wrongly (amount, VAT, date)",Invoice Capture,AP clerk,code,,Even,2025-01-01,70,C002
+TH03,Invoice blocked in matching,Invoice Matching,AP clerk,coach_users,coach_team,Even,2025-01-01,130,C003
+TH04,"Approval stuck, approver is away",Approval Workflows,Requester,coach_users,,Peaks in summer and December holidays,2025-01-01,80,
+TH05,New approval rules editor is confusing,Approval Workflows,Finance admin,coach_users,code,Only from June redesign,2025-06-02,90,C004
+TH06,Request goes to the wrong approver,Approval Workflows,"Requester, finance admin",coach_team,coach_users,Even,2025-01-01,45,C005
+TH07,Booking export to DATEV is rejected,Accounting Integrations,Finance admin,coach_team,code,Peaks at month-end,2025-01-01,55,C006
+TH08,SAP connector sync errors,Accounting Integrations,Finance admin,code,coach_team,Only from September release,2025-09-01,60,C007
+TH09,Supplier can't log in to the portal,Supplier Portal,Supplier,coach_users,,Even,2025-01-01,75,C008
+TH10,Supplier's bank details change is on hold,Supplier Portal,"Supplier, AP clerk",coach_users,,Even,2025-01-01,35,C009
+TH11,How to create a request for something not in the catalogue,Purchase Requests,Requester,coach_users,,Even,2025-01-01,50,C010
+TH12,"Licence, user seat or billing questions",,Finance admin,other,,Peaks in January (renewals),2025-01-01,60,
+TH13,"Duplicate invoice not detected, or wrongly flagged",Invoice Capture,AP clerk,code,coach_users,Even,2025-01-01,40,C011
+TH14,User can't see or approve invoices they should have access to,Approval Workflows,"Approver, finance admin",coach_team,coach_users,Even,2025-01-01,50,C012
+TH15,Supplier asks when they will be paid,Supplier Portal,Supplier,coach_users,other,Even,2025-01-01,40,

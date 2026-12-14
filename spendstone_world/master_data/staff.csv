@@ -1,0 +1,19 @@
+staff_id,job,team,start_date,speaks_german
+ST01,support_agent,Finance & Integrations,2021-04-01,True
+ST02,support_agent,Finance & Integrations,2022-09-01,False
+ST03,support_agent,Finance & Integrations,2024-03-01,True
+ST04,support_agent,Finance & Integrations,2025-02-03,False
+ST05,support_agent,Finance & Integrations,2025-06-02,True
+ST06,support_agent,Finance & Integrations,2025-08-04,False
+ST07,support_agent,Core,2020-11-02,True
+ST08,support_agent,Core,2023-01-09,False
+ST09,support_agent,Core,2024-05-06,False
+ST10,support_agent,Core,2024-07-01,True
+ST11,support_agent,Core,2024-09-02,False
+ST12,support_agent,Core,2025-04-01,False
+ST13,implementation_consultant,Implementation,2019-10-01,True
+ST14,implementation_consultant,Implementation,2020-06-01,False
+ST15,implementation_consultant,Implementation,2021-03-01,True
+ST16,implementation_consultant,Implementation,2022-05-02,True
+ST17,implementation_consultant,Implementation,2024-10-01,True
+ST18,implementation_consultant,Implementation,2025-01-13,False
