@@ -52,14 +52,6 @@ I used fixed, repeatable code wherever numbers have to be reliable, and AI only 
 - AI assistance (Claude, by Anthropic) was used to write code, help content and synthetic tickets. The same provider writes and classifies the tickets, which is why the classifier is also tested on real public forum posts.
 - No data, structure or prompts from any employer were used.
 
-## Still to do
-
-The code, data and documents are complete. These steps need a person and accounts, and are stated in each module's README:
-
-- Module 1: run the AI classification (about $5 to $10), then refresh the business case, memos, dashboard and decks.
-- Module 2: the first run of the agent in n8n Cloud, and brief EB-2 once Module 1's ticket texts exist.
-- Dashboard: build both pages in Power BI Desktop and add screenshots of the real report.
-- A 2-minute teaching video per module (scripts in the decks' speaker notes).
 
 ## Author
 
