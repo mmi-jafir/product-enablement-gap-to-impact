@@ -1,0 +1,1259 @@
+ticket_id,client_id,user_id,created_at,solved_at,channel,language,handled_by,assigned_agent_id,tags,escalated,jira_resolution,reopened,csat,handle_minutes,period
+T00001,CL080,U01964,2025-01-01T15:56:00,2025-01-13T06:10:00,in_app_chat,en,bot_then_agent,ST03,duplicate-invoice,yes,bug_confirmed,no,2,12,diagnose_2025
+T00002,CL078,U01913,2025-01-01T17:38:00,2025-01-01T19:37:00,in_app_chat,de,bot_then_agent,ST10,billing,no,,no,,7,diagnose_2025
+T00003,CL001,U00010,2025-01-02T10:00:00,2025-01-02T12:10:00,in_app_chat,en,bot_then_agent,ST11,billing,no,,no,,6,diagnose_2025
+T00004,CL074,U01803,2025-01-04T13:20:00,2025-01-04T15:38:00,in_app_chat,en,bot_then_agent,ST11,approval-stuck,no,,no,,6,diagnose_2025
+T00005,CL023,U00517,2025-01-04T16:17:00,2025-01-04T21:35:00,in_app_chat,de,bot_then_agent,ST10,billing,no,,no,5,6,diagnose_2025
+T00006,CL005,U00100,2025-01-06T07:26:00,2025-01-08T14:17:00,in_app_chat,en,bot_then_agent,ST01,,no,,yes,,37,diagnose_2025
+T00007,CL082,U01998,2025-01-06T11:26:00,2025-01-06T11:35:00,in_app_chat,en,bot_only,,portal-login,no,,no,,0,diagnose_2025
+T00008,CL039,U00975,2025-01-07T07:34:00,2025-01-09T09:31:00,email,en,agent_only,ST08,billing,no,,no,,12,diagnose_2025
+T00009,CL005,U00093,2025-01-07T11:51:00,2025-01-10T02:45:00,in_app_chat,en,bot_only,,duplicate-invoice,no,,yes,,0,diagnose_2025
+T00010,CL033,U00779,2025-01-07T17:05:00,2025-01-11T07:08:00,in_app_chat,en,bot_then_agent,ST09,billing,no,,no,,47,diagnose_2025
+T00011,CL005,U00092,2025-01-08T08:03:00,2025-01-08T10:58:00,in_app_chat,en,bot_then_agent,ST08,billing,no,,no,,11,diagnose_2025
+T00012,CL010,U00228,2025-01-08T08:05:00,2025-01-08T08:21:00,in_app_chat,en,bot_only,,portal-login,no,,no,,0,diagnose_2025
+T00013,CL069,U01684,2025-01-09T07:26:00,2025-01-19T12:39:00,in_app_chat,en,bot_then_agent,ST02,bug,yes,works_as_designed,no,5,35,diagnose_2025
+T00014,CL045,U01126,2025-01-09T11:27:00,2025-01-12T16:34:00,in_app_chat,en,bot_then_agent,ST09,urgent,no,,yes,4,22,diagnose_2025
+T00015,CL056,U01385,2025-01-10T15:37:00,2025-01-20T20:10:00,email,en,agent_only,ST02,matching-block,yes,works_as_designed,no,,42,diagnose_2025
+T00016,CL084,U02044,2025-01-13T12:34:00,2025-01-13T12:50:00,in_app_chat,en,bot_only,,,no,,no,,0,diagnose_2025
+T00017,CL033,U00786,2025-01-13T12:35:00,2025-01-13T15:47:00,in_app_chat,de,bot_then_agent,ST10,payment-question,no,,no,,9,diagnose_2025
+T00018,CL069,U01683,2025-01-13T13:54:00,2025-01-15T01:05:00,email,en,agent_only,ST07,billing,no,,no,,6,diagnose_2025
+T00019,CL045,U01105,2025-01-15T16:02:00,2025-01-26T14:13:00,email,en,agent_only,ST01,"matching-block, urgent",yes,bug_confirmed,yes,3,46,diagnose_2025
+T00020,CL043,U01077,2025-01-15T18:24:00,2025-01-18T05:11:00,email,en,agent_only,ST02,"duplicate-invoice, bug",no,,yes,3,36,diagnose_2025
+T00021,CL084,U02040,2025-01-16T08:27:00,2025-01-24T11:06:00,email,en,agent_only,ST02,setup,yes,bug_confirmed,no,,22,diagnose_2025
+T00022,CL027,U00621,2025-01-16T11:51:00,2025-01-16T12:05:00,in_app_chat,en,bot_only,,"invoice-data, how-to",no,,no,5,0,diagnose_2025
+T00023,CL006,U00118,2025-01-16T11:58:00,2025-01-16T12:14:00,in_app_chat,en,bot_only,,"permissions, how-to",no,,no,,0,diagnose_2025
+T00024,CL005,U00093,2025-01-16T17:33:00,2025-01-28T05:04:00,in_app_chat,en,bot_then_agent,ST01,"invoice-data, bug",yes,bug_confirmed,no,,24,diagnose_2025
+T00025,CL012,U00277,2025-01-17T07:34:00,2025-01-22T19:53:00,in_app_chat,en,bot_then_agent,ST10,payment-question,yes,works_as_designed,no,,19,diagnose_2025
+T00026,CL072,U01746,2025-01-17T09:22:00,2025-01-18T01:52:00,email,en,agent_only,ST09,urgent,no,,no,5,13,diagnose_2025
+T00027,CL023,U00524,2025-01-17T16:51:00,2025-01-17T21:59:00,in_app_chat,en,bot_then_agent,ST01,other,no,,no,,8,diagnose_2025
+T00028,CL007,U00146,2025-01-17T16:54:00,2025-01-17T22:43:00,in_app_chat,de,bot_then_agent,ST03,e-invoice,no,,no,,10,diagnose_2025
+T00029,CL070,U01713,2025-01-20T07:57:00,2025-01-27T21:20:00,email,en,agent_only,ST03,other,yes,bug_confirmed,no,,23,diagnose_2025
+T00030,CL083,U02008,2025-01-20T13:22:00,2025-01-20T17:19:00,in_app_chat,de,bot_then_agent,ST10,billing,no,,no,,5,diagnose_2025
+T00031,CL053,U01316,2025-01-20T18:31:00,2025-01-20T20:34:00,in_app_chat,en,bot_then_agent,ST07,"permissions, urgent",no,,no,,13,diagnose_2025
+T00032,CL040,U01007,2025-01-21T13:30:00,2025-01-25T09:41:00,email,en,agent_only,ST10,permissions,no,,yes,5,9,diagnose_2025
+T00033,CL062,U01514,2025-01-21T16:45:00,2025-01-21T16:53:00,in_app_chat,en,bot_only,,invoice-data,no,,no,4,0,diagnose_2025
+T00034,CL056,U01381,2025-01-21T18:27:00,2025-01-23T06:53:00,in_app_chat,en,bot_then_agent,ST10,portal-login,no,,no,,23,diagnose_2025
+T00035,CL069,U01688,2025-01-22T07:11:00,2025-01-22T07:24:00,in_app_chat,en,bot_only,,portal-login,no,,no,,0,diagnose_2025
+T00036,CL043,U01068,2025-01-23T14:00:00,2025-01-23T15:41:00,in_app_chat,en,bot_then_agent,ST10,portal-login,no,,no,2,15,diagnose_2025
+T00037,CL055,U01365,2025-01-23T16:02:00,2025-01-23T23:49:00,in_app_chat,en,bot_then_agent,ST09,billing,no,,no,,23,diagnose_2025
+T00038,CL063,U01529,2025-01-24T09:04:00,2025-01-24T09:09:00,in_app_chat,en,bot_only,,bank-details,no,,no,,0,diagnose_2025
+T00039,CL005,U00092,2025-01-24T12:46:00,2025-01-24T13:01:00,in_app_chat,en,bot_only,,,no,,no,4,0,diagnose_2025
+T00040,CL078,U01927,2025-01-26T09:55:00,2025-01-26T10:01:00,in_app_chat,en,bot_only,,bank-details,no,,no,,0,diagnose_2025
+T00041,CL024,U00551,2025-01-27T14:27:00,2025-01-27T14:33:00,in_app_chat,en,bot_only,,other,no,,no,3,0,diagnose_2025
+T00042,CL039,U00968,2025-01-27T14:55:00,2025-01-27T15:11:00,in_app_chat,de,bot_only,,"bug, urgent",no,,no,,0,diagnose_2025
+T00043,CL050,U01256,2025-01-28T07:21:00,2025-01-28T09:23:00,in_app_chat,en,bot_then_agent,ST10,permissions,no,,no,,5,diagnose_2025
+T00044,CL076,U01833,2025-01-28T13:27:00,2025-01-28T13:42:00,in_app_chat,de,bot_only,,billing,no,,no,5,0,diagnose_2025
+T00045,CL017,U00407,2025-01-28T15:53:00,2025-01-28T16:00:00,in_app_chat,en,bot_only,,permissions,no,,no,4,0,diagnose_2025
+T00046,CL003,U00043,2025-01-28T16:01:00,2025-01-30T00:07:00,in_app_chat,en,bot_then_agent,ST10,,no,,no,3,8,diagnose_2025
+T00047,CL064,U01557,2025-01-28T17:54:00,2025-01-28T18:06:00,in_app_chat,en,bot_only,,e-invoice,no,,no,3,0,diagnose_2025
+T00048,CL069,U01683,2025-01-28T18:15:00,2025-01-29T01:00:00,in_app_chat,en,bot_then_agent,ST08,billing,no,,no,,24,diagnose_2025
+T00049,CL045,U01146,2025-01-29T15:34:00,2025-01-29T18:43:00,in_app_chat,en,bot_then_agent,ST03,invoice-data,no,,no,,20,diagnose_2025
+T00050,CL010,U00223,2025-01-29T15:48:00,2025-01-30T22:58:00,email,en,agent_only,ST03,other,no,,no,,27,diagnose_2025
+T00051,CL077,U01873,2025-01-29T18:29:00,2025-02-07T11:15:00,in_app_chat,de,bot_then_agent,ST03,matching-block,yes,works_as_designed,no,4,39,diagnose_2025
+T00052,CL042,U01050,2025-01-30T12:14:00,2025-02-07T23:00:00,in_app_chat,en,bot_then_agent,ST11,billing,yes,works_as_designed,no,2,48,diagnose_2025
+T00053,CL054,U01336,2025-01-30T17:21:00,2025-01-30T17:35:00,in_app_chat,en,bot_only,,portal-login,no,,no,,0,diagnose_2025
+T00054,CL057,U01410,2025-01-31T16:29:00,2025-01-31T22:36:00,in_app_chat,en,bot_then_agent,ST10,payment-question,no,,no,,33,diagnose_2025
+T00055,CL006,U00128,2025-01-31T16:43:00,2025-01-31T23:39:00,in_app_chat,de,bot_then_agent,ST01,matching-block,no,,no,4,20,diagnose_2025
+T00056,CL047,U01194,2025-02-03T09:18:00,2025-02-03T13:57:00,in_app_chat,en,bot_then_agent,ST08,approval-routing,no,,no,4,11,diagnose_2025
+T00057,CL082,U02005,2025-02-04T08:51:00,2025-02-08T02:39:00,in_app_chat,en,bot_then_agent,ST09,free-text-request,no,,yes,3,27,diagnose_2025
+T00058,CL023,U00534,2025-02-04T09:45:00,2025-02-04T09:49:00,in_app_chat,en,bot_only,,"portal-login, how-to",no,,no,,0,diagnose_2025
+T00059,CL049,U01235,2025-02-04T17:25:00,2025-02-04T19:56:00,in_app_chat,en,bot_then_agent,ST11,approval-stuck,no,,no,5,8,diagnose_2025
+T00060,CL061,U01495,2025-02-05T10:38:00,2025-02-06T01:40:00,email,en,agent_only,ST10,billing,no,,no,,17,diagnose_2025
+T00061,CL053,U01319,2025-02-06T10:49:00,2025-02-07T14:58:00,in_app_chat,en,bot_then_agent,ST04,,no,,no,2,6,diagnose_2025
+T00062,CL051,U01261,2025-02-07T08:58:00,2025-02-07T09:12:00,in_app_chat,de,bot_only,,,no,,no,4,0,diagnose_2025
+T00063,CL039,U00971,2025-02-07T09:40:00,2025-02-11T00:26:00,in_app_chat,en,bot_then_agent,ST11,other,yes,bug_confirmed,no,,18,diagnose_2025
+T00064,CL084,U02048,2025-02-07T15:01:00,2025-02-09T15:11:00,email,en,agent_only,ST10,billing,no,,yes,3,16,diagnose_2025
+T00065,CL037,U00895,2025-02-07T17:42:00,2025-02-07T23:45:00,in_app_chat,en,bot_then_agent,ST11,free-text-request,no,,no,2,15,diagnose_2025
+T00066,CL001,U00025,2025-02-08T07:40:00,2025-02-10T14:28:00,email,en,agent_only,ST08,payment-question,no,,no,,17,diagnose_2025
+T00067,CL083,U02013,2025-02-10T07:49:00,2025-02-15T07:58:00,email,en,agent_only,ST07,urgent,yes,bug_confirmed,no,4,6,diagnose_2025
+T00068,CL027,U00624,2025-02-10T12:43:00,2025-02-10T15:04:00,in_app_chat,en,bot_then_agent,ST07,payment-question,no,,no,,7,diagnose_2025
+T00069,CL028,U00666,2025-02-12T09:39:00,2025-02-12T09:49:00,in_app_chat,en,bot_only,,"approval-stuck, how-to",no,,no,,0,diagnose_2025
+T00070,CL055,U01363,2025-02-12T12:21:00,2025-02-13T03:24:00,email,de,agent_only,ST07,portal-login,no,,no,,18,diagnose_2025
+T00071,CL067,U01613,2025-02-13T08:14:00,2025-02-13T08:31:00,in_app_chat,en,bot_only,,bank-details,no,,no,3,0,diagnose_2025
+T00072,CL068,U01669,2025-02-13T09:23:00,2025-02-13T16:44:00,in_app_chat,en,bot_then_agent,ST04,setup,no,,no,,30,diagnose_2025
+T00073,CL062,U01508,2025-02-13T10:15:00,2025-02-13T10:23:00,in_app_chat,en,bot_only,,"e-invoice, bug",no,,no,,0,diagnose_2025
+T00074,CL068,U01669,2025-02-13T10:46:00,2025-02-13T10:49:00,in_app_chat,en,bot_only,,duplicate-invoice,no,,no,4,0,diagnose_2025
+T00075,CL053,U01315,2025-02-13T15:03:00,2025-02-13T15:52:00,in_app_chat,en,bot_then_agent,ST02,matching-block,no,,no,,14,diagnose_2025
+T00076,CL084,U02032,2025-02-13T15:04:00,2025-02-14T12:09:00,email,en,agent_only,ST04,matching-block,no,,no,1,24,diagnose_2025
+T00077,CL034,U00817,2025-02-14T17:21:00,2025-02-23T03:21:00,in_app_chat,en,bot_then_agent,ST03,"invoice-data, bug",yes,bug_confirmed,no,,16,diagnose_2025
+T00078,CL048,U01215,2025-02-18T07:57:00,2025-02-20T05:01:00,in_app_chat,en,bot_only,,,no,,yes,,0,diagnose_2025
+T00079,CL077,U01910,2025-02-18T16:53:00,2025-02-18T16:58:00,in_app_chat,de,bot_only,,,no,,no,5,0,diagnose_2025
+T00080,CL039,U01001,2025-02-18T18:36:00,2025-02-18T18:41:00,in_app_chat,en,bot_only,,bank-details,no,,no,,0,diagnose_2025
+T00081,CL061,U01489,2025-02-19T11:03:00,2025-02-19T11:12:00,in_app_chat,en,bot_only,,approval-routing,no,,no,4,0,diagnose_2025
+T00082,CL017,U00410,2025-02-19T12:46:00,2025-02-23T11:52:00,email,en,agent_only,ST08,billing,no,,yes,,23,diagnose_2025
+T00083,CL071,U01727,2025-02-19T13:11:00,2025-02-20T16:39:00,in_app_chat,de,bot_then_agent,ST10,permissions,no,,no,5,10,diagnose_2025
+T00084,CL081,U01978,2025-02-19T16:53:00,2025-02-19T16:58:00,in_app_chat,en,bot_only,,bank-details,no,,no,5,0,diagnose_2025
+T00085,CL014,U00336,2025-02-19T18:25:00,2025-02-25T05:37:00,in_app_chat,en,bot_then_agent,ST02,setup,yes,works_as_designed,no,4,46,diagnose_2025
+T00086,CL017,U00384,2025-02-21T12:09:00,2025-02-21T14:57:00,in_app_chat,de,bot_then_agent,ST01,sap-sync,no,,no,2,23,diagnose_2025
+T00087,CL017,U00395,2025-02-21T14:11:00,2025-02-27T06:22:00,in_app_chat,de,bot_then_agent,ST07,permissions,yes,works_as_designed,no,4,49,diagnose_2025
+T00088,CL060,U01474,2025-02-21T15:38:00,2025-02-21T15:49:00,in_app_chat,en,bot_only,,invoice-data,no,,no,3,0,diagnose_2025
+T00089,CL049,U01235,2025-02-24T07:21:00,2025-02-24T11:16:00,in_app_chat,en,bot_then_agent,ST11,approval-stuck,no,,no,,7,diagnose_2025
+T00090,CL088,U02183,2025-02-24T14:16:00,2025-02-24T16:53:00,in_app_chat,en,bot_then_agent,ST07,,no,,no,5,13,diagnose_2025
+T00091,CL048,U01210,2025-02-24T17:15:00,2025-02-25T01:42:00,in_app_chat,en,bot_then_agent,ST04,,no,,no,,13,diagnose_2025
+T00092,CL007,U00146,2025-02-25T08:06:00,2025-02-25T08:43:00,in_app_chat,de,bot_then_agent,ST01,"invoice-data, bug",no,,no,4,8,diagnose_2025
+T00093,CL029,U00680,2025-02-25T10:43:00,2025-02-25T10:54:00,in_app_chat,en,bot_only,,,no,,no,,0,diagnose_2025
+T00094,CL029,U00701,2025-02-25T12:46:00,2025-02-25T12:51:00,in_app_chat,en,bot_only,,portal-login,no,,no,,0,diagnose_2025
+T00095,CL068,U01652,2025-02-25T13:15:00,2025-02-25T13:30:00,in_app_chat,en,bot_only,,permissions,no,,no,,0,diagnose_2025
+T00096,CL067,U01635,2025-02-25T14:46:00,2025-03-01T01:02:00,email,en,agent_only,ST10,billing,no,,no,,19,diagnose_2025
+T00097,CL071,U01743,2025-02-25T14:47:00,2025-02-25T14:51:00,in_app_chat,en,bot_only,,,no,,no,5,0,diagnose_2025
+T00098,CL001,U00007,2025-02-26T08:11:00,2025-02-26T08:17:00,in_app_chat,de,bot_only,,approval-routing,no,,no,5,0,diagnose_2025
+T00099,CL011,U00260,2025-02-26T10:53:00,2025-02-26T11:09:00,in_app_chat,en,bot_only,,free-text-request,no,,no,,0,diagnose_2025
+T00100,CL086,U02096,2025-02-26T11:00:00,2025-02-28T06:58:00,email,en,agent_only,ST07,approval-routing,no,,no,4,7,diagnose_2025
+T00101,CL032,U00766,2025-02-26T11:12:00,2025-02-26T15:18:00,in_app_chat,en,bot_then_agent,ST08,"payment-question, urgent",no,,no,,15,diagnose_2025
+T00102,CL087,U02114,2025-02-26T12:30:00,2025-02-26T12:40:00,in_app_chat,de,bot_only,,datev-export,no,,no,,0,diagnose_2025
+T00103,CL060,U01478,2025-02-26T14:28:00,2025-03-01T08:22:00,email,en,agent_only,ST10,"portal-login, urgent",no,,no,3,13,diagnose_2025
+T00104,CL039,U00997,2025-02-26T14:40:00,2025-02-27T00:17:00,email,en,agent_only,ST02,datev-export,no,,no,5,11,diagnose_2025
+T00105,CL082,U02007,2025-02-26T18:04:00,2025-02-26T18:07:00,in_app_chat,en,bot_only,,free-text-request,no,,no,5,0,diagnose_2025
+T00106,CL026,U00605,2025-02-26T18:29:00,2025-03-07T01:35:00,in_app_chat,de,bot_then_agent,ST03,"datev-export, bug",yes,bug_confirmed,no,,9,diagnose_2025
+T00107,CL034,U00825,2025-02-27T07:02:00,2025-03-05T17:28:00,email,en,agent_only,ST02,datev-export,yes,bug_confirmed,no,4,35,diagnose_2025
+T00108,CL021,U00495,2025-02-27T07:17:00,2025-02-27T10:54:00,in_app_chat,en,bot_then_agent,ST01,invoice-data,no,,no,3,13,diagnose_2025
+T00109,CL064,U01557,2025-02-27T09:07:00,2025-03-05T23:03:00,in_app_chat,en,bot_then_agent,ST04,,yes,works_as_designed,no,4,32,diagnose_2025
+T00110,CL077,U01864,2025-02-27T15:09:00,2025-02-27T15:19:00,in_app_chat,de,bot_only,,datev-export,no,,no,,0,diagnose_2025
+T00111,CL054,U01352,2025-02-28T12:10:00,2025-03-07T18:49:00,in_app_chat,en,bot_then_agent,ST07,portal-login,yes,bug_confirmed,no,,25,diagnose_2025
+T00112,CL050,U01260,2025-03-02T07:27:00,2025-03-02T07:31:00,in_app_chat,en,bot_only,,,no,,no,4,0,diagnose_2025
+T00113,CL075,U01813,2025-03-03T07:11:00,2025-03-03T07:21:00,in_app_chat,en,bot_only,,duplicate-invoice,no,,no,,0,diagnose_2025
+T00114,CL062,U01517,2025-03-03T08:56:00,2025-03-03T19:11:00,in_app_chat,en,bot_then_agent,ST08,"approval-stuck, urgent",no,,no,,8,diagnose_2025
+T00115,CL006,U00122,2025-03-03T14:28:00,2025-03-07T23:57:00,email,de,agent_only,ST10,approval-routing,yes,works_as_designed,no,4,31,diagnose_2025
+T00116,CL031,U00748,2025-03-03T16:41:00,2025-03-03T16:57:00,in_app_chat,de,bot_only,,"e-invoice, how-to",no,,no,5,0,diagnose_2025
+T00117,CL041,U01028,2025-03-03T17:59:00,2025-03-11T23:29:00,in_app_chat,en,bot_then_agent,ST01,,yes,bug_confirmed,no,3,18,diagnose_2025
+T00118,CL031,U00761,2025-03-03T18:15:00,2025-03-04T16:45:00,email,en,agent_only,ST07,billing,no,,no,,10,diagnose_2025
+T00119,CL062,U01516,2025-03-04T07:46:00,2025-03-04T07:49:00,in_app_chat,en,bot_only,,,no,,no,5,0,diagnose_2025
+T00120,CL004,U00074,2025-03-04T14:25:00,2025-03-05T15:19:00,email,en,agent_only,ST09,billing,no,,no,4,12,diagnose_2025
+T00121,CL055,U01354,2025-03-05T18:52:00,2025-03-05T19:04:00,in_app_chat,en,bot_only,,e-invoice,no,,no,,0,diagnose_2025
+T00122,CL025,U00588,2025-03-06T12:20:00,2025-03-13T15:26:00,email,en,agent_only,ST04,,yes,works_as_designed,no,,25,diagnose_2025
+T00123,CL039,U00965,2025-03-06T15:55:00,2025-03-06T16:06:00,in_app_chat,en,bot_only,,invoice-data,no,,no,,0,diagnose_2025
+T00124,CL072,U01762,2025-03-07T09:31:00,2025-03-16T08:24:00,email,en,agent_only,ST03,,yes,bug_confirmed,no,3,12,diagnose_2025
+T00125,CL011,U00252,2025-03-07T13:21:00,2025-03-07T13:36:00,in_app_chat,en,bot_only,,"permissions, how-to",no,,no,,0,diagnose_2025
+T00126,CL050,U01239,2025-03-07T14:59:00,2025-03-07T15:02:00,in_app_chat,en,bot_only,,matching-block,no,,no,,0,diagnose_2025
+T00127,CL021,U00482,2025-03-07T17:19:00,2025-03-07T18:11:00,in_app_chat,en,bot_then_agent,ST11,payment-question,no,,no,3,12,diagnose_2025
+T00128,CL067,U01613,2025-03-10T11:41:00,2025-03-18T08:36:00,in_app_chat,en,bot_then_agent,ST02,invoice-data,yes,bug_confirmed,no,3,5,diagnose_2025
+T00129,CL049,U01222,2025-03-10T13:19:00,2025-03-10T13:35:00,in_app_chat,en,bot_only,,e-invoice,no,,no,,0,diagnose_2025
+T00130,CL023,U00533,2025-03-11T09:44:00,2025-03-11T09:56:00,in_app_chat,en,bot_only,,"invoice-data, bug",no,,no,5,0,diagnose_2025
+T00131,CL020,U00461,2025-03-11T16:35:00,2025-03-11T23:08:00,in_app_chat,en,bot_then_agent,ST04,duplicate-invoice,no,,no,,49,diagnose_2025
+T00132,CL081,U01984,2025-03-12T07:27:00,2025-03-15T22:24:00,in_app_chat,en,bot_then_agent,ST03,e-invoice,yes,bug_confirmed,no,,16,diagnose_2025
+T00133,CL025,U00557,2025-03-12T16:53:00,2025-03-24T19:56:00,in_app_chat,de,bot_then_agent,ST01,"duplicate-invoice, bug",yes,bug_confirmed,yes,1,23,diagnose_2025
+T00134,CL052,U01288,2025-03-12T17:39:00,2025-03-12T21:18:00,in_app_chat,en,bot_then_agent,ST03,urgent,no,,no,,9,diagnose_2025
+T00135,CL062,U01518,2025-03-13T09:02:00,2025-03-13T09:15:00,in_app_chat,en,bot_only,,e-invoice,no,,no,,0,diagnose_2025
+T00136,CL037,U00928,2025-03-13T09:43:00,2025-03-13T12:16:00,in_app_chat,en,bot_then_agent,ST02,matching-block,no,,no,,9,diagnose_2025
+T00137,CL052,U01288,2025-03-13T12:46:00,2025-03-14T01:14:00,in_app_chat,en,bot_then_agent,ST02,"e-invoice, urgent",no,,no,,14,diagnose_2025
+T00138,CL017,U00403,2025-03-13T13:07:00,2025-03-23T20:44:00,email,de,agent_only,ST01,"e-invoice, urgent",yes,bug_confirmed,no,,34,diagnose_2025
+T00139,CL077,U01907,2025-03-13T14:22:00,2025-03-13T14:36:00,in_app_chat,en,bot_only,,"free-text-request, urgent",no,,no,,0,diagnose_2025
+T00140,CL028,U00649,2025-03-13T14:25:00,2025-03-13T22:58:00,in_app_chat,en,bot_then_agent,ST07,,no,,no,,7,diagnose_2025
+T00141,CL036,U00863,2025-03-14T09:15:00,2025-03-16T18:42:00,in_app_chat,de,bot_then_agent,ST01,datev-export,no,,no,4,54,diagnose_2025
+T00142,CL006,U00130,2025-03-14T12:14:00,2025-03-14T17:46:00,in_app_chat,en,bot_then_agent,ST08,payment-question,no,,no,2,17,diagnose_2025
+T00143,CL005,U00093,2025-03-14T12:19:00,2025-03-15T02:26:00,email,en,agent_only,ST03,other,no,,no,4,14,diagnose_2025
+T00144,CL047,U01192,2025-03-14T18:20:00,2025-03-15T05:24:00,in_app_chat,en,bot_then_agent,ST01,duplicate-invoice,no,,no,,8,diagnose_2025
+T00145,CL067,U01609,2025-03-16T14:22:00,2025-03-16T17:40:00,in_app_chat,en,bot_then_agent,ST11,payment-question,no,,no,2,18,diagnose_2025
+T00146,CL086,U02095,2025-03-17T09:17:00,2025-03-17T13:12:00,in_app_chat,en,bot_then_agent,ST11,approval-stuck,no,,no,5,16,diagnose_2025
+T00147,CL084,U02040,2025-03-17T09:29:00,2025-03-17T10:37:00,in_app_chat,en,bot_then_agent,ST01,,no,,no,4,23,diagnose_2025
+T00148,CL088,U02158,2025-03-18T13:17:00,2025-03-28T10:10:00,email,de,agent_only,ST01,,yes,works_as_designed,no,3,13,diagnose_2025
+T00149,CL039,U00984,2025-03-18T17:35:00,2025-03-27T19:49:00,in_app_chat,en,bot_then_agent,ST08,free-text-request,yes,bug_confirmed,no,,13,diagnose_2025
+T00150,CL011,U00246,2025-03-19T09:02:00,2025-03-26T09:38:00,email,en,agent_only,ST04,"setup, urgent",yes,bug_confirmed,yes,1,25,diagnose_2025
+T00151,CL005,U00111,2025-03-19T12:05:00,2025-03-20T13:36:00,email,en,agent_only,ST09,"approval-stuck, urgent",no,,no,4,13,diagnose_2025
+T00152,CL023,U00527,2025-03-19T13:32:00,2025-03-20T15:15:00,email,en,agent_only,ST09,billing,no,,no,3,11,diagnose_2025
+T00153,CL006,U00120,2025-03-19T15:44:00,2025-03-19T16:00:00,in_app_chat,de,bot_only,,e-invoice,no,,no,,0,diagnose_2025
+T00154,CL003,U00054,2025-03-20T13:42:00,2025-03-23T17:33:00,in_app_chat,de,bot_then_agent,ST07,approval-stuck,no,,yes,,11,diagnose_2025
+T00155,CL090,U02218,2025-03-20T16:46:00,2025-03-20T17:02:00,in_app_chat,en,bot_only,,matching-block,no,,no,4,0,diagnose_2025
+T00156,CL086,U02098,2025-03-21T08:17:00,2025-03-21T11:02:00,in_app_chat,en,bot_then_agent,ST07,permissions,no,,no,,12,diagnose_2025
+T00157,CL008,U00178,2025-03-21T09:48:00,2025-03-28T04:55:00,in_app_chat,en,bot_then_agent,ST03,e-invoice,yes,bug_confirmed,no,4,7,diagnose_2025
+T00158,CL043,U01065,2025-03-21T09:52:00,2025-03-25T10:04:00,in_app_chat,en,bot_then_agent,ST01,"matching-block, urgent",yes,works_as_designed,no,,27,diagnose_2025
+T00159,CL087,U02153,2025-03-21T10:46:00,2025-03-21T10:59:00,in_app_chat,en,bot_only,,approval-routing,no,,no,,0,diagnose_2025
+T00160,CL049,U01237,2025-03-21T11:09:00,2025-03-31T17:36:00,email,en,agent_only,ST07,,yes,bug_confirmed,no,4,12,diagnose_2025
+T00161,CL045,U01108,2025-03-21T12:54:00,2025-03-21T13:08:00,in_app_chat,de,bot_only,,e-invoice,no,,no,4,0,diagnose_2025
+T00162,CL062,U01508,2025-03-21T14:24:00,2025-03-27T21:57:00,email,en,agent_only,ST01,matching-block,yes,works_as_designed,no,4,15,diagnose_2025
+T00163,CL090,U02250,2025-03-21T15:30:00,2025-03-29T08:14:00,in_app_chat,en,bot_then_agent,ST04,,yes,bug_confirmed,no,,44,diagnose_2025
+T00164,CL052,U01302,2025-03-21T18:40:00,2025-03-21T21:29:00,in_app_chat,en,bot_then_agent,ST08,approval-stuck,no,,no,3,13,diagnose_2025
+T00165,CL062,U01522,2025-03-24T14:52:00,2025-03-24T18:42:00,in_app_chat,en,bot_then_agent,ST10,,no,,no,4,10,diagnose_2025
+T00166,CL070,U01713,2025-03-24T17:28:00,2025-03-24T17:35:00,in_app_chat,en,bot_only,,,no,,no,4,0,diagnose_2025
+T00167,CL026,U00605,2025-03-25T13:33:00,2025-03-26T01:40:00,email,de,agent_only,ST01,,no,,no,5,46,diagnose_2025
+T00168,CL077,U01900,2025-03-25T14:28:00,2025-03-25T20:56:00,in_app_chat,de,bot_then_agent,ST01,,no,,no,,11,diagnose_2025
+T00169,CL088,U02183,2025-03-25T17:04:00,2025-03-25T17:21:00,in_app_chat,en,bot_only,,,no,,no,4,0,diagnose_2025
+T00170,CL066,U01594,2025-03-26T07:14:00,2025-03-31T01:03:00,in_app_chat,en,bot_then_agent,ST02,matching-block,yes,works_as_designed,no,3,22,diagnose_2025
+T00171,CL022,U00510,2025-03-26T08:09:00,2025-03-26T08:24:00,in_app_chat,de,bot_only,,e-invoice,no,,no,3,0,diagnose_2025
+T00172,CL077,U01888,2025-03-26T12:34:00,2025-03-26T16:11:00,in_app_chat,en,bot_then_agent,ST02,e-invoice,no,,no,3,27,diagnose_2025
+T00173,CL053,U01304,2025-03-26T15:50:00,2025-03-26T16:07:00,in_app_chat,en,bot_only,,e-invoice,no,,no,5,0,diagnose_2025
+T00174,CL016,U00382,2025-03-27T08:36:00,2025-04-05T22:09:00,in_app_chat,de,bot_then_agent,ST03,"e-invoice, urgent",yes,bug_confirmed,no,5,9,diagnose_2025
+T00175,CL072,U01750,2025-03-27T10:25:00,2025-04-01T12:57:00,in_app_chat,en,bot_then_agent,ST03,"e-invoice, bug",yes,bug_confirmed,no,,25,diagnose_2025
+T00176,CL043,U01069,2025-03-27T11:50:00,2025-04-04T20:28:00,in_app_chat,en,bot_then_agent,ST02,,yes,bug_confirmed,no,,13,diagnose_2025
+T00177,CL067,U01613,2025-03-27T13:20:00,2025-03-27T13:37:00,in_app_chat,en,bot_only,,other,no,,no,,0,diagnose_2025
+T00178,CL086,U02086,2025-03-27T16:55:00,2025-03-29T04:23:00,in_app_chat,de,bot_then_agent,ST07,approval-routing,no,,no,4,29,diagnose_2025
+T00179,CL061,U01495,2025-03-28T07:12:00,2025-03-28T11:29:00,in_app_chat,en,bot_then_agent,ST11,billing,no,,no,,18,diagnose_2025
+T00180,CL035,U00844,2025-03-28T08:27:00,2025-03-31T19:02:00,email,en,agent_only,ST11,,no,,yes,4,17,diagnose_2025
+T00181,CL012,U00267,2025-03-28T13:02:00,2025-03-28T17:15:00,in_app_chat,de,bot_then_agent,ST03,datev-export,no,,no,,37,diagnose_2025
+T00182,CL011,U00246,2025-03-28T13:46:00,2025-04-04T18:12:00,email,en,agent_only,ST01,matching-block,yes,bug_confirmed,no,,29,diagnose_2025
+T00183,CL081,U01986,2025-03-28T18:05:00,2025-03-28T19:55:00,in_app_chat,en,bot_then_agent,ST10,approval-routing,no,,no,,14,diagnose_2025
+T00184,CL029,U00713,2025-03-31T11:55:00,2025-04-04T17:11:00,in_app_chat,de,bot_then_agent,ST01,e-invoice,no,,yes,,55,diagnose_2025
+T00185,CL003,U00057,2025-03-31T12:56:00,2025-04-01T00:10:00,in_app_chat,de,bot_then_agent,ST07,approval-stuck,no,,no,3,5,diagnose_2025
+T00186,CL073,U01790,2025-03-31T13:38:00,2025-04-04T05:44:00,email,de,agent_only,ST07,bank-details,no,,no,,34,diagnose_2025
+T00187,CL036,U00863,2025-03-31T14:33:00,2025-04-01T04:10:00,email,de,agent_only,ST01,,no,,no,,30,diagnose_2025
+T00188,CL076,U01856,2025-03-31T14:34:00,2025-03-31T14:43:00,in_app_chat,de,bot_only,,free-text-request,no,,no,3,0,diagnose_2025
+T00189,CL046,U01162,2025-03-31T16:44:00,2025-03-31T18:19:00,in_app_chat,de,bot_then_agent,ST07,approval-stuck,no,,no,,16,diagnose_2025
+T00190,CL023,U00522,2025-03-31T17:30:00,2025-04-09T12:10:00,in_app_chat,en,bot_then_agent,ST04,,yes,bug_confirmed,no,,25,diagnose_2025
+T00191,CL009,U00201,2025-04-01T10:51:00,2025-04-01T10:57:00,in_app_chat,en,bot_only,,matching-block,no,,no,3,0,diagnose_2025
+T00192,CL026,U00606,2025-04-01T13:49:00,2025-04-10T08:07:00,email,de,agent_only,ST01,e-invoice,yes,bug_confirmed,no,3,8,diagnose_2025
+T00193,CL088,U02183,2025-04-01T15:28:00,2025-04-01T18:22:00,in_app_chat,en,bot_then_agent,ST07,,no,,no,2,26,diagnose_2025
+T00194,CL055,U01354,2025-04-01T16:01:00,2025-04-01T18:29:00,in_app_chat,en,bot_then_agent,ST04,matching-block,no,,no,,12,diagnose_2025
+T00195,CL067,U01625,2025-04-02T08:48:00,2025-04-02T11:28:00,in_app_chat,en,bot_then_agent,ST10,approval-stuck,no,,no,,11,diagnose_2025
+T00196,CL038,U00952,2025-04-02T09:54:00,2025-04-11T22:55:00,in_app_chat,en,bot_then_agent,ST01,e-invoice,yes,bug_confirmed,no,,35,diagnose_2025
+T00197,CL081,U01975,2025-04-02T11:47:00,2025-04-02T12:04:00,in_app_chat,en,bot_only,,portal-login,no,,no,,0,diagnose_2025
+T00198,CL026,U00616,2025-04-02T14:28:00,2025-04-06T10:04:00,email,en,agent_only,ST09,"free-text-request, urgent",yes,works_as_designed,no,,22,diagnose_2025
+T00199,CL026,U00614,2025-04-02T16:02:00,2025-04-03T05:53:00,in_app_chat,en,bot_then_agent,ST09,payment-question,no,,no,,6,diagnose_2025
+T00200,CL088,U02174,2025-04-03T07:06:00,2025-04-06T10:23:00,in_app_chat,en,bot_then_agent,ST09,urgent,no,,no,2,8,diagnose_2025
+T00201,CL038,U00939,2025-04-03T10:39:00,2025-04-03T10:45:00,in_app_chat,de,bot_only,,,no,,no,,0,diagnose_2025
+T00202,CL069,U01684,2025-04-03T12:38:00,2025-04-08T13:01:00,in_app_chat,en,bot_then_agent,ST03,"matching-block, urgent",yes,works_as_designed,no,,30,diagnose_2025
+T00203,CL068,U01642,2025-04-03T16:04:00,2025-04-11T01:48:00,in_app_chat,en,bot_then_agent,ST04,"e-invoice, bug",yes,bug_confirmed,no,,20,diagnose_2025
+T00204,CL010,U00203,2025-04-04T13:41:00,2025-04-06T05:42:00,in_app_chat,en,bot_then_agent,ST04,,no,,yes,,13,diagnose_2025
+T00205,CL088,U02166,2025-04-05T15:31:00,2025-04-05T15:44:00,in_app_chat,en,bot_only,,,no,,no,,0,diagnose_2025
+T00206,CL092,U02286,2025-04-07T07:54:00,2025-04-07T08:10:00,in_app_chat,en,bot_only,,"approval-routing, urgent",no,,no,4,0,diagnose_2025
+T00207,CL065,U01563,2025-04-07T08:50:00,2025-04-09T15:01:00,in_app_chat,en,bot_then_agent,ST03,duplicate-invoice,no,,yes,3,11,diagnose_2025
+T00208,CL037,U00908,2025-04-07T10:01:00,2025-04-13T02:20:00,in_app_chat,en,bot_then_agent,ST02,e-invoice,yes,bug_confirmed,no,,18,diagnose_2025
+T00209,CL066,U01594,2025-04-07T11:13:00,2025-04-18T01:07:00,in_app_chat,en,bot_then_agent,ST03,duplicate-invoice,yes,bug_confirmed,yes,2,20,diagnose_2025
+T00210,CL052,U01278,2025-04-07T11:35:00,2025-04-07T14:35:00,in_app_chat,de,bot_then_agent,ST01,datev-export,no,,no,5,11,diagnose_2025
+T00211,CL068,U01653,2025-04-07T17:47:00,2025-04-07T18:00:00,in_app_chat,de,bot_only,,"e-invoice, how-to",no,,no,5,0,diagnose_2025
+T00212,CL074,U01796,2025-04-07T18:45:00,2025-04-08T00:03:00,in_app_chat,de,bot_then_agent,ST10,"payment-question, urgent",no,,no,,12,diagnose_2025
+T00213,CL021,U00492,2025-04-08T08:02:00,2025-04-16T19:32:00,email,en,agent_only,ST01,"how-to, bug",yes,bug_confirmed,no,4,9,diagnose_2025
+T00214,CL024,U00538,2025-04-08T08:16:00,2025-04-08T08:29:00,in_app_chat,de,bot_only,,how-to,no,,no,3,0,diagnose_2025
+T00215,CL087,U02155,2025-04-08T13:25:00,2025-04-08T16:58:00,in_app_chat,en,bot_then_agent,ST10,approval-routing,no,,no,2,24,diagnose_2025
+T00216,CL089,U02200,2025-04-08T16:59:00,2025-04-14T22:01:00,email,en,agent_only,ST03,invoice-data,yes,bug_confirmed,no,,25,diagnose_2025
+T00217,CL028,U00651,2025-04-09T08:37:00,2025-04-09T22:56:00,in_app_chat,de,bot_then_agent,ST01,e-invoice,no,,no,3,18,diagnose_2025
+T00218,CL089,U02192,2025-04-09T08:57:00,2025-04-09T09:03:00,in_app_chat,en,bot_only,,invoice-data,no,,no,5,0,diagnose_2025
+T00219,CL092,U02286,2025-04-09T12:21:00,2025-04-09T12:29:00,in_app_chat,en,bot_only,,setup,no,,no,,0,diagnose_2025
+T00220,CL056,U01392,2025-04-09T13:13:00,2025-04-14T08:52:00,email,en,agent_only,ST11,setup,yes,works_as_designed,no,,25,diagnose_2025
+T00221,CL035,U00862,2025-04-10T12:58:00,2025-04-10T13:14:00,in_app_chat,en,bot_only,,,no,,no,,0,diagnose_2025
+T00222,CL068,U01669,2025-04-10T15:46:00,2025-04-10T15:58:00,in_app_chat,en,bot_only,,bank-details,no,,no,3,0,diagnose_2025
+T00223,CL003,U00065,2025-04-11T07:18:00,2025-04-11T07:25:00,in_app_chat,en,bot_only,,e-invoice,no,,no,5,0,diagnose_2025
+T00224,CL019,U00445,2025-04-11T09:36:00,2025-04-11T09:53:00,in_app_chat,en,bot_only,,,no,,no,4,0,diagnose_2025
+T00225,CL082,U01997,2025-04-11T16:26:00,2025-04-12T02:12:00,in_app_chat,en,bot_then_agent,ST01,datev-export,no,,no,5,23,diagnose_2025
+T00226,CL057,U01402,2025-04-12T11:06:00,2025-04-14T02:53:00,email,en,agent_only,ST11,payment-question,no,,no,,19,diagnose_2025
+T00227,CL014,U00316,2025-04-13T13:09:00,2025-04-15T20:45:00,in_app_chat,en,bot_then_agent,ST11,,no,,yes,,23,diagnose_2025
+T00228,CL071,U01729,2025-04-14T08:19:00,2025-04-14T08:23:00,in_app_chat,de,bot_only,,approval-stuck,no,,no,,0,diagnose_2025
+T00229,CL088,U02158,2025-04-14T09:30:00,2025-04-21T12:46:00,email,de,agent_only,ST01,,yes,works_as_designed,no,3,7,diagnose_2025
+T00230,CL050,U01259,2025-04-14T12:49:00,2025-04-14T18:17:00,in_app_chat,en,bot_then_agent,ST07,"approval-stuck, how-to",no,,no,,15,diagnose_2025
+T00231,CL052,U01286,2025-04-15T07:56:00,2025-04-15T08:13:00,in_app_chat,en,bot_only,,portal-login,no,,no,,0,diagnose_2025
+T00232,CL089,U02200,2025-04-16T08:17:00,2025-04-18T12:09:00,in_app_chat,en,bot_only,,matching-block,no,,yes,3,0,diagnose_2025
+T00233,CL060,U01474,2025-04-16T12:08:00,2025-04-16T12:13:00,in_app_chat,en,bot_only,,matching-block,no,,no,4,0,diagnose_2025
+T00234,CL057,U01420,2025-04-16T14:06:00,2025-04-16T16:15:00,in_app_chat,en,bot_then_agent,ST11,free-text-request,no,,no,,42,diagnose_2025
+T00235,CL064,U01554,2025-04-17T10:24:00,2025-04-17T20:46:00,email,de,agent_only,ST03,,no,,no,,18,diagnose_2025
+T00236,CL086,U02112,2025-04-17T11:49:00,2025-04-17T11:54:00,in_app_chat,en,bot_only,,permissions,no,,no,,0,diagnose_2025
+T00237,CL006,U00130,2025-04-17T12:35:00,2025-04-17T12:40:00,in_app_chat,en,bot_only,,bank-details,no,,no,,0,diagnose_2025
+T00238,CL038,U00944,2025-04-18T07:11:00,2025-04-18T07:24:00,in_app_chat,en,bot_only,,portal-login,no,,no,,0,diagnose_2025
+T00239,CL086,U02095,2025-04-18T07:36:00,2025-04-19T02:22:00,email,en,agent_only,ST09,approval-routing,no,,no,3,12,diagnose_2025
+T00240,CL024,U00543,2025-04-18T11:48:00,2025-04-18T11:53:00,in_app_chat,en,bot_only,,e-invoice,no,,no,,0,diagnose_2025
+T00241,CL032,U00762,2025-04-18T12:43:00,2025-04-18T15:02:00,in_app_chat,de,bot_then_agent,ST01,datev-export,no,,no,,17,diagnose_2025
+T00242,CL084,U02032,2025-04-21T08:45:00,2025-04-27T05:43:00,in_app_chat,en,bot_then_agent,ST03,,yes,bug_confirmed,no,,24,diagnose_2025
+T00243,CL039,U00965,2025-04-21T10:52:00,2025-04-29T19:47:00,in_app_chat,en,bot_then_agent,ST04,"duplicate-invoice, bug",yes,bug_confirmed,no,,43,diagnose_2025
+T00244,CL036,U00864,2025-04-21T12:43:00,2025-04-23T04:16:00,in_app_chat,de,bot_then_agent,ST01,matching-block,no,,yes,2,25,diagnose_2025
+T00245,CL052,U01278,2025-04-21T16:34:00,2025-04-26T10:56:00,email,de,agent_only,ST03,datev-export,no,,no,,49,diagnose_2025
+T00246,CL014,U00313,2025-04-22T13:56:00,2025-04-30T05:00:00,email,en,agent_only,ST01,bug,yes,bug_confirmed,no,4,18,diagnose_2025
+T00247,CL045,U01112,2025-04-22T14:02:00,2025-04-22T14:16:00,in_app_chat,en,bot_only,,invoice-data,no,,no,3,0,diagnose_2025
+T00248,CL058,U01446,2025-04-22T17:57:00,2025-04-22T18:14:00,in_app_chat,en,bot_only,,invoice-data,no,,no,5,0,diagnose_2025
+T00249,CL049,U01230,2025-04-22T18:56:00,2025-04-26T12:18:00,email,en,agent_only,ST01,e-invoice,yes,bug_confirmed,no,5,8,diagnose_2025
+T00250,CL017,U00388,2025-04-23T09:46:00,2025-04-23T12:47:00,in_app_chat,de,bot_then_agent,ST01,e-invoice,no,,no,3,8,diagnose_2025
+T00251,CL051,U01271,2025-04-23T15:15:00,2025-05-06T18:34:00,in_app_chat,de,bot_then_agent,ST10,permissions,yes,bug_confirmed,yes,2,20,diagnose_2025
+T00252,CL039,U00965,2025-04-23T17:09:00,2025-05-02T03:47:00,in_app_chat,en,bot_then_agent,ST03,e-invoice,yes,bug_confirmed,no,,11,diagnose_2025
+T00253,CL014,U00313,2025-04-24T15:11:00,2025-04-24T23:20:00,in_app_chat,en,bot_then_agent,ST02,matching-block,no,,no,4,10,diagnose_2025
+T00254,CL085,U02060,2025-04-24T17:04:00,2025-05-02T22:31:00,email,en,agent_only,ST02,duplicate-invoice,yes,bug_confirmed,no,,16,diagnose_2025
+T00255,CL033,U00790,2025-04-25T08:21:00,2025-04-25T12:26:00,in_app_chat,en,bot_then_agent,ST07,payment-question,no,,no,,18,diagnose_2025
+T00256,CL035,U00841,2025-04-25T10:56:00,2025-05-05T11:06:00,in_app_chat,en,bot_then_agent,ST02,matching-block,yes,works_as_designed,no,3,29,diagnose_2025
+T00257,CL051,U01266,2025-04-25T14:26:00,2025-04-25T14:33:00,in_app_chat,en,bot_only,,e-invoice,no,,no,4,0,diagnose_2025
+T00258,CL057,U01403,2025-04-25T17:48:00,2025-04-28T19:20:00,in_app_chat,en,bot_then_agent,ST09,bank-details,no,,yes,4,17,diagnose_2025
+T00259,CL092,U02287,2025-04-27T11:37:00,2025-04-27T16:03:00,in_app_chat,en,bot_then_agent,ST03,e-invoice,no,,no,,8,diagnose_2025
+T00260,CL001,U00022,2025-04-27T13:32:00,2025-04-27T19:31:00,in_app_chat,de,bot_then_agent,ST01,urgent,no,,no,,36,diagnose_2025
+T00261,CL067,U01623,2025-04-27T14:38:00,2025-04-27T21:06:00,in_app_chat,en,bot_then_agent,ST10,permissions,no,,no,,26,diagnose_2025
+T00262,CL086,U02099,2025-04-28T11:34:00,2025-04-28T18:14:00,in_app_chat,en,bot_then_agent,ST09,approval-rules,no,,no,4,4,diagnose_2025
+T00263,CL046,U01173,2025-04-28T16:19:00,2025-04-29T10:37:00,in_app_chat,en,bot_then_agent,ST01,,no,,no,4,7,diagnose_2025
+T00264,CL023,U00527,2025-04-28T17:43:00,2025-04-28T23:27:00,in_app_chat,en,bot_then_agent,ST11,billing,no,,no,,23,diagnose_2025
+T00265,CL029,U00671,2025-04-28T18:53:00,2025-04-30T01:41:00,email,en,agent_only,ST09,billing,no,,no,3,38,diagnose_2025
+T00266,CL025,U00588,2025-04-29T09:13:00,2025-04-29T14:02:00,in_app_chat,en,bot_then_agent,ST04,matching-block,no,,no,2,18,diagnose_2025
+T00267,CL039,U00975,2025-04-29T10:37:00,2025-05-10T08:06:00,email,en,agent_only,ST02,datev-export,yes,works_as_designed,no,,32,diagnose_2025
+T00268,CL088,U02166,2025-04-29T14:06:00,2025-05-01T12:31:00,in_app_chat,en,bot_then_agent,ST04,datev-export,no,,yes,3,49,diagnose_2025
+T00269,CL039,U00988,2025-04-29T14:34:00,2025-05-05T09:00:00,in_app_chat,en,bot_then_agent,ST01,duplicate-invoice,yes,bug_confirmed,no,5,8,diagnose_2025
+T00270,CL060,U01473,2025-04-29T15:59:00,2025-05-01T23:44:00,in_app_chat,en,bot_then_agent,ST01,datev-export,no,,no,,22,diagnose_2025
+T00271,CL045,U01118,2025-04-29T16:22:00,2025-04-29T16:31:00,in_app_chat,en,bot_only,,,no,,no,5,0,diagnose_2025
+T00272,CL067,U01630,2025-04-29T18:11:00,2025-04-29T21:07:00,in_app_chat,en,bot_then_agent,ST10,approval-stuck,no,,no,,9,diagnose_2025
+T00273,CL093,U02317,2025-04-30T08:10:00,2025-04-30T15:56:00,email,en,agent_only,ST03,"invoice-data, bug",no,,no,,17,diagnose_2025
+T00274,CL082,U01988,2025-04-30T14:11:00,2025-04-30T14:19:00,in_app_chat,en,bot_only,,,no,,no,1,0,diagnose_2025
+T00275,CL042,U01050,2025-04-30T15:05:00,2025-05-01T10:11:00,email,en,agent_only,ST12,billing,no,,no,2,26,diagnose_2025
+T00276,CL039,U01004,2025-05-01T09:24:00,2025-05-06T11:40:00,email,de,agent_only,ST01,datev-export,no,,yes,,68,diagnose_2025
+T00277,CL003,U00044,2025-05-01T09:42:00,2025-05-06T11:58:00,in_app_chat,en,bot_then_agent,ST03,e-invoice,yes,bug_confirmed,no,4,5,diagnose_2025
+T00278,CL075,U01813,2025-05-02T09:45:00,2025-05-07T19:37:00,in_app_chat,en,bot_then_agent,ST01,e-invoice,yes,bug_confirmed,no,2,22,diagnose_2025
+T00279,CL019,U00446,2025-05-02T12:22:00,2025-05-02T16:30:00,in_app_chat,en,bot_then_agent,ST07,approval-stuck,no,,no,,33,diagnose_2025
+T00280,CL065,U01574,2025-05-02T13:19:00,2025-05-03T20:58:00,in_app_chat,en,bot_then_agent,ST07,"portal-login, how-to",no,,no,3,26,diagnose_2025
+T00281,CL068,U01639,2025-05-02T14:18:00,2025-05-02T15:42:00,in_app_chat,en,bot_then_agent,ST04,,no,,no,,34,diagnose_2025
+T00282,CL077,U01901,2025-05-02T14:42:00,2025-05-06T11:12:00,in_app_chat,en,bot_then_agent,ST01,bug,yes,bug_confirmed,no,2,21,diagnose_2025
+T00283,CL043,U01065,2025-05-02T17:12:00,2025-05-03T12:23:00,email,en,agent_only,ST02,,no,,no,,8,diagnose_2025
+T00284,CL067,U01607,2025-05-03T16:32:00,2025-05-04T06:50:00,email,en,agent_only,ST09,"payment-question, urgent",no,,no,,14,diagnose_2025
+T00285,CL068,U01673,2025-05-05T08:47:00,2025-05-05T09:04:00,in_app_chat,en,bot_only,,billing,no,,no,4,0,diagnose_2025
+T00286,CL003,U00056,2025-05-05T08:55:00,2025-05-05T09:11:00,in_app_chat,en,bot_only,,"duplicate-invoice, how-to",no,,no,2,0,diagnose_2025
+T00287,CL014,U00333,2025-05-05T13:40:00,2025-05-05T13:43:00,in_app_chat,en,bot_only,,e-invoice,no,,no,,0,diagnose_2025
+T00288,CL053,U01318,2025-05-05T18:08:00,2025-05-06T04:14:00,in_app_chat,en,bot_then_agent,ST09,billing,no,,no,4,15,diagnose_2025
+T00289,CL058,U01448,2025-05-05T18:35:00,2025-05-05T20:18:00,in_app_chat,en,bot_then_agent,ST11,,no,,no,2,7,diagnose_2025
+T00290,CL039,U00971,2025-05-07T16:46:00,2025-05-18T20:07:00,email,en,agent_only,ST11,free-text-request,yes,bug_confirmed,no,4,14,diagnose_2025
+T00291,CL041,U01038,2025-05-08T07:52:00,2025-05-08T07:57:00,in_app_chat,en,bot_only,,"permissions, urgent",no,,no,,0,diagnose_2025
+T00292,CL088,U02157,2025-05-08T10:06:00,2025-05-09T00:52:00,email,en,agent_only,ST04,,no,,no,,29,diagnose_2025
+T00293,CL020,U00465,2025-05-08T14:03:00,2025-05-08T14:14:00,in_app_chat,de,bot_only,,portal-login,no,,no,,0,diagnose_2025
+T00294,CL069,U01688,2025-05-08T14:04:00,2025-05-08T16:49:00,in_app_chat,en,bot_then_agent,ST09,,no,,no,,12,diagnose_2025
+T00295,CL073,U01790,2025-05-08T15:27:00,2025-05-18T14:28:00,in_app_chat,de,bot_then_agent,ST01,e-invoice,yes,bug_confirmed,yes,,25,diagnose_2025
+T00296,CL039,U01003,2025-05-12T10:13:00,2025-05-12T10:29:00,in_app_chat,en,bot_only,,portal-login,no,,no,,0,diagnose_2025
+T00297,CL051,U01261,2025-05-12T12:28:00,2025-05-12T12:36:00,in_app_chat,de,bot_only,,datev-export,no,,no,,0,diagnose_2025
+T00298,CL011,U00265,2025-05-12T17:44:00,2025-05-13T03:28:00,email,en,agent_only,ST04,e-invoice,no,,no,,8,diagnose_2025
+T00299,CL016,U00378,2025-05-12T18:07:00,2025-05-20T20:50:00,in_app_chat,en,bot_then_agent,ST11,payment-question,yes,works_as_designed,no,2,16,diagnose_2025
+T00300,CL063,U01528,2025-05-13T18:19:00,2025-05-18T20:34:00,email,en,agent_only,ST04,e-invoice,yes,bug_confirmed,no,4,11,diagnose_2025
+T00301,CL096,U02405,2025-05-14T08:12:00,2025-05-14T08:27:00,in_app_chat,en,bot_only,,approval-routing,no,,no,,0,diagnose_2025
+T00302,CL076,U01863,2025-05-14T09:08:00,2025-05-14T09:19:00,in_app_chat,de,bot_only,,free-text-request,no,,no,,0,diagnose_2025
+T00303,CL016,U00378,2025-05-14T14:18:00,2025-05-14T14:33:00,in_app_chat,en,bot_only,,portal-login,no,,no,4,0,diagnose_2025
+T00304,CL062,U01515,2025-05-14T16:59:00,2025-05-17T15:13:00,in_app_chat,en,bot_only,,portal-login,no,,yes,4,0,diagnose_2025
+T00305,CL080,U01950,2025-05-15T07:02:00,2025-05-15T10:10:00,in_app_chat,en,bot_then_agent,ST01,duplicate-invoice,no,,no,,20,diagnose_2025
+T00306,CL050,U01239,2025-05-15T12:19:00,2025-05-16T16:42:00,email,en,agent_only,ST04,invoice-data,no,,no,3,24,diagnose_2025
+T00307,CL044,U01091,2025-05-16T18:23:00,2025-05-19T20:23:00,email,en,agent_only,ST10,urgent,no,,yes,,6,diagnose_2025
+T00308,CL003,U00056,2025-05-16T18:50:00,2025-05-27T01:50:00,email,en,agent_only,ST02,duplicate-invoice,yes,bug_confirmed,no,4,22,diagnose_2025
+T00309,CL088,U02175,2025-05-17T07:31:00,2025-05-18T10:01:00,email,en,agent_only,ST10,permissions,no,,no,,36,diagnose_2025
+T00310,CL083,U02018,2025-05-18T17:31:00,2025-05-18T22:25:00,in_app_chat,en,bot_then_agent,ST08,,no,,no,4,5,diagnose_2025
+T00311,CL012,U00275,2025-05-19T08:49:00,2025-05-19T12:01:00,in_app_chat,de,bot_then_agent,ST03,matching-block,no,,no,4,11,diagnose_2025
+T00312,CL066,U01581,2025-05-19T11:33:00,2025-05-19T11:45:00,in_app_chat,en,bot_only,,portal-login,no,,no,4,0,diagnose_2025
+T00313,CL063,U01539,2025-05-19T12:14:00,2025-05-23T08:29:00,in_app_chat,en,bot_then_agent,ST01,duplicate-invoice,yes,bug_confirmed,no,,8,diagnose_2025
+T00314,CL050,U01245,2025-05-19T12:21:00,2025-05-19T12:35:00,in_app_chat,en,bot_only,,matching-block,no,,no,,0,diagnose_2025
+T00315,CL050,U01249,2025-05-19T13:14:00,2025-05-19T13:20:00,in_app_chat,en,bot_only,,"invoice-data, bug",no,,no,,0,diagnose_2025
+T00316,CL053,U01319,2025-05-19T13:43:00,2025-05-29T05:44:00,in_app_chat,en,bot_then_agent,ST01,,yes,bug_confirmed,no,,9,diagnose_2025
+T00317,CL076,U01834,2025-05-19T16:13:00,2025-05-19T16:22:00,in_app_chat,de,bot_only,,invoice-data,no,,no,4,0,diagnose_2025
+T00318,CL050,U01255,2025-05-19T17:42:00,2025-05-20T02:04:00,in_app_chat,en,bot_then_agent,ST11,"free-text-request, how-to",no,,no,,10,diagnose_2025
+T00319,CL022,U00501,2025-05-20T07:22:00,2025-05-22T03:54:00,in_app_chat,en,bot_only,,e-invoice,no,,yes,3,0,diagnose_2025
+T00320,CL007,U00146,2025-05-20T10:36:00,2025-05-30T00:24:00,in_app_chat,de,bot_then_agent,ST03,"e-invoice, urgent",yes,bug_confirmed,no,,13,diagnose_2025
+T00321,CL025,U00563,2025-05-20T11:10:00,2025-05-20T11:21:00,in_app_chat,en,bot_only,,free-text-request,no,,no,,0,diagnose_2025
+T00322,CL068,U01654,2025-05-20T11:47:00,2025-05-20T12:04:00,in_app_chat,de,bot_only,,payment-question,no,,no,3,0,diagnose_2025
+T00323,CL093,U02316,2025-05-20T13:42:00,2025-05-29T04:38:00,in_app_chat,en,bot_then_agent,ST03,datev-export,yes,bug_confirmed,no,,13,diagnose_2025
+T00324,CL025,U00588,2025-05-20T15:53:00,2025-05-20T16:03:00,in_app_chat,en,bot_only,,,no,,no,,0,diagnose_2025
+T00325,CL062,U01512,2025-05-20T17:33:00,2025-05-20T22:38:00,in_app_chat,en,bot_then_agent,ST10,payment-question,no,,no,2,31,diagnose_2025
+T00326,CL074,U01791,2025-05-21T14:03:00,2025-05-21T16:09:00,in_app_chat,de,bot_then_agent,ST01,datev-export,no,,no,3,20,diagnose_2025
+T00327,CL010,U00232,2025-05-21T16:27:00,2025-05-21T16:37:00,in_app_chat,de,bot_only,,,no,,no,,0,diagnose_2025
+T00328,CL033,U00780,2025-05-23T07:56:00,2025-05-24T13:56:00,email,en,agent_only,ST03,urgent,no,,no,4,7,diagnose_2025
+T00329,CL012,U00273,2025-05-23T08:09:00,2025-05-30T10:45:00,email,en,agent_only,ST03,e-invoice,yes,bug_confirmed,yes,4,11,diagnose_2025
+T00330,CL045,U01117,2025-05-23T08:32:00,2025-05-24T04:20:00,email,en,agent_only,ST07,billing,no,,no,,17,diagnose_2025
+T00331,CL087,U02141,2025-05-23T12:48:00,2025-05-23T13:03:00,in_app_chat,en,bot_only,,invoice-data,no,,no,,0,diagnose_2025
+T00332,CL032,U00767,2025-05-23T17:03:00,2025-06-04T03:37:00,email,de,agent_only,ST01,e-invoice,yes,bug_confirmed,yes,,23,diagnose_2025
+T00333,CL064,U01561,2025-05-24T13:34:00,2025-05-25T14:32:00,email,en,agent_only,ST03,"matching-block, how-to",no,,no,,16,diagnose_2025
+T00334,CL039,U00997,2025-05-25T11:31:00,2025-05-25T15:49:00,in_app_chat,en,bot_then_agent,ST04,,no,,no,,80,diagnose_2025
+T00335,CL053,U01321,2025-05-26T09:51:00,2025-05-26T10:03:00,in_app_chat,en,bot_only,,approval-routing,no,,no,5,0,diagnose_2025
+T00336,CL007,U00135,2025-05-27T09:49:00,2025-05-29T22:19:00,in_app_chat,en,bot_then_agent,ST08,permissions,no,,yes,5,9,diagnose_2025
+T00337,CL095,U02372,2025-05-27T09:52:00,2025-05-29T11:20:00,in_app_chat,de,bot_then_agent,ST10,approval-routing,no,,no,,35,diagnose_2025
+T00338,CL082,U01987,2025-05-27T12:20:00,2025-05-30T10:33:00,email,en,agent_only,ST04,datev-export,no,,no,2,21,diagnose_2025
+T00339,CL016,U00369,2025-05-27T15:04:00,2025-05-27T18:18:00,in_app_chat,de,bot_then_agent,ST01,,no,,no,,12,diagnose_2025
+T00340,CL009,U00181,2025-05-27T17:02:00,2025-06-01T00:30:00,in_app_chat,de,bot_then_agent,ST01,"e-invoice, bug",yes,bug_confirmed,no,,9,diagnose_2025
+T00341,CL083,U02023,2025-05-28T07:23:00,2025-05-28T11:35:00,in_app_chat,en,bot_then_agent,ST11,approval-stuck,no,,no,,14,diagnose_2025
+T00342,CL090,U02218,2025-05-28T09:52:00,2025-05-28T12:03:00,in_app_chat,en,bot_then_agent,ST04,,no,,no,3,11,diagnose_2025
+T00343,CL012,U00268,2025-05-28T11:15:00,2025-05-29T14:29:00,email,de,agent_only,ST10,portal-login,no,,no,,11,diagnose_2025
+T00344,CL021,U00491,2025-05-28T13:36:00,2025-05-28T17:01:00,in_app_chat,en,bot_then_agent,ST03,e-invoice,no,,no,5,7,diagnose_2025
+T00345,CL076,U01842,2025-05-28T13:39:00,2025-05-29T15:48:00,email,de,agent_only,ST03,e-invoice,no,,no,,25,diagnose_2025
+T00346,CL039,U00968,2025-05-28T15:14:00,2025-05-28T15:31:00,in_app_chat,de,bot_only,,duplicate-invoice,no,,no,,0,diagnose_2025
+T00347,CL092,U02293,2025-05-29T09:34:00,2025-05-29T09:38:00,in_app_chat,en,bot_only,,invoice-data,no,,no,3,0,diagnose_2025
+T00348,CL014,U00313,2025-05-29T10:34:00,2025-05-29T10:40:00,in_app_chat,en,bot_only,,e-invoice,no,,no,,0,diagnose_2025
+T00349,CL040,U01008,2025-05-30T09:26:00,2025-06-03T03:56:00,in_app_chat,en,bot_then_agent,ST04,invoice-data,yes,bug_confirmed,no,2,15,diagnose_2025
+T00350,CL014,U00336,2025-05-30T09:48:00,2025-05-30T10:04:00,in_app_chat,en,bot_only,,invoice-data,no,,no,,0,diagnose_2025
+T00351,CL074,U01797,2025-05-30T10:38:00,2025-05-30T12:36:00,in_app_chat,en,bot_then_agent,ST10,approval-stuck,no,,no,3,10,diagnose_2025
+T00352,CL046,U01167,2025-05-30T12:15:00,2025-06-08T13:37:00,in_app_chat,en,bot_then_agent,ST08,"portal-login, urgent",yes,bug_confirmed,yes,4,15,diagnose_2025
+T00353,CL046,U01150,2025-05-30T14:25:00,2025-05-30T20:16:00,in_app_chat,en,bot_then_agent,ST10,billing,no,,no,,12,diagnose_2025
+T00354,CL086,U02110,2025-05-30T15:27:00,2025-05-30T15:40:00,in_app_chat,de,bot_only,,"invoice-data, urgent",no,,no,,0,diagnose_2025
+T00355,CL052,U01292,2025-05-30T16:30:00,2025-06-04T16:03:00,email,en,agent_only,ST04,e-invoice,yes,bug_confirmed,no,3,5,diagnose_2025
+T00356,CL025,U00557,2025-05-30T17:00:00,2025-05-30T17:14:00,in_app_chat,de,bot_only,,setup,no,,no,5,0,diagnose_2025
+T00357,CL082,U02005,2025-05-31T07:47:00,2025-06-09T00:06:00,in_app_chat,en,bot_then_agent,ST12,approval-routing,yes,bug_confirmed,no,3,29,diagnose_2025
+T00358,CL063,U01536,2025-06-02T10:40:00,2025-06-02T12:23:00,in_app_chat,en,bot_then_agent,ST01,,no,,no,,10,diagnose_2025
+T00359,CL015,U00344,2025-06-02T10:58:00,2025-06-04T11:56:00,in_app_chat,en,bot_then_agent,ST11,billing,no,,yes,,16,diagnose_2025
+T00360,CL065,U01573,2025-06-02T12:03:00,2025-06-02T12:06:00,in_app_chat,en,bot_only,,permissions,no,,no,,0,diagnose_2025
+T00361,CL061,U01494,2025-06-02T13:29:00,2025-06-02T13:41:00,in_app_chat,en,bot_only,,urgent,no,,no,2,0,diagnose_2025
+T00362,CL044,U01084,2025-06-02T16:39:00,2025-06-09T22:21:00,email,en,agent_only,ST03,duplicate-invoice,yes,bug_confirmed,yes,1,15,diagnose_2025
+T00363,CL028,U00657,2025-06-02T17:27:00,2025-06-03T03:48:00,in_app_chat,de,bot_then_agent,ST01,e-invoice,no,,no,,12,diagnose_2025
+T00364,CL021,U00478,2025-06-02T17:47:00,2025-06-02T19:25:00,in_app_chat,en,bot_then_agent,ST12,billing,no,,no,4,22,diagnose_2025
+T00365,CL024,U00554,2025-06-03T09:04:00,2025-06-05T00:54:00,email,de,agent_only,ST03,,no,,no,4,17,diagnose_2025
+T00366,CL047,U01183,2025-06-03T11:13:00,2025-06-03T11:18:00,in_app_chat,en,bot_only,,"portal-login, how-to",no,,no,,0,diagnose_2025
+T00367,CL096,U02395,2025-06-03T17:48:00,2025-06-04T04:22:00,email,en,agent_only,ST10,billing,no,,no,,5,diagnose_2025
+T00368,CL091,U02267,2025-06-04T13:43:00,2025-06-07T05:27:00,email,en,agent_only,ST08,approval-stuck,no,,no,1,10,diagnose_2025
+T00369,CL088,U02166,2025-06-05T07:31:00,2025-06-05T08:44:00,in_app_chat,en,bot_then_agent,ST11,billing,no,,no,,14,diagnose_2025
+T00370,CL072,U01763,2025-06-05T08:19:00,2025-06-05T08:30:00,in_app_chat,en,bot_only,,e-invoice,no,,no,4,0,diagnose_2025
+T00371,CL083,U02021,2025-06-05T08:55:00,2025-06-05T15:28:00,in_app_chat,en,bot_then_agent,ST09,"approval-stuck, urgent",no,,no,4,8,diagnose_2025
+T00372,CL092,U02295,2025-06-05T10:00:00,2025-06-07T02:00:00,email,en,agent_only,ST01,"invoice-data, bug",no,,no,,28,diagnose_2025
+T00373,CL086,U02086,2025-06-05T11:13:00,2025-06-10T20:19:00,in_app_chat,de,bot_then_agent,ST10,approval-rules,yes,bug_confirmed,yes,2,40,diagnose_2025
+T00374,CL025,U00601,2025-06-05T13:28:00,2025-06-05T18:40:00,in_app_chat,en,bot_then_agent,ST08,,no,,no,5,9,diagnose_2025
+T00375,CL028,U00635,2025-06-05T14:05:00,2025-06-05T14:22:00,in_app_chat,en,bot_only,,approval-rules,no,,no,1,0,diagnose_2025
+T00376,CL096,U02400,2025-06-05T14:15:00,2025-06-05T18:40:00,in_app_chat,en,bot_then_agent,ST09,billing,no,,no,,22,diagnose_2025
+T00377,CL056,U01385,2025-06-06T07:41:00,2025-06-13T23:39:00,in_app_chat,en,bot_then_agent,ST01,,yes,bug_confirmed,no,4,12,diagnose_2025
+T00378,CL024,U00542,2025-06-06T08:17:00,2025-06-15T04:12:00,email,en,agent_only,ST02,e-invoice,yes,bug_confirmed,no,,80,diagnose_2025
+T00379,CL048,U01213,2025-06-06T11:45:00,2025-06-07T07:06:00,in_app_chat,en,bot_then_agent,ST07,"portal-login, urgent",no,,no,3,51,diagnose_2025
+T00380,CL003,U00050,2025-06-06T16:37:00,2025-06-15T21:11:00,in_app_chat,en,bot_then_agent,ST04,e-invoice,yes,bug_confirmed,no,,18,diagnose_2025
+T00381,CL057,U01424,2025-06-06T18:11:00,2025-06-06T18:25:00,in_app_chat,en,bot_only,,,no,,no,,0,diagnose_2025
+T00382,CL041,U01028,2025-06-09T07:07:00,2025-06-09T07:13:00,in_app_chat,en,bot_only,,invoice-data,no,,no,3,0,diagnose_2025
+T00383,CL063,U01539,2025-06-09T17:13:00,2025-06-09T17:20:00,in_app_chat,en,bot_only,,portal-login,no,,no,4,0,diagnose_2025
+T00384,CL017,U00384,2025-06-10T10:10:00,2025-06-10T10:14:00,in_app_chat,de,bot_only,,approval-rules,no,,no,,0,diagnose_2025
+T00385,CL025,U00591,2025-06-10T11:14:00,2025-06-11T05:01:00,email,en,agent_only,ST07,portal-login,no,,no,4,9,diagnose_2025
+T00386,CL063,U01536,2025-06-10T13:14:00,2025-06-12T07:56:00,in_app_chat,en,bot_then_agent,ST02,,no,,yes,2,10,diagnose_2025
+T00387,CL022,U00501,2025-06-10T16:09:00,2025-06-10T16:15:00,in_app_chat,en,bot_only,,bank-details,no,,no,3,0,diagnose_2025
+T00388,CL016,U00380,2025-06-10T18:53:00,2025-06-11T04:47:00,email,en,agent_only,ST03,setup,no,,no,,12,diagnose_2025
+T00389,CL038,U00930,2025-06-11T07:08:00,2025-06-12T09:46:00,email,en,agent_only,ST05,matching-block,no,,no,5,7,diagnose_2025
+T00390,CL088,U02174,2025-06-11T08:06:00,2025-06-11T13:00:00,in_app_chat,en,bot_then_agent,ST01,invoice-data,no,,no,,49,diagnose_2025
+T00391,CL044,U01099,2025-06-11T08:11:00,2025-06-11T08:26:00,in_app_chat,en,bot_only,,approval-routing,no,,no,5,0,diagnose_2025
+T00392,CL090,U02218,2025-06-11T12:02:00,2025-06-11T12:19:00,in_app_chat,en,bot_only,,e-invoice,no,,no,4,0,diagnose_2025
+T00393,CL092,U02293,2025-06-11T12:21:00,2025-06-13T07:11:00,email,en,agent_only,ST04,matching-block,no,,no,,10,diagnose_2025
+T00394,CL018,U00427,2025-06-11T14:21:00,2025-06-18T20:27:00,in_app_chat,de,bot_then_agent,ST03,matching-block,yes,works_as_designed,no,,10,diagnose_2025
+T00395,CL072,U01746,2025-06-11T17:23:00,2025-06-11T19:04:00,in_app_chat,en,bot_then_agent,ST07,approval-rules,no,,no,4,11,diagnose_2025
+T00396,CL086,U02111,2025-06-12T12:15:00,2025-06-12T12:20:00,in_app_chat,de,bot_only,,,no,,no,,0,diagnose_2025
+T00397,CL080,U01965,2025-06-12T15:29:00,2025-06-12T15:32:00,in_app_chat,de,bot_only,,bank-details,no,,no,3,0,diagnose_2025
+T00398,CL072,U01755,2025-06-12T16:50:00,2025-06-12T18:54:00,in_app_chat,en,bot_then_agent,ST11,,no,,no,4,11,diagnose_2025
+T00399,CL086,U02092,2025-06-12T17:13:00,2025-06-22T15:50:00,in_app_chat,en,bot_then_agent,ST12,,yes,bug_confirmed,no,4,9,diagnose_2025
+T00400,CL088,U02157,2025-06-13T16:34:00,2025-06-13T16:39:00,in_app_chat,en,bot_only,,approval-rules,no,,no,4,0,diagnose_2025
+T00401,CL003,U00053,2025-06-13T16:57:00,2025-06-13T17:14:00,in_app_chat,en,bot_only,,bug,no,,no,4,0,diagnose_2025
+T00402,CL038,U00948,2025-06-13T18:12:00,2025-06-13T21:18:00,in_app_chat,en,bot_then_agent,ST09,,no,,no,,3,diagnose_2025
+T00403,CL086,U02097,2025-06-13T18:58:00,2025-06-13T19:14:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,diagnose_2025
+T00404,CL034,U00836,2025-06-15T08:06:00,2025-06-15T08:11:00,in_app_chat,en,bot_only,,,no,,no,,0,diagnose_2025
+T00405,CL060,U01473,2025-06-15T14:26:00,2025-06-15T14:35:00,in_app_chat,en,bot_only,,,no,,no,,0,diagnose_2025
+T00406,CL064,U01558,2025-06-16T09:49:00,2025-06-16T09:53:00,in_app_chat,en,bot_only,,setup,no,,no,,0,diagnose_2025
+T00407,CL021,U00478,2025-06-16T11:08:00,2025-06-16T11:11:00,in_app_chat,en,bot_only,,"approval-rules, urgent",no,,no,,0,diagnose_2025
+T00408,CL053,U01319,2025-06-16T11:18:00,2025-06-16T11:22:00,in_app_chat,en,bot_only,,"invoice-data, urgent",no,,no,,0,diagnose_2025
+T00409,CL101,U02518,2025-06-16T16:18:00,2025-06-17T00:01:00,email,en,agent_only,ST10,portal-login,no,,no,5,22,diagnose_2025
+T00410,CL088,U02176,2025-06-16T16:23:00,2025-06-16T16:34:00,in_app_chat,en,bot_only,,e-invoice,no,,no,,0,diagnose_2025
+T00411,CL068,U01667,2025-06-16T16:36:00,2025-06-16T16:52:00,in_app_chat,en,bot_only,,"portal-login, how-to",no,,no,5,0,diagnose_2025
+T00412,CL029,U00704,2025-06-17T12:02:00,2025-06-17T12:12:00,in_app_chat,en,bot_only,,bank-details,no,,no,5,0,diagnose_2025
+T00413,CL101,U02531,2025-06-17T15:18:00,2025-06-19T14:16:00,email,en,agent_only,ST01,invoice-data,no,,yes,,44,diagnose_2025
+T00414,CL086,U02104,2025-06-18T11:41:00,2025-06-19T16:35:00,email,en,agent_only,ST09,billing,no,,no,,17,diagnose_2025
+T00415,CL084,U02043,2025-06-18T11:42:00,2025-06-18T16:40:00,in_app_chat,en,bot_then_agent,ST03,datev-export,no,,no,,13,diagnose_2025
+T00416,CL043,U01076,2025-06-18T13:42:00,2025-06-18T13:56:00,in_app_chat,en,bot_only,,approval-stuck,no,,no,,0,diagnose_2025
+T00417,CL023,U00527,2025-06-18T14:36:00,2025-06-18T18:20:00,in_app_chat,en,bot_then_agent,ST08,billing,no,,no,,13,diagnose_2025
+T00418,CL095,U02369,2025-06-19T08:07:00,2025-06-22T02:24:00,in_app_chat,en,bot_then_agent,ST10,permissions,no,,yes,,10,diagnose_2025
+T00419,CL067,U01603,2025-06-19T16:12:00,2025-06-19T16:25:00,in_app_chat,en,bot_only,,"approval-rules, urgent",no,,no,4,0,diagnose_2025
+T00420,CL085,U02075,2025-06-20T11:00:00,2025-06-20T16:10:00,in_app_chat,en,bot_then_agent,ST08,,no,,no,4,13,diagnose_2025
+T00421,CL014,U00342,2025-06-20T12:41:00,2025-06-20T12:52:00,in_app_chat,en,bot_only,,"approval-rules, urgent",no,,no,3,0,diagnose_2025
+T00422,CL101,U02531,2025-06-20T17:44:00,2025-06-24T22:33:00,email,en,agent_only,ST05,matching-block,yes,works_as_designed,no,2,37,diagnose_2025
+T00423,CL007,U00143,2025-06-22T14:17:00,2025-06-30T18:04:00,in_app_chat,de,bot_then_agent,ST05,e-invoice,yes,bug_confirmed,no,4,16,diagnose_2025
+T00424,CL084,U02035,2025-06-22T17:35:00,2025-06-23T15:23:00,email,en,agent_only,ST08,bank-details,no,,no,,16,diagnose_2025
+T00425,CL025,U00562,2025-06-23T11:14:00,2025-06-23T11:29:00,in_app_chat,en,bot_only,,approval-stuck,no,,no,4,0,diagnose_2025
+T00426,CL083,U02009,2025-06-23T11:32:00,2025-06-23T11:40:00,in_app_chat,en,bot_only,,,no,,no,4,0,diagnose_2025
+T00427,CL028,U00652,2025-06-23T14:41:00,2025-06-25T04:29:00,in_app_chat,en,bot_then_agent,ST03,other,no,,no,,13,diagnose_2025
+T00428,CL017,U00384,2025-06-23T14:47:00,2025-06-23T14:54:00,in_app_chat,de,bot_only,,approval-rules,no,,no,,0,diagnose_2025
+T00429,CL076,U01834,2025-06-24T13:08:00,2025-06-25T03:09:00,email,de,agent_only,ST03,,no,,no,5,18,diagnose_2025
+T00430,CL029,U00693,2025-06-24T15:27:00,2025-06-24T15:40:00,in_app_chat,en,bot_only,,permissions,no,,no,,0,diagnose_2025
+T00431,CL021,U00491,2025-06-24T15:34:00,2025-07-03T11:23:00,in_app_chat,en,bot_then_agent,ST02,other,yes,works_as_designed,no,,28,diagnose_2025
+T00432,CL076,U01860,2025-06-25T12:45:00,2025-07-04T13:40:00,email,en,agent_only,ST01,invoice-data,yes,bug_confirmed,no,,9,diagnose_2025
+T00433,CL067,U01603,2025-06-25T14:20:00,2025-06-26T17:30:00,email,en,agent_only,ST09,billing,no,,no,,19,diagnose_2025
+T00434,CL039,U00986,2025-06-25T16:52:00,2025-07-02T03:28:00,in_app_chat,en,bot_then_agent,ST04,bug,yes,works_as_designed,no,3,17,diagnose_2025
+T00435,CL080,U01949,2025-06-25T16:58:00,2025-07-04T21:40:00,in_app_chat,de,bot_then_agent,ST07,"approval-rules, bug",yes,bug_confirmed,no,4,18,diagnose_2025
+T00436,CL024,U00555,2025-06-25T17:03:00,2025-06-25T20:03:00,in_app_chat,en,bot_then_agent,ST07,portal-login,no,,no,,21,diagnose_2025
+T00437,CL093,U02316,2025-06-26T09:32:00,2025-06-26T09:41:00,in_app_chat,en,bot_only,,sap-sync,no,,no,3,0,diagnose_2025
+T00438,CL038,U00950,2025-06-26T10:04:00,2025-06-26T10:08:00,in_app_chat,en,bot_only,,approval-rules,no,,no,2,0,diagnose_2025
+T00439,CL042,U01055,2025-06-26T14:01:00,2025-06-26T14:08:00,in_app_chat,en,bot_only,,"e-invoice, urgent",no,,no,,0,diagnose_2025
+T00440,CL070,U01709,2025-06-26T16:42:00,2025-07-01T08:59:00,email,de,agent_only,ST05,e-invoice,yes,bug_confirmed,no,,25,diagnose_2025
+T00441,CL001,U00010,2025-06-26T18:14:00,2025-06-26T18:26:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,diagnose_2025
+T00442,CL019,U00435,2025-06-27T10:34:00,2025-07-03T14:00:00,in_app_chat,en,bot_then_agent,ST08,bank-details,yes,bug_confirmed,no,4,31,diagnose_2025
+T00443,CL043,U01082,2025-06-27T15:42:00,2025-06-28T13:18:00,in_app_chat,en,bot_then_agent,ST10,approval-rules,no,,no,3,13,diagnose_2025
+T00444,CL039,U00997,2025-06-27T18:22:00,2025-06-27T18:27:00,in_app_chat,en,bot_only,,"approval-rules, how-to",no,,no,3,0,diagnose_2025
+T00445,CL069,U01684,2025-06-28T14:19:00,2025-06-28T19:55:00,in_app_chat,en,bot_then_agent,ST03,,no,,no,,8,diagnose_2025
+T00446,CL066,U01594,2025-06-29T18:15:00,2025-06-29T21:33:00,in_app_chat,en,bot_then_agent,ST01,,no,,no,,16,diagnose_2025
+T00447,CL008,U00165,2025-06-30T08:32:00,2025-07-06T22:15:00,in_app_chat,en,bot_then_agent,ST12,portal-login,yes,bug_confirmed,no,,16,diagnose_2025
+T00448,CL050,U01247,2025-06-30T11:11:00,2025-07-06T10:18:00,email,en,agent_only,ST04,e-invoice,yes,bug_confirmed,no,,16,diagnose_2025
+T00449,CL017,U00410,2025-07-02T11:28:00,2025-07-03T03:31:00,email,en,agent_only,ST04,datev-export,no,,no,,22,diagnose_2025
+T00450,CL040,U01019,2025-07-02T11:56:00,2025-07-02T15:36:00,in_app_chat,en,bot_then_agent,ST12,approval-stuck,no,,no,3,8,diagnose_2025
+T00451,CL039,U00965,2025-07-02T12:25:00,2025-07-02T14:06:00,in_app_chat,en,bot_then_agent,ST05,"other, how-to",no,,no,,18,diagnose_2025
+T00452,CL063,U01523,2025-07-03T07:16:00,2025-07-03T10:37:00,in_app_chat,en,bot_then_agent,ST12,approval-rules,no,,no,3,18,diagnose_2025
+T00453,CL087,U02133,2025-07-03T09:21:00,2025-07-03T12:56:00,in_app_chat,en,bot_then_agent,ST08,approval-stuck,no,,no,,8,diagnose_2025
+T00454,CL041,U01039,2025-07-03T17:26:00,2025-07-03T20:59:00,in_app_chat,en,bot_then_agent,ST10,other,no,,no,,27,diagnose_2025
+T00455,CL033,U00799,2025-07-03T18:23:00,2025-07-11T04:02:00,in_app_chat,en,bot_then_agent,ST09,approval-rules,yes,works_as_designed,no,,27,diagnose_2025
+T00456,CL039,U00999,2025-07-04T08:26:00,2025-07-08T13:03:00,in_app_chat,en,bot_then_agent,ST04,duplicate-invoice,yes,bug_confirmed,no,,10,diagnose_2025
+T00457,CL102,U02551,2025-07-04T15:13:00,2025-07-04T23:24:00,in_app_chat,en,bot_then_agent,ST04,datev-export,no,,no,,36,diagnose_2025
+T00458,CL065,U01569,2025-07-06T17:03:00,2025-07-13T15:56:00,email,en,agent_only,ST09,approval-routing,yes,bug_confirmed,no,3,21,diagnose_2025
+T00459,CL071,U01739,2025-07-07T10:34:00,2025-07-08T13:14:00,email,de,agent_only,ST10,approval-rules,no,,no,,9,diagnose_2025
+T00460,CL045,U01110,2025-07-07T11:28:00,2025-07-10T06:01:00,in_app_chat,de,bot_only,,duplicate-invoice,no,,yes,,0,diagnose_2025
+T00461,CL009,U00191,2025-07-07T13:25:00,2025-07-16T10:01:00,in_app_chat,en,bot_then_agent,ST05,"e-invoice, bug",yes,bug_confirmed,no,4,8,diagnose_2025
+T00462,CL039,U00975,2025-07-07T13:39:00,2025-07-07T13:52:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,diagnose_2025
+T00463,CL084,U02046,2025-07-07T15:42:00,2025-07-07T18:56:00,in_app_chat,en,bot_then_agent,ST12,"approval-stuck, how-to",no,,no,4,9,diagnose_2025
+T00464,CL039,U00986,2025-07-08T09:52:00,2025-07-09T10:09:00,email,en,agent_only,ST01,invoice-data,no,,no,,26,diagnose_2025
+T00465,CL030,U00720,2025-07-08T12:35:00,2025-07-09T22:07:00,in_app_chat,en,bot_then_agent,ST11,approval-rules,no,,no,,26,diagnose_2025
+T00466,CL016,U00368,2025-07-08T16:07:00,2025-07-08T16:24:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,diagnose_2025
+T00467,CL056,U01397,2025-07-08T17:11:00,2025-07-09T00:00:00,in_app_chat,en,bot_then_agent,ST08,approval-stuck,no,,no,2,7,diagnose_2025
+T00468,CL010,U00241,2025-07-08T17:39:00,2025-07-15T14:56:00,in_app_chat,en,bot_then_agent,ST03,e-invoice,yes,bug_confirmed,no,4,14,diagnose_2025
+T00469,CL025,U00598,2025-07-08T17:42:00,2025-07-11T05:13:00,in_app_chat,de,bot_then_agent,ST10,approval-stuck,no,,yes,,17,diagnose_2025
+T00470,CL056,U01395,2025-07-09T08:39:00,2025-07-16T07:09:00,in_app_chat,en,bot_then_agent,ST05,"e-invoice, bug",yes,bug_confirmed,no,4,16,diagnose_2025
+T00471,CL003,U00058,2025-07-09T14:28:00,2025-07-09T14:31:00,in_app_chat,en,bot_only,,"e-invoice, urgent",no,,no,3,0,diagnose_2025
+T00472,CL092,U02297,2025-07-09T18:28:00,2025-07-09T21:17:00,in_app_chat,en,bot_then_agent,ST09,approval-stuck,no,,no,2,11,diagnose_2025
+T00473,CL084,U02048,2025-07-10T07:28:00,2025-07-10T07:33:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,diagnose_2025
+T00474,CL061,U01500,2025-07-10T09:20:00,2025-07-10T09:24:00,in_app_chat,en,bot_only,,e-invoice,no,,no,,0,diagnose_2025
+T00475,CL068,U01681,2025-07-10T09:25:00,2025-07-10T09:31:00,in_app_chat,en,bot_only,,approval-routing,no,,no,,0,diagnose_2025
+T00476,CL038,U00947,2025-07-10T14:38:00,2025-07-10T14:55:00,in_app_chat,de,bot_only,,e-invoice,no,,no,,0,diagnose_2025
+T00477,CL101,U02527,2025-07-10T18:07:00,2025-07-10T18:19:00,in_app_chat,en,bot_only,,bug,no,,no,,0,diagnose_2025
+T00478,CL035,U00851,2025-07-11T07:44:00,2025-07-11T12:00:00,in_app_chat,en,bot_then_agent,ST03,other,no,,no,4,9,diagnose_2025
+T00479,CL075,U01820,2025-07-11T09:26:00,2025-07-11T09:33:00,in_app_chat,en,bot_only,,"bank-details, how-to",no,,no,5,0,diagnose_2025
+T00480,CL045,U01130,2025-07-11T11:18:00,2025-07-11T12:12:00,in_app_chat,de,bot_then_agent,ST10,approval-stuck,no,,no,3,13,diagnose_2025
+T00481,CL094,U02338,2025-07-11T12:07:00,2025-07-12T07:32:00,email,en,agent_only,ST05,matching-block,no,,no,,20,diagnose_2025
+T00482,CL090,U02247,2025-07-11T13:04:00,2025-07-13T00:04:00,in_app_chat,en,bot_then_agent,ST11,free-text-request,no,,no,2,30,diagnose_2025
+T00483,CL094,U02348,2025-07-12T07:03:00,2025-07-12T07:13:00,in_app_chat,de,bot_only,,other,no,,no,4,0,diagnose_2025
+T00484,CL093,U02326,2025-07-14T09:01:00,2025-07-20T09:16:00,in_app_chat,en,bot_then_agent,ST10,"urgent, bug",yes,bug_confirmed,no,,50,diagnose_2025
+T00485,CL104,U02617,2025-07-14T10:07:00,2025-07-14T17:28:00,in_app_chat,de,bot_then_agent,ST03,datev-export,no,,no,1,15,diagnose_2025
+T00486,CL013,U00304,2025-07-14T10:45:00,2025-07-14T12:17:00,in_app_chat,en,bot_then_agent,ST04,,no,,no,,16,diagnose_2025
+T00487,CL064,U01551,2025-07-14T10:59:00,2025-07-19T04:25:00,in_app_chat,en,bot_then_agent,ST11,"approval-stuck, how-to",yes,works_as_designed,no,3,27,diagnose_2025
+T00488,CL021,U00499,2025-07-14T12:50:00,2025-07-14T13:03:00,in_app_chat,en,bot_only,,portal-login,no,,no,,0,diagnose_2025
+T00489,CL054,U01344,2025-07-14T12:54:00,2025-07-19T03:51:00,email,en,agent_only,ST12,free-text-request,no,,no,,43,diagnose_2025
+T00490,CL029,U00672,2025-07-14T18:04:00,2025-07-14T20:26:00,in_app_chat,en,bot_then_agent,ST05,invoice-data,no,,no,4,21,diagnose_2025
+T00491,CL076,U01844,2025-07-15T10:51:00,2025-07-15T11:08:00,in_app_chat,en,bot_only,,portal-login,no,,no,,0,diagnose_2025
+T00492,CL023,U00527,2025-07-15T11:01:00,2025-07-22T10:09:00,in_app_chat,en,bot_then_agent,ST08,"approval-rules, urgent",yes,bug_confirmed,no,,10,diagnose_2025
+T00493,CL068,U01672,2025-07-16T09:55:00,2025-07-16T12:12:00,in_app_chat,de,bot_then_agent,ST03,e-invoice,no,,no,,15,diagnose_2025
+T00494,CL056,U01386,2025-07-16T12:54:00,2025-07-16T13:02:00,in_app_chat,en,bot_only,,free-text-request,no,,no,5,0,diagnose_2025
+T00495,CL102,U02546,2025-07-17T08:06:00,2025-07-18T15:06:00,email,en,agent_only,ST12,permissions,no,,no,,8,diagnose_2025
+T00496,CL074,U01792,2025-07-17T16:35:00,2025-07-24T06:04:00,email,en,agent_only,ST04,setup,yes,works_as_designed,no,,22,diagnose_2025
+T00497,CL007,U00154,2025-07-18T12:00:00,2025-07-18T16:18:00,in_app_chat,de,bot_then_agent,ST07,,no,,no,,9,diagnose_2025
+T00498,CL050,U01260,2025-07-19T17:28:00,2025-07-19T23:01:00,in_app_chat,en,bot_then_agent,ST12,how-to,no,,no,,13,diagnose_2025
+T00499,CL086,U02111,2025-07-21T08:20:00,2025-07-21T08:29:00,in_app_chat,de,bot_only,,approval-rules,no,,no,,0,diagnose_2025
+T00500,CL040,U01025,2025-07-21T08:39:00,2025-07-22T02:42:00,in_app_chat,en,bot_then_agent,ST11,approval-stuck,no,,no,,8,diagnose_2025
+T00501,CL044,U01084,2025-07-21T11:40:00,2025-07-21T21:56:00,in_app_chat,en,bot_then_agent,ST02,matching-block,no,,no,,7,diagnose_2025
+T00502,CL063,U01536,2025-07-21T13:56:00,2025-07-21T14:05:00,in_app_chat,en,bot_only,,,no,,no,4,0,diagnose_2025
+T00503,CL102,U02554,2025-07-21T16:11:00,2025-07-31T01:14:00,email,en,agent_only,ST04,matching-block,yes,works_as_designed,no,3,17,diagnose_2025
+T00504,CL010,U00203,2025-07-22T07:40:00,2025-07-31T09:14:00,email,en,agent_only,ST01,invoice-data,yes,bug_confirmed,no,4,16,diagnose_2025
+T00505,CL093,U02323,2025-07-22T07:57:00,2025-07-22T09:46:00,in_app_chat,en,bot_then_agent,ST05,matching-block,no,,no,3,10,diagnose_2025
+T00506,CL041,U01027,2025-07-22T11:28:00,2025-07-22T11:42:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,diagnose_2025
+T00507,CL100,U02489,2025-07-22T15:55:00,2025-07-22T23:43:00,in_app_chat,en,bot_then_agent,ST11,other,no,,no,2,4,diagnose_2025
+T00508,CL023,U00536,2025-07-22T16:38:00,2025-07-22T23:57:00,in_app_chat,en,bot_then_agent,ST03,,no,,no,,4,diagnose_2025
+T00509,CL069,U01701,2025-07-23T07:32:00,2025-07-23T07:46:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,diagnose_2025
+T00510,CL037,U00901,2025-07-23T08:53:00,2025-07-23T09:10:00,in_app_chat,en,bot_only,,portal-login,no,,no,4,0,diagnose_2025
+T00511,CL037,U00907,2025-07-23T09:23:00,2025-07-23T09:32:00,in_app_chat,en,bot_only,,"free-text-request, how-to",no,,no,3,0,diagnose_2025
+T00512,CL030,U00720,2025-07-23T13:44:00,2025-07-23T13:57:00,in_app_chat,en,bot_only,,approval-rules,no,,no,3,0,diagnose_2025
+T00513,CL068,U01638,2025-07-23T14:02:00,2025-07-28T10:24:00,email,en,agent_only,ST09,billing,no,,yes,5,14,diagnose_2025
+T00514,CL077,U01896,2025-07-23T17:04:00,2025-07-23T21:45:00,in_app_chat,de,bot_then_agent,ST10,"portal-login, bug",no,,no,,18,diagnose_2025
+T00515,CL078,U01914,2025-07-23T17:06:00,2025-07-23T17:16:00,in_app_chat,de,bot_only,,payment-question,no,,no,,0,diagnose_2025
+T00516,CL088,U02174,2025-07-24T08:50:00,2025-07-24T13:33:00,in_app_chat,en,bot_then_agent,ST10,,no,,no,,69,diagnose_2025
+T00517,CL076,U01858,2025-07-24T09:12:00,2025-07-27T17:51:00,email,de,agent_only,ST05,duplicate-invoice,no,,yes,,23,diagnose_2025
+T00518,CL033,U00796,2025-07-24T10:40:00,2025-07-24T18:48:00,in_app_chat,en,bot_then_agent,ST10,approval-stuck,no,,no,,15,diagnose_2025
+T00519,CL077,U01899,2025-07-24T11:55:00,2025-08-02T16:05:00,in_app_chat,de,bot_then_agent,ST01,,yes,bug_confirmed,no,4,8,diagnose_2025
+T00520,CL066,U01594,2025-07-24T16:26:00,2025-07-27T06:05:00,in_app_chat,en,bot_only,,"setup, how-to",no,,yes,,0,diagnose_2025
+T00521,CL051,U01265,2025-07-25T08:00:00,2025-07-31T10:18:00,in_app_chat,en,bot_then_agent,ST05,e-invoice,yes,bug_confirmed,yes,1,14,diagnose_2025
+T00522,CL030,U00724,2025-07-25T09:20:00,2025-07-29T08:33:00,in_app_chat,de,bot_then_agent,ST05,,yes,bug_confirmed,no,4,16,diagnose_2025
+T00523,CL085,U02066,2025-07-25T12:02:00,2025-07-27T23:01:00,in_app_chat,de,bot_then_agent,ST10,"bug, urgent",no,,yes,3,26,diagnose_2025
+T00524,CL011,U00254,2025-07-25T14:08:00,2025-07-26T15:56:00,email,en,agent_only,ST10,billing,no,,no,,4,diagnose_2025
+T00525,CL034,U00804,2025-07-25T15:24:00,2025-07-25T15:29:00,in_app_chat,de,bot_only,,portal-login,no,,no,,0,diagnose_2025
+T00526,CL014,U00336,2025-07-25T15:35:00,2025-07-27T15:20:00,email,en,agent_only,ST02,,no,,no,,4,diagnose_2025
+T00527,CL070,U01709,2025-07-25T17:20:00,2025-07-25T17:35:00,in_app_chat,de,bot_only,,invoice-data,no,,no,5,0,diagnose_2025
+T00528,CL007,U00146,2025-07-25T17:45:00,2025-07-25T17:49:00,in_app_chat,de,bot_only,,,no,,no,,0,diagnose_2025
+T00529,CL054,U01351,2025-07-25T17:49:00,2025-07-25T20:05:00,in_app_chat,en,bot_then_agent,ST08,"approval-stuck, urgent",no,,no,3,7,diagnose_2025
+T00530,CL025,U00601,2025-07-28T07:13:00,2025-07-28T09:49:00,in_app_chat,en,bot_then_agent,ST10,"approval-rules, urgent",no,,no,,8,diagnose_2025
+T00531,CL021,U00495,2025-07-28T11:54:00,2025-07-28T13:18:00,in_app_chat,en,bot_then_agent,ST05,matching-block,no,,no,,14,diagnose_2025
+T00532,CL045,U01104,2025-07-28T12:00:00,2025-07-29T00:17:00,in_app_chat,en,bot_then_agent,ST10,approval-rules,no,,no,,7,diagnose_2025
+T00533,CL102,U02571,2025-07-28T16:56:00,2025-07-29T03:23:00,in_app_chat,de,bot_then_agent,ST10,how-to,no,,no,,8,diagnose_2025
+T00534,CL031,U00743,2025-07-28T17:35:00,2025-07-28T22:42:00,in_app_chat,en,bot_then_agent,ST07,approval-routing,no,,no,,27,diagnose_2025
+T00535,CL104,U02617,2025-07-29T07:01:00,2025-07-29T17:42:00,in_app_chat,de,bot_then_agent,ST05,datev-export,no,,no,,16,diagnose_2025
+T00536,CL032,U00771,2025-07-29T11:35:00,2025-07-31T07:31:00,in_app_chat,en,bot_then_agent,ST02,e-invoice,no,,no,4,33,diagnose_2025
+T00537,CL090,U02218,2025-07-29T15:05:00,2025-07-29T15:08:00,in_app_chat,en,bot_only,,duplicate-invoice,no,,no,3,0,diagnose_2025
+T00538,CL084,U02031,2025-07-29T15:54:00,2025-08-02T00:57:00,in_app_chat,en,bot_then_agent,ST01,datev-export,yes,works_as_designed,no,,65,diagnose_2025
+T00539,CL087,U02141,2025-07-30T14:35:00,2025-07-30T14:47:00,in_app_chat,en,bot_only,,"duplicate-invoice, bug",no,,no,,0,diagnose_2025
+T00540,CL043,U01073,2025-07-30T16:28:00,2025-07-30T16:41:00,in_app_chat,en,bot_only,,duplicate-invoice,no,,no,,0,diagnose_2025
+T00541,CL057,U01398,2025-07-30T17:47:00,2025-08-08T09:34:00,in_app_chat,de,bot_then_agent,ST01,datev-export,yes,bug_confirmed,no,5,17,diagnose_2025
+T00542,CL027,U00620,2025-07-30T18:31:00,2025-07-30T18:36:00,in_app_chat,en,bot_only,,approval-rules,no,,no,2,0,diagnose_2025
+T00543,CL021,U00489,2025-07-31T07:48:00,2025-08-05T17:34:00,in_app_chat,en,bot_then_agent,ST01,,yes,bug_confirmed,no,,28,diagnose_2025
+T00544,CL034,U00836,2025-07-31T08:42:00,2025-07-31T08:58:00,in_app_chat,en,bot_only,,portal-login,no,,no,3,0,diagnose_2025
+T00545,CL100,U02489,2025-07-31T10:38:00,2025-07-31T10:43:00,in_app_chat,en,bot_only,,approval-routing,no,,no,,0,diagnose_2025
+T00546,CL070,U01703,2025-07-31T12:38:00,2025-07-31T12:54:00,in_app_chat,de,bot_only,,,no,,no,4,0,diagnose_2025
+T00547,CL001,U00002,2025-07-31T17:07:00,2025-08-10T01:11:00,in_app_chat,en,bot_then_agent,ST04,,yes,bug_confirmed,yes,,23,diagnose_2025
+T00548,CL066,U01598,2025-08-01T07:34:00,2025-08-01T13:10:00,in_app_chat,en,bot_then_agent,ST11,approval-stuck,no,,no,,22,diagnose_2025
+T00549,CL099,U02475,2025-08-01T08:27:00,2025-08-03T04:05:00,in_app_chat,de,bot_then_agent,ST07,approval-routing,no,,no,,20,diagnose_2025
+T00550,CL027,U00620,2025-08-01T17:52:00,2025-08-03T22:12:00,in_app_chat,en,bot_only,,approval-rules,no,,yes,,0,diagnose_2025
+T00551,CL104,U02617,2025-08-04T08:32:00,2025-08-05T09:53:00,email,de,agent_only,ST03,datev-export,no,,no,5,11,diagnose_2025
+T00552,CL064,U01561,2025-08-04T08:38:00,2025-08-04T11:52:00,in_app_chat,en,bot_then_agent,ST06,matching-block,no,,no,1,13,diagnose_2025
+T00553,CL086,U02111,2025-08-04T08:55:00,2025-08-05T07:59:00,email,de,agent_only,ST10,billing,no,,no,4,16,diagnose_2025
+T00554,CL012,U00282,2025-08-04T08:59:00,2025-08-04T11:58:00,in_app_chat,en,bot_then_agent,ST10,"free-text-request, urgent",no,,no,,8,diagnose_2025
+T00555,CL057,U01398,2025-08-04T09:21:00,2025-08-04T09:36:00,in_app_chat,de,bot_only,,approval-rules,no,,no,,0,diagnose_2025
+T00556,CL058,U01437,2025-08-04T10:45:00,2025-08-04T11:53:00,in_app_chat,en,bot_then_agent,ST08,,no,,no,,9,diagnose_2025
+T00557,CL029,U00671,2025-08-04T12:08:00,2025-08-14T00:10:00,in_app_chat,en,bot_then_agent,ST08,"approval-rules, bug",yes,bug_confirmed,no,4,25,diagnose_2025
+T00558,CL014,U00328,2025-08-04T16:21:00,2025-08-04T16:32:00,in_app_chat,en,bot_only,,"e-invoice, how-to",no,,no,4,0,diagnose_2025
+T00559,CL029,U00712,2025-08-05T10:02:00,2025-08-05T14:04:00,in_app_chat,en,bot_then_agent,ST08,approval-stuck,no,,no,,14,diagnose_2025
+T00560,CL052,U01294,2025-08-05T11:54:00,2025-08-05T15:44:00,in_app_chat,de,bot_then_agent,ST10,"bug, urgent",no,,no,2,15,diagnose_2025
+T00561,CL029,U00688,2025-08-05T16:14:00,2025-08-13T14:06:00,in_app_chat,en,bot_then_agent,ST02,invoice-data,yes,bug_confirmed,no,,14,diagnose_2025
+T00562,CL021,U00495,2025-08-06T11:45:00,2025-08-06T12:02:00,in_app_chat,en,bot_only,,duplicate-invoice,no,,no,,0,diagnose_2025
+T00563,CL101,U02541,2025-08-06T13:39:00,2025-08-06T21:45:00,email,en,agent_only,ST06,matching-block,no,,no,,18,diagnose_2025
+T00564,CL102,U02551,2025-08-06T17:26:00,2025-08-11T13:23:00,in_app_chat,en,bot_then_agent,ST04,datev-export,yes,works_as_designed,no,3,23,diagnose_2025
+T00565,CL037,U00887,2025-08-07T16:26:00,2025-08-08T16:17:00,email,en,agent_only,ST09,approval-routing,no,,no,,18,diagnose_2025
+T00566,CL038,U00934,2025-08-07T16:27:00,2025-08-07T16:31:00,in_app_chat,en,bot_only,,portal-login,no,,no,,0,diagnose_2025
+T00567,CL103,U02591,2025-08-08T07:02:00,2025-08-08T21:48:00,email,en,agent_only,ST11,other,no,,no,,7,diagnose_2025
+T00568,CL061,U01506,2025-08-08T10:46:00,2025-08-08T13:32:00,in_app_chat,en,bot_then_agent,ST07,approval-stuck,no,,no,2,9,diagnose_2025
+T00569,CL079,U01934,2025-08-08T11:26:00,2025-08-14T08:42:00,email,en,agent_only,ST07,"approval-rules, urgent",yes,bug_confirmed,no,,6,diagnose_2025
+T00570,CL017,U00396,2025-08-08T12:24:00,2025-08-08T12:36:00,in_app_chat,de,bot_only,,payment-question,no,,no,3,0,diagnose_2025
+T00571,CL057,U01398,2025-08-11T09:18:00,2025-08-11T09:26:00,in_app_chat,de,bot_only,,approval-rules,no,,no,,0,diagnose_2025
+T00572,CL034,U00801,2025-08-11T14:55:00,2025-08-17T18:37:00,in_app_chat,de,bot_then_agent,ST01,,yes,works_as_designed,no,3,33,diagnose_2025
+T00573,CL046,U01151,2025-08-11T15:28:00,2025-08-11T15:42:00,in_app_chat,en,bot_only,,how-to,no,,no,,0,diagnose_2025
+T00574,CL043,U01076,2025-08-11T16:01:00,2025-08-11T19:48:00,in_app_chat,en,bot_then_agent,ST08,free-text-request,no,,no,4,13,diagnose_2025
+T00575,CL067,U01608,2025-08-11T18:35:00,2025-08-11T21:51:00,in_app_chat,en,bot_then_agent,ST10,payment-question,no,,no,3,11,diagnose_2025
+T00576,CL034,U00811,2025-08-12T07:53:00,2025-08-12T14:18:00,in_app_chat,en,bot_then_agent,ST11,approval-stuck,no,,no,3,19,diagnose_2025
+T00577,CL029,U00697,2025-08-12T08:23:00,2025-08-13T22:54:00,email,en,agent_only,ST02,,no,,no,4,22,diagnose_2025
+T00578,CL022,U00512,2025-08-12T11:23:00,2025-08-12T11:40:00,in_app_chat,en,bot_only,,free-text-request,no,,no,5,0,diagnose_2025
+T00579,CL011,U00246,2025-08-12T12:33:00,2025-08-12T12:49:00,in_app_chat,en,bot_only,,,no,,no,,0,diagnose_2025
+T00580,CL034,U00817,2025-08-13T07:44:00,2025-08-17T02:07:00,in_app_chat,en,bot_then_agent,ST03,,yes,bug_confirmed,no,,19,diagnose_2025
+T00581,CL012,U00268,2025-08-13T08:19:00,2025-08-13T22:38:00,email,de,agent_only,ST01,e-invoice,no,,no,,21,diagnose_2025
+T00582,CL095,U02361,2025-08-13T08:34:00,2025-08-13T10:30:00,in_app_chat,de,bot_then_agent,ST05,matching-block,no,,no,3,14,diagnose_2025
+T00583,CL052,U01293,2025-08-13T08:55:00,2025-08-13T09:12:00,in_app_chat,en,bot_only,,portal-login,no,,no,3,0,diagnose_2025
+T00584,CL041,U01039,2025-08-13T09:47:00,2025-08-13T10:03:00,in_app_chat,en,bot_only,,,no,,no,4,0,diagnose_2025
+T00585,CL077,U01873,2025-08-13T09:55:00,2025-08-13T09:58:00,in_app_chat,de,bot_only,,urgent,no,,no,,0,diagnose_2025
+T00586,CL101,U02527,2025-08-13T13:06:00,2025-08-17T13:34:00,email,en,agent_only,ST08,,no,,no,3,29,diagnose_2025
+T00587,CL007,U00134,2025-08-13T15:29:00,2025-08-17T15:15:00,in_app_chat,de,bot_then_agent,ST05,,yes,bug_confirmed,no,,15,diagnose_2025
+T00588,CL077,U01893,2025-08-13T16:08:00,2025-08-13T16:15:00,in_app_chat,en,bot_only,,approval-rules,no,,no,3,0,diagnose_2025
+T00589,CL102,U02558,2025-08-14T17:17:00,2025-08-14T18:41:00,in_app_chat,en,bot_then_agent,ST05,matching-block,no,,no,,14,diagnose_2025
+T00590,CL071,U01732,2025-08-15T10:09:00,2025-08-15T14:03:00,in_app_chat,en,bot_then_agent,ST10,"portal-login, how-to",no,,no,4,12,diagnose_2025
+T00591,CL101,U02509,2025-08-15T13:27:00,2025-08-16T17:15:00,email,de,agent_only,ST01,datev-export,no,,no,4,8,diagnose_2025
+T00592,CL038,U00929,2025-08-15T14:51:00,2025-08-23T03:44:00,email,de,agent_only,ST07,approval-rules,no,,yes,,17,diagnose_2025
+T00593,CL075,U01819,2025-08-15T16:10:00,2025-08-15T16:18:00,in_app_chat,de,bot_only,,approval-rules,no,,no,3,0,diagnose_2025
+T00594,CL076,U01841,2025-08-18T07:52:00,2025-08-18T11:54:00,in_app_chat,de,bot_then_agent,ST07,"approval-stuck, how-to",no,,no,3,11,diagnose_2025
+T00595,CL067,U01634,2025-08-18T09:28:00,2025-08-18T12:58:00,in_app_chat,en,bot_then_agent,ST11,approval-stuck,no,,no,4,15,diagnose_2025
+T00596,CL101,U02521,2025-08-18T09:59:00,2025-08-24T14:23:00,in_app_chat,en,bot_then_agent,ST11,,yes,works_as_designed,no,4,21,diagnose_2025
+T00597,CL054,U01348,2025-08-18T12:17:00,2025-08-18T12:29:00,in_app_chat,en,bot_only,,,no,,no,4,0,diagnose_2025
+T00598,CL068,U01673,2025-08-18T16:08:00,2025-08-22T09:30:00,in_app_chat,en,bot_then_agent,ST07,billing,yes,works_as_designed,no,,16,diagnose_2025
+T00599,CL048,U01215,2025-08-18T16:56:00,2025-08-18T17:12:00,in_app_chat,en,bot_only,,e-invoice,no,,no,,0,diagnose_2025
+T00600,CL041,U01047,2025-08-19T10:43:00,2025-08-19T10:56:00,in_app_chat,en,bot_only,,free-text-request,no,,no,3,0,diagnose_2025
+T00601,CL013,U00297,2025-08-19T11:32:00,2025-08-19T11:48:00,in_app_chat,en,bot_only,,bank-details,no,,no,5,0,diagnose_2025
+T00602,CL075,U01820,2025-08-19T12:14:00,2025-08-19T13:56:00,in_app_chat,en,bot_then_agent,ST05,,no,,no,,10,diagnose_2025
+T00603,CL102,U02559,2025-08-19T17:34:00,2025-08-20T02:22:00,in_app_chat,en,bot_then_agent,ST11,bank-details,no,,no,4,7,diagnose_2025
+T00604,CL089,U02205,2025-08-21T11:26:00,2025-08-21T11:33:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,diagnose_2025
+T00605,CL100,U02490,2025-08-22T08:17:00,2025-08-22T08:28:00,in_app_chat,en,bot_only,,"e-invoice, urgent",no,,no,5,0,diagnose_2025
+T00606,CL003,U00063,2025-08-22T12:56:00,2025-08-22T13:10:00,in_app_chat,en,bot_only,,e-invoice,no,,no,4,0,diagnose_2025
+T00607,CL102,U02584,2025-08-22T14:14:00,2025-08-22T16:33:00,in_app_chat,en,bot_then_agent,ST08,permissions,no,,no,,4,diagnose_2025
+T00608,CL017,U00389,2025-08-22T18:44:00,2025-08-22T18:55:00,in_app_chat,en,bot_only,,bank-details,no,,no,,0,diagnose_2025
+T00609,CL101,U02531,2025-08-25T08:48:00,2025-08-25T12:19:00,in_app_chat,en,bot_then_agent,ST01,matching-block,no,,no,,10,diagnose_2025
+T00610,CL007,U00144,2025-08-25T09:03:00,2025-08-25T16:52:00,in_app_chat,de,bot_then_agent,ST10,bank-details,no,,no,,6,diagnose_2025
+T00611,CL103,U02594,2025-08-25T09:48:00,2025-08-25T12:46:00,in_app_chat,en,bot_then_agent,ST12,approval-stuck,no,,no,4,7,diagnose_2025
+T00612,CL067,U01637,2025-08-25T18:12:00,2025-08-30T00:50:00,in_app_chat,en,bot_then_agent,ST03,,yes,bug_confirmed,no,2,19,diagnose_2025
+T00613,CL069,U01700,2025-08-26T11:10:00,2025-08-26T12:11:00,in_app_chat,en,bot_then_agent,ST11,"approval-stuck, how-to",no,,no,3,5,diagnose_2025
+T00614,CL070,U01713,2025-08-26T15:25:00,2025-08-26T15:36:00,in_app_chat,en,bot_only,,matching-block,no,,no,,0,diagnose_2025
+T00615,CL074,U01801,2025-08-26T15:37:00,2025-08-26T21:09:00,in_app_chat,en,bot_then_agent,ST07,payment-question,no,,no,5,10,diagnose_2025
+T00616,CL080,U01966,2025-08-27T08:25:00,2025-09-02T06:32:00,email,en,agent_only,ST12,approval-rules,yes,bug_confirmed,no,,29,diagnose_2025
+T00617,CL026,U00613,2025-08-27T08:31:00,2025-08-27T08:43:00,in_app_chat,de,bot_only,,urgent,no,,no,,0,diagnose_2025
+T00618,CL093,U02316,2025-08-27T12:20:00,2025-08-27T12:29:00,in_app_chat,en,bot_only,,datev-export,no,,no,4,0,diagnose_2025
+T00619,CL012,U00272,2025-08-27T14:43:00,2025-08-31T12:51:00,in_app_chat,en,bot_then_agent,ST05,"e-invoice, bug",yes,bug_confirmed,no,,6,diagnose_2025
+T00620,CL039,U00993,2025-08-27T14:45:00,2025-08-27T14:57:00,in_app_chat,en,bot_only,,approval-rules,no,,no,5,0,diagnose_2025
+T00621,CL103,U02611,2025-08-27T16:49:00,2025-08-29T02:52:00,email,en,agent_only,ST08,,no,,no,4,12,diagnose_2025
+T00622,CL033,U00779,2025-08-27T18:14:00,2025-08-27T21:08:00,in_app_chat,en,bot_then_agent,ST09,approval-rules,no,,no,3,7,diagnose_2025
+T00623,CL006,U00116,2025-08-27T18:24:00,2025-08-27T18:32:00,in_app_chat,de,bot_only,,datev-export,no,,no,,0,diagnose_2025
+T00624,CL082,U01987,2025-08-28T15:00:00,2025-08-28T15:15:00,in_app_chat,en,bot_only,,"approval-rules, how-to",no,,no,,0,diagnose_2025
+T00625,CL001,U00021,2025-08-28T17:46:00,2025-08-28T23:19:00,in_app_chat,de,bot_then_agent,ST07,"bug, how-to",no,,no,2,10,diagnose_2025
+T00626,CL090,U02243,2025-08-28T17:51:00,2025-08-28T21:16:00,in_app_chat,en,bot_then_agent,ST07,"portal-login, how-to",no,,no,4,18,diagnose_2025
+T00627,CL102,U02551,2025-08-29T07:44:00,2025-08-31T01:45:00,in_app_chat,en,bot_only,,datev-export,no,,yes,,0,diagnose_2025
+T00628,CL017,U00384,2025-08-29T16:30:00,2025-08-29T16:36:00,in_app_chat,de,bot_only,,,no,,no,,0,diagnose_2025
+T00629,CL095,U02377,2025-08-31T11:14:00,2025-08-31T13:12:00,in_app_chat,en,bot_then_agent,ST12,,no,,no,,9,diagnose_2025
+T00630,CL011,U00256,2025-09-01T08:50:00,2025-09-01T09:01:00,in_app_chat,en,bot_only,,free-text-request,no,,no,4,0,diagnose_2025
+T00631,CL100,U02499,2025-09-01T13:37:00,2025-09-01T21:52:00,in_app_chat,en,bot_then_agent,ST11,permissions,no,,no,,9,diagnose_2025
+T00632,CL079,U01934,2025-09-01T14:53:00,2025-09-01T15:00:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,diagnose_2025
+T00633,CL031,U00749,2025-09-01T17:32:00,2025-09-01T20:16:00,in_app_chat,en,bot_then_agent,ST10,approval-stuck,no,,no,1,9,diagnose_2025
+T00634,CL075,U01816,2025-09-01T17:56:00,2025-09-01T18:11:00,in_app_chat,de,bot_only,,bank-details,no,,no,,0,diagnose_2025
+T00635,CL100,U02489,2025-09-02T10:13:00,2025-09-02T17:56:00,email,en,agent_only,ST01,sap-sync,no,,no,2,20,diagnose_2025
+T00636,CL067,U01621,2025-09-02T11:00:00,2025-09-02T17:30:00,in_app_chat,en,bot_then_agent,ST11,,no,,no,,6,diagnose_2025
+T00637,CL100,U02481,2025-09-02T11:24:00,2025-09-06T14:50:00,email,en,agent_only,ST01,,yes,works_as_designed,no,,17,diagnose_2025
+T00638,CL089,U02205,2025-09-02T13:41:00,2025-09-11T11:08:00,in_app_chat,en,bot_then_agent,ST04,"datev-export, bug",yes,bug_confirmed,no,,18,diagnose_2025
+T00639,CL068,U01669,2025-09-02T15:25:00,2025-09-02T21:00:00,in_app_chat,en,bot_then_agent,ST06,matching-block,no,,no,,23,diagnose_2025
+T00640,CL098,U02452,2025-09-02T16:58:00,2025-09-02T17:03:00,in_app_chat,en,bot_only,,free-text-request,no,,no,4,0,diagnose_2025
+T00641,CL104,U02617,2025-09-02T17:44:00,2025-09-07T04:09:00,in_app_chat,de,bot_then_agent,ST01,datev-export,yes,works_as_designed,no,,32,diagnose_2025
+T00642,CL100,U02480,2025-09-02T18:01:00,2025-09-02T22:48:00,in_app_chat,de,bot_then_agent,ST01,how-to,no,,no,,29,diagnose_2025
+T00643,CL006,U00131,2025-09-03T08:06:00,2025-09-03T08:22:00,in_app_chat,de,bot_only,,"e-invoice, urgent",no,,no,,0,diagnose_2025
+T00644,CL064,U01561,2025-09-03T08:22:00,2025-09-07T22:37:00,email,en,agent_only,ST04,e-invoice,yes,bug_confirmed,no,5,15,diagnose_2025
+T00645,CL088,U02157,2025-09-03T08:29:00,2025-09-03T08:35:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,diagnose_2025
+T00646,CL098,U02428,2025-09-03T11:40:00,2025-09-08T09:04:00,in_app_chat,en,bot_then_agent,ST01,"sap-sync, urgent",yes,bug_confirmed,no,3,22,diagnose_2025
+T00647,CL090,U02247,2025-09-03T11:56:00,2025-09-04T03:46:00,in_app_chat,en,bot_then_agent,ST11,free-text-request,no,,no,2,21,diagnose_2025
+T00648,CL029,U00675,2025-09-03T16:10:00,2025-09-03T18:36:00,in_app_chat,en,bot_then_agent,ST07,,no,,no,3,10,diagnose_2025
+T00649,CL100,U02489,2025-09-03T17:25:00,2025-09-04T00:04:00,in_app_chat,en,bot_then_agent,ST06,sap-sync,no,,no,,33,diagnose_2025
+T00650,CL100,U02489,2025-09-04T16:35:00,2025-09-04T16:44:00,in_app_chat,en,bot_only,,sap-sync,no,,no,,0,diagnose_2025
+T00651,CL100,U02489,2025-09-04T16:37:00,2025-09-04T16:51:00,in_app_chat,en,bot_only,,"sap-sync, urgent",no,,no,,0,diagnose_2025
+T00652,CL101,U02514,2025-09-05T08:24:00,2025-09-07T21:47:00,email,en,agent_only,ST07,"setup, urgent",no,,no,3,47,diagnose_2025
+T00653,CL103,U02607,2025-09-05T09:01:00,2025-09-05T10:49:00,in_app_chat,en,bot_then_agent,ST11,approval-stuck,no,,no,4,12,diagnose_2025
+T00654,CL100,U02496,2025-09-05T11:00:00,2025-09-05T11:04:00,in_app_chat,de,bot_only,,sap-sync,no,,no,5,0,diagnose_2025
+T00655,CL075,U01824,2025-09-05T12:34:00,2025-09-05T19:51:00,in_app_chat,de,bot_then_agent,ST10,free-text-request,no,,no,2,24,diagnose_2025
+T00656,CL090,U02234,2025-09-05T12:58:00,2025-09-05T13:03:00,in_app_chat,en,bot_only,,bank-details,no,,no,,0,diagnose_2025
+T00657,CL089,U02202,2025-09-05T14:16:00,2025-09-07T03:05:00,in_app_chat,en,bot_then_agent,ST07,"payment-question, urgent",no,,no,1,22,diagnose_2025
+T00658,CL063,U01524,2025-09-05T16:56:00,2025-09-05T17:12:00,in_app_chat,en,bot_only,,matching-block,no,,no,5,0,diagnose_2025
+T00659,CL070,U01723,2025-09-05T17:52:00,2025-09-14T18:29:00,email,en,agent_only,ST11,"approval-routing, bug",yes,bug_confirmed,yes,2,36,diagnose_2025
+T00660,CL001,U00023,2025-09-08T08:08:00,2025-09-08T11:30:00,in_app_chat,en,bot_then_agent,ST08,approval-stuck,no,,no,3,7,diagnose_2025
+T00661,CL048,U01214,2025-09-08T11:27:00,2025-09-08T11:33:00,in_app_chat,en,bot_only,,approval-routing,no,,no,4,0,diagnose_2025
+T00662,CL028,U00635,2025-09-08T15:11:00,2025-09-16T09:24:00,in_app_chat,en,bot_then_agent,ST12,permissions,yes,bug_confirmed,yes,1,41,diagnose_2025
+T00663,CL059,U01452,2025-09-08T18:12:00,2025-09-08T18:23:00,in_app_chat,de,bot_only,,e-invoice,no,,no,2,0,diagnose_2025
+T00664,CL096,U02390,2025-09-09T07:42:00,2025-09-09T07:46:00,in_app_chat,en,bot_only,,approval-rules,no,,no,2,0,diagnose_2025
+T00665,CL105,U02652,2025-09-09T11:17:00,2025-09-10T22:40:00,in_app_chat,en,bot_then_agent,ST02,,no,,no,3,58,diagnose_2025
+T00666,CL069,U01701,2025-09-09T11:54:00,2025-09-19T10:47:00,email,en,agent_only,ST03,"sap-sync, bug",yes,bug_confirmed,no,4,23,diagnose_2025
+T00667,CL102,U02558,2025-09-10T09:37:00,2025-09-20T01:21:00,email,en,agent_only,ST02,"matching-block, urgent",yes,works_as_designed,no,,46,diagnose_2025
+T00668,CL071,U01739,2025-09-10T13:18:00,2025-09-10T13:27:00,in_app_chat,de,bot_only,,sap-sync,no,,no,,0,diagnose_2025
+T00669,CL007,U00133,2025-09-11T08:09:00,2025-09-17T20:12:00,in_app_chat,en,bot_then_agent,ST02,sap-sync,yes,bug_confirmed,no,3,16,diagnose_2025
+T00670,CL027,U00625,2025-09-11T11:11:00,2025-09-11T11:22:00,in_app_chat,de,bot_only,,"e-invoice, how-to",no,,no,,0,diagnose_2025
+T00671,CL041,U01031,2025-09-12T08:54:00,2025-09-21T08:01:00,in_app_chat,en,bot_then_agent,ST10,"payment-question, how-to",yes,works_as_designed,no,,21,diagnose_2025
+T00672,CL105,U02640,2025-09-12T11:34:00,2025-09-20T21:35:00,in_app_chat,en,bot_then_agent,ST12,approval-routing,yes,works_as_designed,no,2,23,diagnose_2025
+T00673,CL082,U02006,2025-09-12T15:23:00,2025-09-12T21:00:00,in_app_chat,en,bot_then_agent,ST07,"approval-rules, urgent",no,,no,4,9,diagnose_2025
+T00674,CL084,U02050,2025-09-12T17:08:00,2025-09-21T18:17:00,email,en,agent_only,ST05,invoice-data,yes,bug_confirmed,no,3,31,diagnose_2025
+T00675,CL077,U01903,2025-09-14T09:57:00,2025-09-14T10:07:00,in_app_chat,en,bot_only,,"approval-rules, how-to",no,,no,2,0,diagnose_2025
+T00676,CL064,U01559,2025-09-15T08:06:00,2025-09-15T08:18:00,in_app_chat,en,bot_only,,,no,,no,5,0,diagnose_2025
+T00677,CL027,U00620,2025-09-15T11:49:00,2025-09-30T06:15:00,in_app_chat,en,bot_then_agent,ST02,datev-export,yes,bug_confirmed,yes,,124,diagnose_2025
+T00678,CL063,U01538,2025-09-15T13:04:00,2025-09-15T13:08:00,in_app_chat,en,bot_only,,"free-text-request, urgent",no,,no,4,0,diagnose_2025
+T00679,CL098,U02428,2025-09-15T13:27:00,2025-09-15T17:32:00,in_app_chat,en,bot_then_agent,ST06,"setup, urgent",no,,no,4,33,diagnose_2025
+T00680,CL044,U01083,2025-09-15T14:52:00,2025-09-16T21:11:00,in_app_chat,en,bot_then_agent,ST10,"approval-rules, how-to",no,,yes,,10,diagnose_2025
+T00681,CL054,U01336,2025-09-16T07:49:00,2025-09-26T00:21:00,email,en,agent_only,ST04,"e-invoice, urgent",yes,bug_confirmed,no,,79,diagnose_2025
+T00682,CL069,U01701,2025-09-16T10:35:00,2025-09-16T10:49:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,diagnose_2025
+T00683,CL029,U00672,2025-09-16T12:47:00,2025-09-16T12:53:00,in_app_chat,en,bot_only,,e-invoice,no,,no,,0,diagnose_2025
+T00684,CL093,U02316,2025-09-16T15:36:00,2025-09-22T11:36:00,in_app_chat,en,bot_then_agent,ST09,approval-rules,yes,bug_confirmed,no,,18,diagnose_2025
+T00685,CL104,U02629,2025-09-16T16:07:00,2025-09-16T21:31:00,in_app_chat,de,bot_then_agent,ST10,,no,,no,,12,diagnose_2025
+T00686,CL105,U02652,2025-09-16T16:39:00,2025-09-19T15:46:00,email,en,agent_only,ST05,"sap-sync, urgent",no,,no,,68,diagnose_2025
+T00687,CL011,U00261,2025-09-17T07:06:00,2025-09-17T07:13:00,in_app_chat,en,bot_only,,portal-login,no,,no,,0,diagnose_2025
+T00688,CL045,U01123,2025-09-17T08:28:00,2025-09-23T09:57:00,email,en,agent_only,ST06,e-invoice,yes,bug_confirmed,no,,51,diagnose_2025
+T00689,CL062,U01507,2025-09-17T12:04:00,2025-09-17T12:18:00,in_app_chat,en,bot_only,,sap-sync,no,,no,,0,diagnose_2025
+T00690,CL047,U01175,2025-09-17T17:10:00,2025-09-17T17:19:00,in_app_chat,de,bot_only,,"permissions, how-to",no,,no,3,0,diagnose_2025
+T00691,CL062,U01507,2025-09-18T13:18:00,2025-09-27T00:23:00,in_app_chat,en,bot_then_agent,ST03,sap-sync,yes,bug_confirmed,no,,19,diagnose_2025
+T00692,CL102,U02584,2025-09-18T14:23:00,2025-09-20T21:54:00,in_app_chat,en,bot_then_agent,ST08,permissions,no,,no,,36,diagnose_2025
+T00693,CL066,U01580,2025-09-18T16:43:00,2025-09-18T16:54:00,in_app_chat,en,bot_only,,"permissions, urgent",no,,no,4,0,diagnose_2025
+T00694,CL048,U01201,2025-09-19T07:27:00,2025-09-19T07:36:00,in_app_chat,en,bot_only,,"sap-sync, bug",no,,no,,0,diagnose_2025
+T00695,CL100,U02489,2025-09-19T07:40:00,2025-09-22T21:14:00,email,en,agent_only,ST05,sap-sync,no,,no,2,60,diagnose_2025
+T00696,CL032,U00766,2025-09-19T12:57:00,2025-09-19T13:00:00,in_app_chat,en,bot_only,,,no,,no,,0,diagnose_2025
+T00697,CL064,U01554,2025-09-19T16:56:00,2025-09-25T04:54:00,in_app_chat,de,bot_then_agent,ST03,duplicate-invoice,yes,bug_confirmed,no,,5,diagnose_2025
+T00698,CL065,U01562,2025-09-20T15:02:00,2025-09-20T15:08:00,in_app_chat,en,bot_only,,"approval-rules, how-to",no,,no,3,0,diagnose_2025
+T00699,CL023,U00534,2025-09-20T15:18:00,2025-09-20T15:28:00,in_app_chat,en,bot_only,,portal-login,no,,no,4,0,diagnose_2025
+T00700,CL005,U00098,2025-09-21T18:53:00,2025-09-22T05:41:00,in_app_chat,en,bot_then_agent,ST04,"invoice-data, urgent",no,,no,4,20,diagnose_2025
+T00701,CL024,U00554,2025-09-22T12:02:00,2025-09-22T12:17:00,in_app_chat,de,bot_only,,portal-login,no,,no,5,0,diagnose_2025
+T00702,CL043,U01065,2025-09-22T13:39:00,2025-09-22T23:08:00,in_app_chat,en,bot_then_agent,ST06,"invoice-data, bug",no,,no,5,25,diagnose_2025
+T00703,CL098,U02438,2025-09-22T16:52:00,2025-09-22T20:36:00,in_app_chat,en,bot_then_agent,ST02,,no,,no,3,21,diagnose_2025
+T00704,CL029,U00671,2025-09-23T09:11:00,2025-10-02T15:26:00,in_app_chat,en,bot_then_agent,ST04,sap-sync,yes,bug_confirmed,no,3,16,diagnose_2025
+T00705,CL058,U01437,2025-09-23T09:24:00,2025-09-23T10:19:00,in_app_chat,en,bot_then_agent,ST12,how-to,no,,no,,55,diagnose_2025
+T00706,CL072,U01758,2025-09-24T18:37:00,2025-09-24T18:53:00,in_app_chat,de,bot_only,,duplicate-invoice,no,,no,,0,diagnose_2025
+T00707,CL088,U02166,2025-09-25T08:52:00,2025-10-06T19:57:00,in_app_chat,en,bot_then_agent,ST12,,yes,bug_confirmed,no,,44,diagnose_2025
+T00708,CL109,U02731,2025-09-25T09:41:00,2025-09-28T10:04:00,email,en,agent_only,ST03,matching-block,no,,yes,,15,diagnose_2025
+T00709,CL044,U01091,2025-09-25T11:11:00,2025-09-25T12:33:00,in_app_chat,en,bot_then_agent,ST05,,no,,no,,19,diagnose_2025
+T00710,CL020,U00456,2025-09-26T10:59:00,2025-09-26T11:11:00,in_app_chat,en,bot_only,,sap-sync,no,,no,,0,diagnose_2025
+T00711,CL098,U02428,2025-09-26T16:05:00,2025-09-26T16:22:00,in_app_chat,en,bot_only,,,no,,no,1,0,diagnose_2025
+T00712,CL053,U01304,2025-09-26T16:17:00,2025-09-27T03:14:00,email,en,agent_only,ST03,e-invoice,no,,no,4,10,diagnose_2025
+T00713,CL006,U00120,2025-09-27T17:38:00,2025-10-07T17:15:00,in_app_chat,de,bot_then_agent,ST10,payment-question,yes,bug_confirmed,no,,16,diagnose_2025
+T00714,CL078,U01913,2025-09-28T07:13:00,2025-09-28T07:16:00,in_app_chat,de,bot_only,,"sap-sync, bug",no,,no,,0,diagnose_2025
+T00715,CL105,U02652,2025-09-28T17:52:00,2025-09-28T19:01:00,in_app_chat,en,bot_then_agent,ST03,sap-sync,no,,no,,22,diagnose_2025
+T00716,CL061,U01490,2025-09-29T13:56:00,2025-09-29T14:08:00,in_app_chat,en,bot_only,,,no,,no,2,0,diagnose_2025
+T00717,CL092,U02298,2025-09-29T17:27:00,2025-09-29T17:33:00,in_app_chat,en,bot_only,,sap-sync,no,,no,5,0,diagnose_2025
+T00718,CL070,U01703,2025-09-29T18:30:00,2025-10-11T21:32:00,in_app_chat,de,bot_then_agent,ST05,"invoice-data, bug",yes,bug_confirmed,yes,,23,diagnose_2025
+T00719,CL062,U01507,2025-09-30T13:36:00,2025-09-30T14:47:00,in_app_chat,en,bot_then_agent,ST02,sap-sync,no,,no,,35,diagnose_2025
+T00720,CL062,U01507,2025-09-30T16:10:00,2025-09-30T16:20:00,in_app_chat,en,bot_only,,approval-stuck,no,,no,4,0,diagnose_2025
+T00721,CL047,U01185,2025-09-30T17:26:00,2025-09-30T17:29:00,in_app_chat,en,bot_only,,bank-details,no,,no,,0,diagnose_2025
+T00722,CL056,U01384,2025-09-30T18:09:00,2025-09-30T18:17:00,in_app_chat,en,bot_only,,"e-invoice, bug",no,,no,4,0,diagnose_2025
+T00723,CL019,U00444,2025-10-01T10:36:00,2025-10-02T07:38:00,email,en,agent_only,ST11,approval-stuck,no,,no,5,18,diagnose_2025
+T00724,CL002,U00027,2025-10-02T11:43:00,2025-10-11T20:34:00,in_app_chat,de,bot_then_agent,ST01,duplicate-invoice,yes,bug_confirmed,no,,14,diagnose_2025
+T00725,CL005,U00115,2025-10-02T14:54:00,2025-10-02T17:09:00,in_app_chat,de,bot_then_agent,ST10,approval-stuck,no,,no,,13,diagnose_2025
+T00726,CL045,U01104,2025-10-02T15:42:00,2025-10-02T15:56:00,in_app_chat,en,bot_only,,,no,,no,,0,diagnose_2025
+T00727,CL086,U02104,2025-10-03T08:41:00,2025-10-03T08:55:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,diagnose_2025
+T00728,CL035,U00854,2025-10-03T09:14:00,2025-10-03T09:29:00,in_app_chat,en,bot_only,,,no,,no,,0,diagnose_2025
+T00729,CL035,U00855,2025-10-03T15:20:00,2025-10-03T21:35:00,in_app_chat,en,bot_then_agent,ST07,free-text-request,no,,no,4,20,diagnose_2025
+T00730,CL026,U00615,2025-10-04T08:29:00,2025-10-06T19:40:00,email,en,agent_only,ST08,free-text-request,no,,no,,29,diagnose_2025
+T00731,CL110,U02758,2025-10-04T14:10:00,2025-10-04T20:48:00,in_app_chat,de,bot_then_agent,ST10,permissions,no,,no,5,13,diagnose_2025
+T00732,CL110,U02775,2025-10-06T07:31:00,2025-10-10T19:57:00,email,en,agent_only,ST04,datev-export,no,,yes,3,20,diagnose_2025
+T00733,CL082,U02006,2025-10-06T14:58:00,2025-10-06T19:21:00,email,en,agent_only,ST11,"approval-rules, urgent",no,,no,4,11,diagnose_2025
+T00734,CL007,U00140,2025-10-06T15:47:00,2025-10-06T15:54:00,in_app_chat,en,bot_only,,,no,,no,,0,diagnose_2025
+T00735,CL051,U01262,2025-10-07T10:13:00,2025-10-11T17:52:00,in_app_chat,de,bot_then_agent,ST05,invoice-data,yes,bug_confirmed,no,,43,diagnose_2025
+T00736,CL108,U02727,2025-10-07T11:42:00,2025-10-07T11:54:00,in_app_chat,en,bot_only,,free-text-request,no,,no,3,0,diagnose_2025
+T00737,CL025,U00601,2025-10-07T12:28:00,2025-10-20T10:06:00,email,en,agent_only,ST04,sap-sync,yes,bug_confirmed,yes,,54,diagnose_2025
+T00738,CL036,U00868,2025-10-08T13:01:00,2025-10-16T19:34:00,in_app_chat,en,bot_then_agent,ST04,e-invoice,yes,bug_confirmed,no,,22,diagnose_2025
+T00739,CL033,U00779,2025-10-08T13:26:00,2025-10-08T22:21:00,in_app_chat,en,bot_then_agent,ST02,sap-sync,no,,no,3,16,diagnose_2025
+T00740,CL027,U00620,2025-10-09T08:48:00,2025-10-15T20:32:00,in_app_chat,en,bot_then_agent,ST05,sap-sync,yes,bug_confirmed,no,,61,diagnose_2025
+T00741,CL019,U00430,2025-10-09T11:25:00,2025-10-09T12:23:00,in_app_chat,en,bot_then_agent,ST07,"approval-stuck, urgent",no,,no,1,24,diagnose_2025
+T00742,CL011,U00265,2025-10-09T15:38:00,2025-10-10T14:06:00,email,en,agent_only,ST11,bank-details,no,,no,,19,diagnose_2025
+T00743,CL072,U01746,2025-10-09T18:47:00,2025-10-17T16:59:00,in_app_chat,en,bot_then_agent,ST07,approval-rules,yes,bug_confirmed,no,,18,diagnose_2025
+T00744,CL039,U00989,2025-10-10T09:44:00,2025-10-10T09:57:00,in_app_chat,en,bot_only,,approval-routing,no,,no,5,0,diagnose_2025
+T00745,CL057,U01398,2025-10-10T13:53:00,2025-10-10T14:10:00,in_app_chat,de,bot_only,,,no,,no,4,0,diagnose_2025
+T00746,CL102,U02567,2025-10-10T17:02:00,2025-10-10T17:19:00,in_app_chat,de,bot_only,,portal-login,no,,no,,0,diagnose_2025
+T00747,CL042,U01059,2025-10-13T10:21:00,2025-10-13T14:16:00,in_app_chat,en,bot_then_agent,ST07,,no,,no,,11,diagnose_2025
+T00748,CL103,U02597,2025-10-13T11:52:00,2025-10-13T14:07:00,in_app_chat,en,bot_then_agent,ST06,urgent,no,,no,3,20,diagnose_2025
+T00749,CL002,U00026,2025-10-13T18:39:00,2025-10-13T18:47:00,in_app_chat,en,bot_only,,approval-rules,no,,no,3,0,diagnose_2025
+T00750,CL007,U00157,2025-10-14T08:19:00,2025-10-14T13:30:00,in_app_chat,en,bot_then_agent,ST08,bank-details,no,,no,4,17,diagnose_2025
+T00751,CL061,U01495,2025-10-14T12:52:00,2025-10-14T13:09:00,in_app_chat,en,bot_only,,"approval-rules, urgent",no,,no,,0,diagnose_2025
+T00752,CL105,U02645,2025-10-14T17:13:00,2025-10-21T23:49:00,in_app_chat,en,bot_then_agent,ST07,portal-login,yes,works_as_designed,no,,26,diagnose_2025
+T00753,CL053,U01319,2025-10-15T07:26:00,2025-10-15T13:06:00,in_app_chat,en,bot_then_agent,ST01,urgent,no,,no,,23,diagnose_2025
+T00754,CL035,U00841,2025-10-15T09:02:00,2025-10-16T06:33:00,email,en,agent_only,ST05,setup,no,,no,,9,diagnose_2025
+T00755,CL105,U02652,2025-10-15T13:25:00,2025-10-17T05:01:00,in_app_chat,en,bot_then_agent,ST06,datev-export,no,,yes,1,63,diagnose_2025
+T00756,CL112,U02807,2025-10-16T07:22:00,2025-10-17T08:02:00,email,en,agent_only,ST10,"bug, urgent",no,,no,5,19,diagnose_2025
+T00757,CL110,U02775,2025-10-16T08:17:00,2025-10-16T20:25:00,in_app_chat,en,bot_then_agent,ST03,other,no,,no,3,46,diagnose_2025
+T00758,CL020,U00456,2025-10-16T09:24:00,2025-10-16T20:13:00,in_app_chat,en,bot_then_agent,ST06,sap-sync,no,,no,2,39,diagnose_2025
+T00759,CL057,U01413,2025-10-16T11:24:00,2025-10-17T02:12:00,in_app_chat,de,bot_then_agent,ST05,,no,,no,2,9,diagnose_2025
+T00760,CL094,U02337,2025-10-16T12:13:00,2025-10-19T11:33:00,email,en,agent_only,ST09,"billing, urgent",no,,no,4,15,diagnose_2025
+T00761,CL037,U00886,2025-10-16T13:17:00,2025-10-21T22:51:00,in_app_chat,en,bot_then_agent,ST01,"e-invoice, bug",yes,bug_confirmed,no,,14,diagnose_2025
+T00762,CL041,U01049,2025-10-16T18:04:00,2025-10-19T05:16:00,in_app_chat,en,bot_only,,free-text-request,no,,yes,,0,diagnose_2025
+T00763,CL021,U00478,2025-10-17T07:36:00,2025-10-21T09:49:00,email,en,agent_only,ST09,billing,no,,yes,3,18,diagnose_2025
+T00764,CL080,U01968,2025-10-17T07:41:00,2025-10-17T07:47:00,in_app_chat,en,bot_only,,matching-block,no,,no,,0,diagnose_2025
+T00765,CL008,U00177,2025-10-17T10:19:00,2025-10-17T10:33:00,in_app_chat,en,bot_only,,,no,,no,4,0,diagnose_2025
+T00766,CL052,U01278,2025-10-17T15:26:00,2025-10-17T15:35:00,in_app_chat,de,bot_only,,approval-rules,no,,no,,0,diagnose_2025
+T00767,CL029,U00707,2025-10-17T16:14:00,2025-10-28T13:39:00,email,en,agent_only,ST05,sap-sync,yes,bug_confirmed,no,1,30,diagnose_2025
+T00768,CL110,U02775,2025-10-20T14:16:00,2025-10-23T01:35:00,in_app_chat,en,bot_then_agent,ST01,sap-sync,no,,yes,1,49,diagnose_2025
+T00769,CL010,U00230,2025-10-21T07:19:00,2025-10-24T00:33:00,in_app_chat,en,bot_then_agent,ST09,"bank-details, urgent",no,,yes,4,18,diagnose_2025
+T00770,CL109,U02733,2025-10-21T08:16:00,2025-10-22T07:10:00,in_app_chat,en,bot_then_agent,ST11,permissions,no,,no,,10,diagnose_2025
+T00771,CL061,U01495,2025-10-21T15:08:00,2025-10-21T17:30:00,in_app_chat,en,bot_then_agent,ST08,"approval-rules, how-to",no,,no,3,6,diagnose_2025
+T00772,CL089,U02205,2025-10-21T15:19:00,2025-10-21T18:41:00,email,en,agent_only,ST01,,no,,no,,28,diagnose_2025
+T00773,CL079,U01944,2025-10-22T07:35:00,2025-10-28T22:38:00,in_app_chat,en,bot_then_agent,ST09,portal-login,yes,bug_confirmed,no,,20,diagnose_2025
+T00774,CL007,U00133,2025-10-22T12:36:00,2025-10-24T19:26:00,in_app_chat,en,bot_then_agent,ST06,sap-sync,no,,no,,33,diagnose_2025
+T00775,CL095,U02360,2025-10-22T16:48:00,2025-10-22T16:55:00,in_app_chat,de,bot_only,,sap-sync,no,,no,3,0,diagnose_2025
+T00776,CL098,U02451,2025-10-23T07:26:00,2025-10-23T10:01:00,in_app_chat,en,bot_then_agent,ST04,"e-invoice, bug",no,,no,,11,diagnose_2025
+T00777,CL089,U02205,2025-10-23T07:32:00,2025-11-01T02:35:00,email,en,agent_only,ST05,sap-sync,yes,bug_confirmed,no,3,16,diagnose_2025
+T00778,CL064,U01542,2025-10-23T10:29:00,2025-10-23T10:36:00,in_app_chat,en,bot_only,,duplicate-invoice,no,,no,,0,diagnose_2025
+T00779,CL010,U00244,2025-10-23T12:37:00,2025-10-23T13:46:00,in_app_chat,en,bot_then_agent,ST08,other,no,,no,,10,diagnose_2025
+T00780,CL107,U02675,2025-10-24T07:09:00,2025-10-24T07:26:00,in_app_chat,en,bot_only,,portal-login,no,,no,,0,diagnose_2025
+T00781,CL112,U02796,2025-10-24T13:33:00,2025-10-24T13:45:00,in_app_chat,de,bot_only,,permissions,no,,no,,0,diagnose_2025
+T00782,CL049,U01230,2025-10-24T15:09:00,2025-10-24T15:15:00,in_app_chat,en,bot_only,,"matching-block, urgent",no,,no,,0,diagnose_2025
+T00783,CL038,U00942,2025-10-24T15:31:00,2025-10-24T15:48:00,in_app_chat,en,bot_only,,matching-block,no,,no,,0,diagnose_2025
+T00784,CL007,U00133,2025-10-24T16:22:00,2025-10-24T16:32:00,in_app_chat,en,bot_only,,"sap-sync, bug",no,,no,4,0,diagnose_2025
+T00785,CL047,U01188,2025-10-24T18:56:00,2025-10-24T19:07:00,in_app_chat,en,bot_only,,how-to,no,,no,5,0,diagnose_2025
+T00786,CL053,U01318,2025-10-25T07:21:00,2025-10-25T07:34:00,in_app_chat,en,bot_only,,approval-rules,no,,no,4,0,diagnose_2025
+T00787,CL068,U01655,2025-10-25T13:07:00,2025-10-26T02:05:00,in_app_chat,en,bot_then_agent,ST11,approval-stuck,no,,no,3,20,diagnose_2025
+T00788,CL026,U00611,2025-10-25T15:05:00,2025-10-25T15:17:00,in_app_chat,de,bot_only,,free-text-request,no,,no,,0,diagnose_2025
+T00789,CL016,U00380,2025-10-27T12:25:00,2025-10-31T10:23:00,in_app_chat,en,bot_then_agent,ST01,invoice-data,yes,bug_confirmed,no,4,8,diagnose_2025
+T00790,CL107,U02683,2025-10-27T15:24:00,2025-10-27T19:42:00,in_app_chat,en,bot_then_agent,ST10,bug,no,,no,,11,diagnose_2025
+T00791,CL008,U00168,2025-10-27T15:49:00,2025-11-01T19:52:00,email,en,agent_only,ST02,urgent,yes,bug_confirmed,no,5,6,diagnose_2025
+T00792,CL098,U02429,2025-10-28T11:33:00,2025-10-28T11:48:00,in_app_chat,en,bot_only,,matching-block,no,,no,,0,diagnose_2025
+T00793,CL089,U02216,2025-10-28T13:36:00,2025-11-08T22:47:00,in_app_chat,en,bot_then_agent,ST05,"invoice-data, urgent",yes,bug_confirmed,yes,2,32,diagnose_2025
+T00794,CL082,U02004,2025-10-28T15:10:00,2025-10-28T15:25:00,in_app_chat,en,bot_only,,urgent,no,,no,3,0,diagnose_2025
+T00795,CL101,U02540,2025-10-28T15:54:00,2025-10-28T16:10:00,in_app_chat,en,bot_only,,other,no,,no,5,0,diagnose_2025
+T00796,CL015,U00348,2025-10-29T08:18:00,2025-10-29T10:09:00,in_app_chat,en,bot_then_agent,ST07,payment-question,no,,no,,23,diagnose_2025
+T00797,CL003,U00056,2025-10-29T11:45:00,2025-11-06T15:37:00,email,en,agent_only,ST04,e-invoice,yes,bug_confirmed,no,4,17,diagnose_2025
+T00798,CL091,U02260,2025-10-29T12:20:00,2025-10-30T21:04:00,email,en,agent_only,ST12,billing,no,,no,,16,diagnose_2025
+T00799,CL025,U00588,2025-10-29T14:01:00,2025-10-29T14:18:00,in_app_chat,en,bot_only,,invoice-data,no,,no,,0,diagnose_2025
+T00800,CL029,U00705,2025-10-29T14:30:00,2025-10-29T14:42:00,in_app_chat,en,bot_only,,approval-rules,no,,no,5,0,diagnose_2025
+T00801,CL092,U02299,2025-10-30T07:16:00,2025-11-07T03:39:00,email,en,agent_only,ST04,datev-export,yes,bug_confirmed,no,,26,diagnose_2025
+T00802,CL031,U00756,2025-10-30T07:47:00,2025-11-08T08:28:00,email,en,agent_only,ST09,"approval-stuck, urgent",yes,bug_confirmed,no,,16,diagnose_2025
+T00803,CL102,U02558,2025-10-30T08:37:00,2025-11-05T12:24:00,in_app_chat,en,bot_then_agent,ST01,e-invoice,yes,bug_confirmed,no,,35,diagnose_2025
+T00804,CL010,U00202,2025-10-30T13:18:00,2025-10-31T19:14:00,email,en,agent_only,ST12,billing,no,,no,5,29,diagnose_2025
+T00805,CL069,U01701,2025-10-30T14:27:00,2025-11-13T05:22:00,email,en,agent_only,ST04,,yes,bug_confirmed,yes,5,26,diagnose_2025
+T00806,CL110,U02772,2025-10-30T15:36:00,2025-11-06T05:45:00,in_app_chat,de,bot_then_agent,ST05,matching-block,yes,works_as_designed,no,,15,diagnose_2025
+T00807,CL105,U02652,2025-10-31T08:39:00,2025-11-04T13:20:00,in_app_chat,en,bot_then_agent,ST03,sap-sync,yes,bug_confirmed,no,3,55,diagnose_2025
+T00808,CL089,U02205,2025-10-31T09:51:00,2025-10-31T16:26:00,email,en,agent_only,ST03,sap-sync,no,,no,,46,diagnose_2025
+T00809,CL012,U00278,2025-10-31T10:38:00,2025-10-31T23:24:00,in_app_chat,en,bot_then_agent,ST08,approval-stuck,no,,no,,16,diagnose_2025
+T00810,CL075,U01826,2025-10-31T15:27:00,2025-10-31T15:32:00,in_app_chat,de,bot_only,,sap-sync,no,,no,2,0,diagnose_2025
+T00811,CL011,U00252,2025-10-31T17:38:00,2025-11-10T04:50:00,in_app_chat,en,bot_then_agent,ST05,bug,yes,bug_confirmed,no,,32,diagnose_2025
+T00812,CL112,U02801,2025-11-03T09:40:00,2025-11-05T21:03:00,in_app_chat,en,bot_then_agent,ST07,permissions,no,,yes,,15,diagnose_2025
+T00813,CL012,U00268,2025-11-03T09:40:00,2025-11-03T13:02:00,in_app_chat,de,bot_then_agent,ST01,matching-block,no,,no,,8,diagnose_2025
+T00814,CL043,U01064,2025-11-03T13:34:00,2025-11-03T13:39:00,in_app_chat,en,bot_only,,"approval-routing, how-to",no,,no,3,0,diagnose_2025
+T00815,CL077,U01900,2025-11-03T14:19:00,2025-11-03T21:32:00,in_app_chat,de,bot_then_agent,ST03,e-invoice,no,,no,,43,diagnose_2025
+T00816,CL010,U00211,2025-11-03T16:51:00,2025-11-03T17:07:00,in_app_chat,en,bot_only,,portal-login,no,,no,,0,diagnose_2025
+T00817,CL053,U01315,2025-11-03T17:28:00,2025-11-04T18:37:00,email,en,agent_only,ST02,,no,,no,,13,diagnose_2025
+T00818,CL113,U02823,2025-11-04T07:12:00,2025-11-04T23:22:00,email,en,agent_only,ST09,approval-stuck,no,,no,,16,diagnose_2025
+T00819,CL043,U01068,2025-11-04T12:22:00,2025-11-04T12:29:00,in_app_chat,en,bot_only,,e-invoice,no,,no,4,0,diagnose_2025
+T00820,CL045,U01136,2025-11-04T12:58:00,2025-11-05T07:37:00,email,en,agent_only,ST07,,no,,no,,8,diagnose_2025
+T00821,CL005,U00114,2025-11-05T07:25:00,2025-11-05T07:37:00,in_app_chat,en,bot_only,,setup,no,,no,4,0,diagnose_2025
+T00822,CL098,U02428,2025-11-05T11:22:00,2025-11-05T11:36:00,in_app_chat,en,bot_only,,"sap-sync, bug",no,,no,,0,diagnose_2025
+T00823,CL083,U02012,2025-11-05T12:44:00,2025-11-05T23:54:00,in_app_chat,de,bot_then_agent,ST07,"payment-question, urgent",no,,no,4,17,diagnose_2025
+T00824,CL006,U00123,2025-11-05T12:45:00,2025-11-05T12:48:00,in_app_chat,en,bot_only,,approval-routing,no,,no,3,0,diagnose_2025
+T00825,CL028,U00661,2025-11-05T14:27:00,2025-11-05T14:37:00,in_app_chat,de,bot_only,,free-text-request,no,,no,4,0,diagnose_2025
+T00826,CL097,U02417,2025-11-06T14:32:00,2025-11-11T16:58:00,in_app_chat,en,bot_then_agent,ST12,approval-stuck,yes,bug_confirmed,no,,11,diagnose_2025
+T00827,CL040,U01007,2025-11-07T07:40:00,2025-11-09T06:52:00,email,en,agent_only,ST05,"datev-export, urgent",no,,no,,16,diagnose_2025
+T00828,CL116,U02883,2025-11-10T08:38:00,2025-11-10T11:49:00,in_app_chat,en,bot_then_agent,ST07,bug,no,,no,,9,diagnose_2025
+T00829,CL033,U00779,2025-11-10T08:59:00,2025-11-10T10:13:00,in_app_chat,en,bot_then_agent,ST05,sap-sync,no,,no,2,112,diagnose_2025
+T00830,CL044,U01092,2025-11-10T09:33:00,2025-11-10T09:45:00,in_app_chat,en,bot_only,,free-text-request,no,,no,4,0,diagnose_2025
+T00831,CL113,U02823,2025-11-10T12:12:00,2025-11-12T05:40:00,in_app_chat,en,bot_then_agent,ST11,approval-routing,no,,yes,,26,diagnose_2025
+T00832,CL097,U02423,2025-11-10T16:45:00,2025-11-18T00:23:00,email,de,agent_only,ST01,,yes,bug_confirmed,no,2,59,diagnose_2025
+T00833,CL069,U01683,2025-11-10T17:06:00,2025-11-12T17:43:00,in_app_chat,en,bot_then_agent,ST04,"sap-sync, bug",no,,yes,3,41,diagnose_2025
+T00834,CL090,U02253,2025-11-11T07:36:00,2025-11-11T07:43:00,in_app_chat,en,bot_only,,,no,,no,5,0,diagnose_2025
+T00835,CL055,U01373,2025-11-11T09:22:00,2025-11-20T18:57:00,email,de,agent_only,ST07,"bank-details, urgent",yes,bug_confirmed,no,,33,diagnose_2025
+T00836,CL038,U00960,2025-11-11T09:31:00,2025-11-11T09:42:00,in_app_chat,en,bot_only,,"bank-details, how-to",no,,no,4,0,diagnose_2025
+T00837,CL030,U00720,2025-11-11T09:42:00,2025-11-11T09:58:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,diagnose_2025
+T00838,CL012,U00282,2025-11-11T11:54:00,2025-11-11T15:49:00,in_app_chat,en,bot_then_agent,ST12,,no,,no,,11,diagnose_2025
+T00839,CL112,U02794,2025-11-11T17:31:00,2025-11-11T22:13:00,in_app_chat,de,bot_then_agent,ST01,,no,,no,,36,diagnose_2025
+T00840,CL053,U01318,2025-11-12T07:25:00,2025-11-15T05:42:00,in_app_chat,en,bot_then_agent,ST10,setup,no,,no,,32,diagnose_2025
+T00841,CL075,U01813,2025-11-12T11:39:00,2025-11-12T22:56:00,in_app_chat,en,bot_then_agent,ST02,matching-block,no,,no,,14,diagnose_2025
+T00842,CL082,U01988,2025-11-12T14:41:00,2025-11-12T14:55:00,in_app_chat,en,bot_only,,e-invoice,no,,no,5,0,diagnose_2025
+T00843,CL116,U02894,2025-11-12T18:16:00,2025-11-15T07:38:00,in_app_chat,en,bot_then_agent,ST10,permissions,no,,no,2,23,diagnose_2025
+T00844,CL098,U02428,2025-11-13T08:06:00,2025-11-24T19:12:00,in_app_chat,en,bot_then_agent,ST04,"sap-sync, bug",yes,bug_confirmed,no,4,36,diagnose_2025
+T00845,CL041,U01028,2025-11-13T12:16:00,2025-11-14T02:08:00,email,en,agent_only,ST04,duplicate-invoice,no,,no,,17,diagnose_2025
+T00846,CL022,U00501,2025-11-13T12:44:00,2025-11-15T01:21:00,email,en,agent_only,ST03,duplicate-invoice,no,,no,,27,diagnose_2025
+T00847,CL005,U00092,2025-11-13T14:36:00,2025-11-13T14:51:00,in_app_chat,en,bot_only,,approval-routing,no,,no,,0,diagnose_2025
+T00848,CL029,U00671,2025-11-14T10:11:00,2025-11-14T10:14:00,in_app_chat,en,bot_only,,"sap-sync, bug",no,,no,,0,diagnose_2025
+T00849,CL112,U02794,2025-11-14T10:27:00,2025-11-14T12:36:00,in_app_chat,de,bot_then_agent,ST07,"permissions, urgent",no,,no,,8,diagnose_2025
+T00850,CL073,U01766,2025-11-14T10:54:00,2025-11-14T10:59:00,in_app_chat,de,bot_only,,sap-sync,no,,no,,0,diagnose_2025
+T00851,CL101,U02541,2025-11-14T12:16:00,2025-11-14T12:22:00,in_app_chat,en,bot_only,,urgent,no,,no,5,0,diagnose_2025
+T00852,CL055,U01370,2025-11-14T16:56:00,2025-11-14T19:56:00,in_app_chat,en,bot_then_agent,ST07,portal-login,no,,no,,19,diagnose_2025
+T00853,CL017,U00384,2025-11-17T08:08:00,2025-11-19T23:07:00,in_app_chat,de,bot_then_agent,ST07,billing,no,,no,,14,diagnose_2025
+T00854,CL036,U00863,2025-11-17T10:17:00,2025-11-22T13:47:00,in_app_chat,de,bot_then_agent,ST01,datev-export,yes,bug_confirmed,no,4,17,diagnose_2025
+T00855,CL072,U01760,2025-11-17T11:08:00,2025-11-17T16:53:00,in_app_chat,de,bot_then_agent,ST07,approval-stuck,no,,no,2,13,diagnose_2025
+T00856,CL110,U02765,2025-11-18T08:51:00,2025-11-18T09:02:00,in_app_chat,en,bot_only,,"bank-details, urgent",no,,no,5,0,diagnose_2025
+T00857,CL080,U01950,2025-11-18T13:59:00,2025-11-23T07:38:00,in_app_chat,en,bot_then_agent,ST03,setup,yes,works_as_designed,no,2,33,diagnose_2025
+T00858,CL082,U01997,2025-11-18T16:21:00,2025-11-18T20:54:00,in_app_chat,en,bot_then_agent,ST07,approval-rules,no,,no,,8,diagnose_2025
+T00859,CL089,U02192,2025-11-19T07:53:00,2025-11-28T04:56:00,email,en,agent_only,ST06,how-to,yes,works_as_designed,no,,13,diagnose_2025
+T00860,CL092,U02286,2025-11-19T08:55:00,2025-11-22T02:12:00,email,en,agent_only,ST04,,no,,yes,,11,diagnose_2025
+T00861,CL066,U01578,2025-11-19T15:53:00,2025-11-19T16:03:00,in_app_chat,en,bot_only,,,no,,no,,0,diagnose_2025
+T00862,CL064,U01541,2025-11-19T16:18:00,2025-11-19T16:25:00,in_app_chat,en,bot_only,,datev-export,no,,no,4,0,diagnose_2025
+T00863,CL056,U01377,2025-11-19T18:54:00,2025-11-23T19:30:00,in_app_chat,en,bot_then_agent,ST08,approval-rules,yes,bug_confirmed,no,,9,diagnose_2025
+T00864,CL054,U01334,2025-11-20T07:06:00,2025-11-20T19:23:00,email,de,agent_only,ST05,e-invoice,no,,no,,13,diagnose_2025
+T00865,CL088,U02157,2025-11-20T07:34:00,2025-11-21T09:42:00,email,en,agent_only,ST09,approval-routing,no,,no,,6,diagnose_2025
+T00866,CL088,U02157,2025-11-20T09:53:00,2025-11-20T18:53:00,in_app_chat,en,bot_then_agent,ST08,approval-rules,no,,no,,8,diagnose_2025
+T00867,CL011,U00256,2025-11-20T10:32:00,2025-11-20T11:45:00,in_app_chat,en,bot_then_agent,ST09,approval-rules,no,,no,,6,diagnose_2025
+T00868,CL056,U01377,2025-11-20T11:28:00,2025-11-20T13:05:00,in_app_chat,en,bot_then_agent,ST10,"approval-rules, urgent",no,,no,,15,diagnose_2025
+T00869,CL048,U01206,2025-11-20T12:34:00,2025-11-22T20:56:00,in_app_chat,de,bot_then_agent,ST10,payment-question,no,,yes,,18,diagnose_2025
+T00870,CL088,U02174,2025-11-20T13:27:00,2025-11-20T13:44:00,in_app_chat,en,bot_only,,invoice-data,no,,no,,0,diagnose_2025
+T00871,CL074,U01798,2025-11-20T13:51:00,2025-11-20T13:58:00,in_app_chat,en,bot_only,,"free-text-request, urgent",no,,no,,0,diagnose_2025
+T00872,CL043,U01077,2025-11-20T13:56:00,2025-11-26T03:56:00,email,en,agent_only,ST01,e-invoice,yes,bug_confirmed,no,,14,diagnose_2025
+T00873,CL011,U00261,2025-11-20T14:45:00,2025-11-20T20:42:00,in_app_chat,en,bot_then_agent,ST06,"e-invoice, bug",no,,no,,24,diagnose_2025
+T00874,CL004,U00078,2025-11-20T18:21:00,2025-11-21T02:38:00,email,de,agent_only,ST01,"duplicate-invoice, bug",no,,no,3,7,diagnose_2025
+T00875,CL014,U00320,2025-11-21T08:42:00,2025-11-21T12:04:00,in_app_chat,en,bot_then_agent,ST09,bug,no,,no,,5,diagnose_2025
+T00876,CL089,U02195,2025-11-21T08:53:00,2025-11-22T09:41:00,email,de,agent_only,ST10,"portal-login, how-to",no,,no,5,14,diagnose_2025
+T00877,CL039,U00965,2025-11-21T10:38:00,2025-11-21T12:58:00,in_app_chat,en,bot_then_agent,ST01,matching-block,no,,no,3,28,diagnose_2025
+T00878,CL098,U02450,2025-11-21T15:10:00,2025-12-01T00:32:00,in_app_chat,de,bot_then_agent,ST03,,yes,bug_confirmed,no,2,62,diagnose_2025
+T00879,CL082,U01997,2025-11-24T07:08:00,2025-11-24T23:56:00,email,en,agent_only,ST01,"datev-export, bug",no,,no,3,26,diagnose_2025
+T00880,CL019,U00430,2025-11-24T15:58:00,2025-11-29T10:16:00,email,en,agent_only,ST12,billing,no,,yes,2,14,diagnose_2025
+T00881,CL058,U01450,2025-11-24T18:49:00,2025-11-25T05:11:00,in_app_chat,en,bot_then_agent,ST07,approval-stuck,no,,no,,17,diagnose_2025
+T00882,CL118,U02951,2025-11-25T09:34:00,2025-12-03T11:49:00,in_app_chat,en,bot_then_agent,ST02,"matching-block, urgent",yes,works_as_designed,no,3,12,diagnose_2025
+T00883,CL014,U00320,2025-11-25T10:12:00,2025-11-25T10:24:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,diagnose_2025
+T00884,CL061,U01489,2025-11-25T11:31:00,2025-11-25T12:32:00,in_app_chat,en,bot_then_agent,ST11,approval-routing,no,,no,,7,diagnose_2025
+T00885,CL060,U01480,2025-11-25T12:16:00,2025-11-26T04:00:00,email,en,agent_only,ST11,billing,no,,no,,10,diagnose_2025
+T00886,CL023,U00527,2025-11-26T10:44:00,2025-11-26T10:53:00,in_app_chat,en,bot_only,,sap-sync,no,,no,,0,diagnose_2025
+T00887,CL112,U02804,2025-11-26T16:04:00,2025-11-26T17:13:00,in_app_chat,en,bot_then_agent,ST07,approval-stuck,no,,no,,10,diagnose_2025
+T00888,CL039,U00988,2025-11-27T08:16:00,2025-11-27T08:27:00,in_app_chat,en,bot_only,,"invoice-data, bug",no,,no,4,0,diagnose_2025
+T00889,CL040,U01008,2025-11-27T08:37:00,2025-12-01T14:13:00,in_app_chat,en,bot_then_agent,ST01,"invoice-data, urgent",yes,bug_confirmed,no,,40,diagnose_2025
+T00890,CL112,U02801,2025-11-27T09:13:00,2025-11-28T10:27:00,email,en,agent_only,ST08,permissions,no,,no,,7,diagnose_2025
+T00891,CL052,U01286,2025-11-27T09:55:00,2025-11-27T10:12:00,in_app_chat,en,bot_only,,portal-login,no,,no,,0,diagnose_2025
+T00892,CL028,U00664,2025-11-27T11:44:00,2025-12-03T05:13:00,in_app_chat,de,bot_then_agent,ST05,,yes,works_as_designed,no,,36,diagnose_2025
+T00893,CL092,U02295,2025-11-27T16:08:00,2025-11-29T13:38:00,email,en,agent_only,ST06,setup,no,,yes,1,17,diagnose_2025
+T00894,CL079,U01934,2025-11-27T18:49:00,2025-11-29T14:58:00,email,en,agent_only,ST09,billing,no,,no,,5,diagnose_2025
+T00895,CL039,U00965,2025-11-28T08:24:00,2025-12-04T16:38:00,in_app_chat,en,bot_then_agent,ST05,invoice-data,yes,bug_confirmed,no,5,29,diagnose_2025
+T00896,CL119,U02956,2025-11-28T09:05:00,2025-11-28T09:15:00,in_app_chat,en,bot_only,,permissions,no,,no,,0,diagnose_2025
+T00897,CL089,U02212,2025-11-28T12:49:00,2025-11-28T12:55:00,in_app_chat,en,bot_only,,,no,,no,,0,diagnose_2025
+T00898,CL038,U00942,2025-11-28T13:30:00,2025-11-28T14:13:00,in_app_chat,en,bot_then_agent,ST04,,no,,no,,9,diagnose_2025
+T00899,CL100,U02489,2025-11-28T13:53:00,2025-12-01T15:05:00,in_app_chat,en,bot_then_agent,ST05,sap-sync,no,,yes,,14,diagnose_2025
+T00900,CL046,U01157,2025-11-28T18:26:00,2025-11-28T23:01:00,in_app_chat,en,bot_then_agent,ST09,,no,,no,,19,diagnose_2025
+T00901,CL063,U01539,2025-12-01T07:56:00,2025-12-03T06:00:00,in_app_chat,en,bot_only,,portal-login,no,,yes,,0,diagnose_2025
+T00902,CL009,U00182,2025-12-01T08:08:00,2025-12-06T19:13:00,email,en,agent_only,ST10,permissions,yes,works_as_designed,no,2,14,diagnose_2025
+T00903,CL009,U00195,2025-12-01T10:41:00,2025-12-01T16:10:00,in_app_chat,en,bot_then_agent,ST12,approval-stuck,no,,no,,25,diagnose_2025
+T00904,CL066,U01578,2025-12-01T14:35:00,2025-12-01T14:46:00,in_app_chat,en,bot_only,,"payment-question, how-to",no,,no,3,0,diagnose_2025
+T00905,CL119,U02956,2025-12-01T14:53:00,2025-12-01T22:41:00,email,en,agent_only,ST11,"permissions, urgent",no,,no,,13,diagnose_2025
+T00906,CL120,U02989,2025-12-02T07:11:00,2025-12-02T08:52:00,in_app_chat,en,bot_then_agent,ST11,permissions,no,,no,,19,diagnose_2025
+T00907,CL042,U01057,2025-12-02T08:51:00,2025-12-02T09:04:00,in_app_chat,en,bot_only,,"bank-details, how-to",no,,no,,0,diagnose_2025
+T00908,CL073,U01766,2025-12-02T12:27:00,2025-12-09T12:45:00,email,de,agent_only,ST10,billing,yes,works_as_designed,no,,18,diagnose_2025
+T00909,CL054,U01348,2025-12-02T12:31:00,2025-12-02T12:47:00,in_app_chat,en,bot_only,,matching-block,no,,no,,0,diagnose_2025
+T00910,CL040,U01013,2025-12-03T13:32:00,2025-12-03T13:39:00,in_app_chat,en,bot_only,,"approval-routing, urgent",no,,no,,0,diagnose_2025
+T00911,CL047,U01179,2025-12-03T18:43:00,2025-12-03T18:48:00,in_app_chat,en,bot_only,,e-invoice,no,,no,,0,diagnose_2025
+T00912,CL059,U01451,2025-12-03T18:49:00,2025-12-03T18:54:00,in_app_chat,en,bot_only,,,no,,no,,0,diagnose_2025
+T00913,CL112,U02802,2025-12-03T18:55:00,2025-12-09T16:51:00,email,de,agent_only,ST03,e-invoice,no,,yes,,18,diagnose_2025
+T00914,CL029,U00682,2025-12-04T11:21:00,2025-12-07T06:04:00,in_app_chat,en,bot_then_agent,ST07,portal-login,no,,yes,,13,diagnose_2025
+T00915,CL028,U00646,2025-12-04T13:36:00,2025-12-04T16:15:00,in_app_chat,en,bot_then_agent,ST09,portal-login,no,,no,,6,diagnose_2025
+T00916,CL046,U01151,2025-12-04T16:06:00,2025-12-04T16:12:00,in_app_chat,en,bot_only,,"matching-block, urgent",no,,no,,0,diagnose_2025
+T00917,CL004,U00075,2025-12-05T12:56:00,2025-12-10T10:38:00,in_app_chat,en,bot_then_agent,ST06,,yes,bug_confirmed,no,3,13,diagnose_2025
+T00918,CL045,U01132,2025-12-05T17:14:00,2025-12-05T17:21:00,in_app_chat,en,bot_only,,,no,,no,,0,diagnose_2025
+T00919,CL070,U01708,2025-12-06T07:01:00,2025-12-06T07:11:00,in_app_chat,en,bot_only,,,no,,no,,0,diagnose_2025
+T00920,CL004,U00084,2025-12-08T08:25:00,2025-12-12T19:35:00,in_app_chat,en,bot_then_agent,ST11,payment-question,no,,yes,,24,diagnose_2025
+T00921,CL028,U00640,2025-12-08T10:14:00,2025-12-08T10:21:00,in_app_chat,de,bot_only,,e-invoice,no,,no,5,0,diagnose_2025
+T00922,CL017,U00385,2025-12-08T11:09:00,2025-12-13T07:23:00,email,en,agent_only,ST01,"how-to, bug",yes,bug_confirmed,no,5,18,diagnose_2025
+T00923,CL077,U01864,2025-12-08T11:24:00,2025-12-08T11:28:00,in_app_chat,de,bot_only,,"permissions, bug",no,,no,,0,diagnose_2025
+T00924,CL014,U00336,2025-12-08T14:01:00,2025-12-12T16:36:00,in_app_chat,en,bot_then_agent,ST04,invoice-data,yes,bug_confirmed,no,2,11,diagnose_2025
+T00925,CL119,U02956,2025-12-08T15:45:00,2025-12-08T16:01:00,in_app_chat,en,bot_only,,permissions,no,,no,,0,diagnose_2025
+T00926,CL043,U01082,2025-12-08T15:51:00,2025-12-08T16:05:00,in_app_chat,en,bot_only,,"approval-rules, how-to",no,,no,3,0,diagnose_2025
+T00927,CL069,U01697,2025-12-08T17:46:00,2025-12-10T16:14:00,in_app_chat,en,bot_then_agent,ST11,bank-details,no,,yes,3,15,diagnose_2025
+T00928,CL024,U00542,2025-12-08T18:43:00,2025-12-08T18:50:00,in_app_chat,en,bot_only,,,no,,no,4,0,diagnose_2025
+T00929,CL044,U01091,2025-12-09T08:36:00,2025-12-09T08:48:00,in_app_chat,en,bot_only,,sap-sync,no,,no,5,0,diagnose_2025
+T00930,CL086,U02087,2025-12-09T15:13:00,2025-12-10T03:48:00,email,de,agent_only,ST05,invoice-data,no,,no,,38,diagnose_2025
+T00931,CL119,U02954,2025-12-10T09:31:00,2025-12-10T12:01:00,in_app_chat,en,bot_then_agent,ST01,,no,,no,2,21,diagnose_2025
+T00932,CL060,U01473,2025-12-10T09:51:00,2025-12-10T11:03:00,in_app_chat,en,bot_then_agent,ST09,billing,no,,no,,22,diagnose_2025
+T00933,CL040,U01007,2025-12-10T14:16:00,2025-12-10T14:31:00,in_app_chat,en,bot_only,,,no,,no,5,0,diagnose_2025
+T00934,CL106,U02654,2025-12-10T15:11:00,2025-12-10T16:39:00,in_app_chat,en,bot_then_agent,ST08,,no,,no,,9,diagnose_2025
+T00935,CL015,U00363,2025-12-10T15:21:00,2025-12-10T15:30:00,in_app_chat,en,bot_only,,,no,,no,,0,diagnose_2025
+T00936,CL095,U02361,2025-12-10T16:34:00,2025-12-10T16:48:00,in_app_chat,de,bot_only,,duplicate-invoice,no,,no,,0,diagnose_2025
+T00937,CL008,U00166,2025-12-11T14:03:00,2025-12-11T17:43:00,in_app_chat,en,bot_then_agent,ST04,bug,no,,no,,9,diagnose_2025
+T00938,CL039,U00994,2025-12-11T16:23:00,2025-12-14T03:49:00,in_app_chat,en,bot_only,,,no,,yes,,0,diagnose_2025
+T00939,CL023,U00532,2025-12-12T09:05:00,2025-12-16T09:11:00,email,en,agent_only,ST04,matching-block,no,,no,4,22,diagnose_2025
+T00940,CL116,U02878,2025-12-12T09:42:00,2025-12-16T21:19:00,email,en,agent_only,ST04,matching-block,yes,works_as_designed,no,,39,diagnose_2025
+T00941,CL035,U00854,2025-12-12T10:06:00,2025-12-12T15:45:00,in_app_chat,en,bot_then_agent,ST12,payment-question,no,,no,,12,diagnose_2025
+T00942,CL102,U02554,2025-12-12T11:47:00,2025-12-14T23:34:00,in_app_chat,en,bot_then_agent,ST06,"matching-block, urgent",no,,yes,3,24,diagnose_2025
+T00943,CL079,U01934,2025-12-12T14:56:00,2025-12-12T15:08:00,in_app_chat,en,bot_only,,"approval-rules, how-to",no,,no,,0,diagnose_2025
+T00944,CL119,U02967,2025-12-15T07:55:00,2025-12-15T14:44:00,in_app_chat,de,bot_then_agent,ST01,datev-export,no,,no,4,27,diagnose_2025
+T00945,CL110,U02758,2025-12-15T09:01:00,2025-12-23T13:23:00,email,de,agent_only,ST05,datev-export,yes,bug_confirmed,no,,22,diagnose_2025
+T00946,CL095,U02360,2025-12-15T10:21:00,2025-12-15T10:26:00,in_app_chat,de,bot_only,,approval-rules,no,,no,,0,diagnose_2025
+T00947,CL045,U01133,2025-12-15T10:26:00,2025-12-15T10:31:00,in_app_chat,en,bot_only,,invoice-data,no,,no,,0,diagnose_2025
+T00948,CL050,U01238,2025-12-15T15:17:00,2025-12-18T02:17:00,in_app_chat,en,bot_only,,"approval-rules, urgent",no,,yes,,0,diagnose_2025
+T00949,CL030,U00724,2025-12-15T17:02:00,2025-12-15T17:08:00,in_app_chat,de,bot_only,,portal-login,no,,no,,0,diagnose_2025
+T00950,CL004,U00074,2025-12-15T17:21:00,2025-12-15T19:09:00,in_app_chat,en,bot_then_agent,ST11,approval-rules,no,,no,,11,diagnose_2025
+T00951,CL041,U01032,2025-12-16T13:55:00,2025-12-20T02:32:00,in_app_chat,en,bot_then_agent,ST01,e-invoice,no,,yes,,14,diagnose_2025
+T00952,CL027,U00624,2025-12-16T14:58:00,2025-12-16T15:14:00,in_app_chat,en,bot_only,,"portal-login, how-to",no,,no,3,0,diagnose_2025
+T00953,CL033,U00780,2025-12-16T17:55:00,2025-12-16T18:02:00,in_app_chat,en,bot_only,,bug,no,,no,,0,diagnose_2025
+T00954,CL102,U02551,2025-12-17T08:28:00,2025-12-17T21:00:00,in_app_chat,en,bot_then_agent,ST06,"sap-sync, urgent",no,,no,,18,diagnose_2025
+T00955,CL003,U00056,2025-12-17T11:40:00,2025-12-25T09:09:00,in_app_chat,en,bot_then_agent,ST05,duplicate-invoice,yes,bug_confirmed,no,4,17,diagnose_2025
+T00956,CL112,U02804,2025-12-17T13:54:00,2025-12-17T14:09:00,in_app_chat,en,bot_only,,,no,,no,,0,diagnose_2025
+T00957,CL063,U01537,2025-12-18T08:42:00,2025-12-18T08:51:00,in_app_chat,en,bot_only,,datev-export,no,,no,,0,diagnose_2025
+T00958,CL020,U00457,2025-12-18T09:38:00,2025-12-26T06:38:00,in_app_chat,en,bot_then_agent,ST05,"matching-block, bug",yes,bug_confirmed,no,,17,diagnose_2025
+T00959,CL117,U02911,2025-12-18T11:34:00,2025-12-18T11:47:00,in_app_chat,en,bot_only,,"sap-sync, urgent",no,,no,4,0,diagnose_2025
+T00960,CL044,U01083,2025-12-18T12:54:00,2025-12-26T16:36:00,in_app_chat,en,bot_then_agent,ST02,sap-sync,yes,bug_confirmed,no,,18,diagnose_2025
+T00961,CL114,U02834,2025-12-18T15:23:00,2025-12-18T17:04:00,in_app_chat,en,bot_then_agent,ST04,,no,,no,,21,diagnose_2025
+T00962,CL107,U02683,2025-12-19T08:47:00,2025-12-19T19:05:00,email,en,agent_only,ST10,approval-stuck,no,,no,,10,diagnose_2025
+T00963,CL100,U02503,2025-12-19T10:25:00,2025-12-22T12:47:00,email,de,agent_only,ST03,"matching-block, how-to",no,,yes,,20,diagnose_2025
+T00964,CL037,U00928,2025-12-19T13:45:00,2025-12-27T11:44:00,email,en,agent_only,ST05,duplicate-invoice,yes,bug_confirmed,no,4,13,diagnose_2025
+T00965,CL078,U01924,2025-12-19T16:12:00,2025-12-19T17:38:00,in_app_chat,de,bot_then_agent,ST01,sap-sync,no,,no,,27,diagnose_2025
+T00966,CL030,U00720,2025-12-19T16:40:00,2025-12-20T07:00:00,email,en,agent_only,ST07,,no,,no,4,10,diagnose_2025
+T00967,CL077,U01898,2025-12-20T11:06:00,2025-12-20T13:23:00,in_app_chat,de,bot_then_agent,ST07,approval-stuck,no,,no,,10,diagnose_2025
+T00968,CL120,U02995,2025-12-20T17:04:00,2025-12-20T17:17:00,in_app_chat,en,bot_only,,datev-export,no,,no,5,0,diagnose_2025
+T00969,CL117,U02929,2025-12-21T15:20:00,2025-12-21T18:23:00,in_app_chat,en,bot_then_agent,ST02,sap-sync,no,,no,4,23,diagnose_2025
+T00970,CL031,U00752,2025-12-21T15:36:00,2025-12-22T01:04:00,in_app_chat,en,bot_then_agent,ST12,approval-stuck,no,,no,,12,diagnose_2025
+T00971,CL010,U00210,2025-12-22T08:45:00,2025-12-22T22:18:00,in_app_chat,en,bot_then_agent,ST07,portal-login,no,,no,,16,diagnose_2025
+T00972,CL117,U02929,2025-12-22T11:53:00,2025-12-22T20:37:00,in_app_chat,en,bot_then_agent,ST10,permissions,no,,no,,18,diagnose_2025
+T00973,CL099,U02472,2025-12-22T12:57:00,2025-12-22T14:38:00,in_app_chat,en,bot_then_agent,ST12,bank-details,no,,no,3,9,diagnose_2025
+T00974,CL021,U00484,2025-12-22T15:00:00,2025-12-30T15:00:00,in_app_chat,en,bot_then_agent,ST07,permissions,yes,bug_confirmed,no,,12,diagnose_2025
+T00975,CL032,U00762,2025-12-22T18:49:00,2025-12-23T12:25:00,email,de,agent_only,ST07,setup,no,,no,5,27,diagnose_2025
+T00976,CL087,U02135,2025-12-23T18:29:00,2025-12-25T02:35:00,email,en,agent_only,ST12,payment-question,no,,no,,16,diagnose_2025
+T00977,CL024,U00543,2025-12-24T09:54:00,2025-12-29T16:09:00,email,en,agent_only,ST01,"invoice-data, bug",yes,bug_confirmed,no,,20,diagnose_2025
+T00978,CL089,U02199,2025-12-24T17:54:00,2025-12-25T00:16:00,in_app_chat,en,bot_then_agent,ST12,,no,,no,,12,diagnose_2025
+T00979,CL090,U02227,2025-12-24T18:50:00,2025-12-24T22:40:00,in_app_chat,en,bot_then_agent,ST08,approval-stuck,no,,no,,11,diagnose_2025
+T00980,CL045,U01104,2025-12-25T08:01:00,2025-12-27T16:51:00,email,en,agent_only,ST06,datev-export,no,,yes,,40,diagnose_2025
+T00981,CL025,U00581,2025-12-25T08:54:00,2025-12-26T05:50:00,email,en,agent_only,ST12,portal-login,no,,no,,14,diagnose_2025
+T00982,CL114,U02849,2025-12-25T12:06:00,2025-12-25T22:23:00,in_app_chat,en,bot_then_agent,ST10,approval-stuck,no,,no,,8,diagnose_2025
+T00983,CL047,U01199,2025-12-26T08:01:00,2026-01-02T04:43:00,email,en,agent_only,ST02,duplicate-invoice,yes,bug_confirmed,no,3,16,diagnose_2025
+T00984,CL028,U00649,2025-12-26T08:51:00,2025-12-26T08:59:00,in_app_chat,en,bot_only,,free-text-request,no,,no,,0,diagnose_2025
+T00985,CL120,U02978,2025-12-26T08:54:00,2025-12-26T09:04:00,in_app_chat,en,bot_only,,datev-export,no,,no,5,0,diagnose_2025
+T00986,CL012,U00285,2025-12-26T11:18:00,2025-12-28T19:32:00,in_app_chat,en,bot_then_agent,ST09,"payment-question, urgent",no,,no,,33,diagnose_2025
+T00987,CL119,U02954,2025-12-26T14:38:00,2026-01-05T13:32:00,in_app_chat,en,bot_then_agent,ST06,matching-block,yes,works_as_designed,no,3,13,diagnose_2025
+T00988,CL054,U01328,2025-12-26T16:02:00,2025-12-26T16:05:00,in_app_chat,en,bot_only,,approval-rules,no,,no,3,0,diagnose_2025
+T00989,CL119,U02971,2025-12-26T18:06:00,2025-12-27T00:08:00,in_app_chat,de,bot_then_agent,ST01,e-invoice,no,,no,,31,diagnose_2025
+T00990,CL046,U01157,2025-12-29T08:52:00,2025-12-29T09:09:00,in_app_chat,en,bot_only,,"approval-routing, urgent",no,,no,,0,diagnose_2025
+T00991,CL044,U01084,2025-12-29T11:04:00,2025-12-29T11:12:00,in_app_chat,en,bot_only,,matching-block,no,,no,,0,diagnose_2025
+T00992,CL083,U02008,2025-12-29T15:02:00,2025-12-29T15:08:00,in_app_chat,de,bot_only,,billing,no,,no,,0,diagnose_2025
+T00993,CL025,U00585,2025-12-29T16:19:00,2025-12-30T03:34:00,email,de,agent_only,ST10,"approval-stuck, how-to",no,,no,5,9,diagnose_2025
+T00994,CL045,U01133,2025-12-30T10:21:00,2025-12-30T11:19:00,in_app_chat,en,bot_then_agent,ST01,how-to,no,,no,,13,diagnose_2025
+T00995,CL114,U02834,2025-12-30T14:34:00,2026-01-02T11:31:00,in_app_chat,en,bot_then_agent,ST06,matching-block,no,,no,,20,diagnose_2025
+T00996,CL021,U00482,2025-12-31T09:33:00,2025-12-31T09:38:00,in_app_chat,en,bot_only,,portal-login,no,,no,3,0,diagnose_2025
+T00997,CL101,U02510,2025-12-31T12:30:00,2025-12-31T14:06:00,in_app_chat,de,bot_then_agent,ST05,"matching-block, how-to",no,,no,5,22,diagnose_2025
+T00998,CL030,U00721,2025-12-31T13:44:00,2026-01-05T07:01:00,in_app_chat,en,bot_then_agent,ST04,,yes,works_as_designed,no,3,14,diagnose_2025
+T00999,CL102,U02563,2025-12-31T15:10:00,2025-12-31T15:23:00,in_app_chat,en,bot_only,,matching-block,no,,no,,0,diagnose_2025
+T01000,CL115,U02852,2025-12-31T18:51:00,2025-12-31T20:32:00,in_app_chat,de,bot_then_agent,ST05,datev-export,no,,no,,23,diagnose_2025
+T01001,CL109,U02756,2026-04-01T11:51:00,2026-04-10T04:10:00,in_app_chat,en,bot_then_agent,ST08,approval-routing,yes,bug_confirmed,no,3,29,impact_2026
+T01002,CL077,U01903,2026-04-01T11:54:00,2026-04-01T14:54:00,in_app_chat,en,bot_then_agent,ST05,datev-export,no,,no,5,11,impact_2026
+T01003,CL052,U01301,2026-04-01T13:43:00,2026-04-01T14:00:00,in_app_chat,en,bot_only,,bug,no,,no,4,0,impact_2026
+T01004,CL066,U01593,2026-04-02T09:36:00,2026-04-02T11:45:00,in_app_chat,en,bot_then_agent,ST10,free-text-request,no,,no,,42,impact_2026
+T01005,CL030,U00720,2026-04-02T13:09:00,2026-04-02T14:22:00,in_app_chat,en,bot_then_agent,ST07,billing,no,,no,,14,impact_2026
+T01006,CL053,U01326,2026-04-02T15:37:00,2026-04-02T18:17:00,in_app_chat,en,bot_then_agent,ST12,approval-stuck,no,,no,,11,impact_2026
+T01007,CL101,U02515,2026-04-03T12:40:00,2026-04-14T02:34:00,in_app_chat,de,bot_then_agent,ST01,duplicate-invoice,yes,bug_confirmed,yes,2,20,impact_2026
+T01008,CL013,U00301,2026-04-04T11:13:00,2026-04-07T12:25:00,in_app_chat,en,bot_then_agent,ST01,sap-sync,no,,yes,,14,impact_2026
+T01009,CL078,U01914,2026-04-06T07:31:00,2026-04-12T01:57:00,in_app_chat,de,bot_then_agent,ST05,duplicate-invoice,yes,bug_confirmed,no,5,8,impact_2026
+T01010,CL117,U02936,2026-04-06T10:34:00,2026-04-07T13:48:00,email,en,agent_only,ST07,portal-login,no,,no,,11,impact_2026
+T01011,CL056,U01378,2026-04-07T07:04:00,2026-04-07T07:15:00,in_app_chat,en,bot_only,,e-invoice,no,,no,4,0,impact_2026
+T01012,CL017,U00410,2026-04-07T10:30:00,2026-04-20T13:49:00,in_app_chat,en,bot_then_agent,ST10,permissions,yes,bug_confirmed,yes,2,20,impact_2026
+T01013,CL096,U02379,2026-04-07T11:34:00,2026-04-07T11:51:00,in_app_chat,en,bot_only,,,no,,no,1,0,impact_2026
+T01014,CL001,U00025,2026-04-07T12:50:00,2026-04-07T13:05:00,in_app_chat,en,bot_only,,portal-login,no,,no,4,0,impact_2026
+T01015,CL094,U02357,2026-04-07T15:21:00,2026-04-07T15:38:00,in_app_chat,de,bot_only,,bug,no,,no,4,0,impact_2026
+T01016,CL116,U02877,2026-04-07T15:25:00,2026-04-15T01:04:00,in_app_chat,en,bot_then_agent,ST12,approval-rules,yes,works_as_designed,no,,27,impact_2026
+T01017,CL102,U02543,2026-04-07T16:13:00,2026-04-12T18:29:00,email,en,agent_only,ST04,datev-export,no,,yes,,68,impact_2026
+T01018,CL116,U02902,2026-04-07T16:37:00,2026-04-08T11:48:00,email,en,agent_only,ST04,,no,,no,,8,impact_2026
+T01019,CL015,U00363,2026-04-08T07:26:00,2026-04-08T11:44:00,in_app_chat,en,bot_then_agent,ST03,,no,,no,,80,impact_2026
+T01020,CL078,U01924,2026-04-08T11:14:00,2026-04-08T12:27:00,in_app_chat,de,bot_then_agent,ST07,billing,no,,no,,14,impact_2026
+T01021,CL068,U01667,2026-04-08T13:06:00,2026-04-15T22:50:00,in_app_chat,en,bot_then_agent,ST04,"e-invoice, bug",yes,bug_confirmed,no,,20,impact_2026
+T01022,CL037,U00904,2026-04-09T08:19:00,2026-04-09T08:36:00,in_app_chat,en,bot_only,,portal-login,no,,no,,0,impact_2026
+T01023,CL039,U01000,2026-04-09T13:23:00,2026-04-11T05:23:00,email,en,agent_only,ST06,"invoice-data, bug",no,,no,,28,impact_2026
+T01024,CL088,U02157,2026-04-09T14:40:00,2026-04-09T17:40:00,in_app_chat,en,bot_then_agent,ST01,datev-export,no,,no,5,11,impact_2026
+T01025,CL035,U00840,2026-04-10T07:47:00,2026-04-18T02:00:00,in_app_chat,en,bot_then_agent,ST12,permissions,yes,bug_confirmed,yes,1,41,impact_2026
+T01026,CL035,U00841,2026-04-10T08:34:00,2026-04-10T08:39:00,in_app_chat,en,bot_only,,matching-block,no,,no,4,0,impact_2026
+T01027,CL092,U02293,2026-04-10T10:26:00,2026-04-14T03:48:00,email,en,agent_only,ST03,e-invoice,yes,bug_confirmed,no,5,8,impact_2026
+T01028,CL071,U01728,2026-04-10T12:26:00,2026-04-10T12:32:00,in_app_chat,de,bot_only,,"invoice-data, bug",no,,no,,0,impact_2026
+T01029,CL077,U01864,2026-04-10T13:05:00,2026-04-10T13:22:00,in_app_chat,de,bot_only,,approval-rules,no,,no,,0,impact_2026
+T01030,CL106,U02655,2026-04-10T13:17:00,2026-04-10T15:28:00,in_app_chat,en,bot_then_agent,ST04,,no,,no,3,11,impact_2026
+T01031,CL081,U01977,2026-04-12T15:17:00,2026-04-12T15:32:00,in_app_chat,en,bot_only,,approval-stuck,no,,no,4,0,impact_2026
+T01032,CL113,U02817,2026-04-13T08:24:00,2026-04-13T17:19:00,in_app_chat,en,bot_then_agent,ST01,sap-sync,no,,no,3,16,impact_2026
+T01033,CL110,U02772,2026-04-13T10:04:00,2026-04-15T04:54:00,email,de,agent_only,ST03,matching-block,yes,works_as_designed,no,,10,impact_2026
+T01034,CL048,U01206,2026-04-13T12:06:00,2026-04-13T12:18:00,in_app_chat,de,bot_only,,bank-details,no,,no,3,0,impact_2026
+T01035,CL095,U02360,2026-04-13T17:39:00,2026-04-13T17:54:00,in_app_chat,de,bot_only,,approval-routing,no,,no,,0,impact_2026
+T01036,CL004,U00074,2026-04-14T10:48:00,2026-04-17T12:48:00,email,en,agent_only,ST10,urgent,no,,yes,,6,impact_2026
+T01037,CL014,U00320,2026-04-14T12:32:00,2026-04-14T12:40:00,in_app_chat,en,bot_only,,approval-rules,no,,no,3,0,impact_2026
+T01038,CL092,U02293,2026-04-14T13:06:00,2026-04-14T14:30:00,in_app_chat,en,bot_then_agent,ST02,,no,,no,,34,impact_2026
+T01039,CL078,U01921,2026-04-14T13:50:00,2026-04-21T12:43:00,email,en,agent_only,ST08,approval-routing,yes,bug_confirmed,no,3,21,impact_2026
+T01040,CL071,U01727,2026-04-14T17:07:00,2026-04-22T20:49:00,in_app_chat,de,bot_then_agent,ST05,sap-sync,yes,bug_confirmed,no,,18,impact_2026
+T01041,CL091,U02278,2026-04-15T07:11:00,2026-04-16T09:49:00,email,en,agent_only,ST01,matching-block,yes,works_as_designed,no,5,7,impact_2026
+T01042,CL077,U01900,2026-04-15T15:45:00,2026-04-17T12:17:00,in_app_chat,de,bot_only,,e-invoice,no,,yes,3,0,impact_2026
+T01043,CL049,U01222,2026-04-16T14:55:00,2026-04-17T10:06:00,email,en,agent_only,ST03,,no,,no,,8,impact_2026
+T01044,CL003,U00056,2026-04-17T08:08:00,2026-04-27T00:09:00,in_app_chat,en,bot_then_agent,ST04,,yes,bug_confirmed,no,,9,impact_2026
+T01045,CL101,U02541,2026-04-17T14:27:00,2026-04-19T04:15:00,in_app_chat,en,bot_then_agent,ST01,other,no,,no,,13,impact_2026
+T01046,CL067,U01637,2026-04-19T15:35:00,2026-04-27T01:19:00,in_app_chat,en,bot_then_agent,ST02,"e-invoice, bug",yes,bug_confirmed,no,,20,impact_2026
+T01047,CL068,U01653,2026-04-20T09:11:00,2026-04-29T05:06:00,email,de,agent_only,ST03,e-invoice,yes,bug_confirmed,no,,80,impact_2026
+T01048,CL101,U02509,2026-04-20T09:35:00,2026-04-21T04:41:00,email,de,agent_only,ST10,billing,no,,no,2,26,impact_2026
+T01049,CL116,U02878,2026-04-20T14:15:00,2026-04-20T14:30:00,in_app_chat,en,bot_only,,invoice-data,no,,no,,0,impact_2026
+T01050,CL098,U02428,2026-04-21T10:27:00,2026-04-29T14:09:00,in_app_chat,en,bot_then_agent,ST06,sap-sync,yes,bug_confirmed,no,,18,impact_2026
+T01051,CL087,U02127,2026-04-21T11:13:00,2026-04-21T16:31:00,in_app_chat,en,bot_then_agent,ST12,"payment-question, urgent",no,,no,,12,impact_2026
+T01052,CL025,U00601,2026-04-22T07:55:00,2026-04-22T08:04:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,impact_2026
+T01053,CL069,U01701,2026-04-22T08:16:00,2026-04-22T11:38:00,email,en,agent_only,ST02,,no,,no,,28,impact_2026
+T01054,CL111,U02777,2026-04-22T08:39:00,2026-05-05T11:58:00,in_app_chat,en,bot_then_agent,ST07,permissions,yes,bug_confirmed,yes,2,20,impact_2026
+T01055,CL108,U02717,2026-04-22T11:24:00,2026-04-22T11:33:00,in_app_chat,en,bot_only,,,no,,no,5,0,impact_2026
+T01056,CL104,U02628,2026-04-22T11:32:00,2026-04-22T14:28:00,in_app_chat,de,bot_then_agent,ST07,approval-stuck,no,,no,,9,impact_2026
+T01057,CL036,U00873,2026-04-22T12:33:00,2026-04-23T14:42:00,email,en,agent_only,ST04,e-invoice,no,,no,,25,impact_2026
+T01058,CL053,U01304,2026-04-23T07:33:00,2026-04-27T00:55:00,email,en,agent_only,ST01,e-invoice,yes,bug_confirmed,no,5,8,impact_2026
+T01059,CL003,U00063,2026-04-23T09:31:00,2026-04-23T09:45:00,in_app_chat,en,bot_only,,matching-block,no,,no,,0,impact_2026
+T01060,CL030,U00731,2026-04-23T16:21:00,2026-04-23T16:38:00,in_app_chat,en,bot_only,,portal-login,no,,no,,0,impact_2026
+T01061,CL001,U00019,2026-04-23T16:30:00,2026-04-26T10:47:00,in_app_chat,en,bot_then_agent,ST08,permissions,no,,yes,,10,impact_2026
+T01062,CL009,U00201,2026-04-24T07:09:00,2026-04-26T01:59:00,email,en,agent_only,ST06,matching-block,no,,no,,10,impact_2026
+T01063,CL074,U01791,2026-04-24T08:02:00,2026-04-24T08:15:00,in_app_chat,de,bot_only,,approval-rules,no,,no,,0,impact_2026
+T01064,CL098,U02438,2026-04-24T11:02:00,2026-04-26T03:03:00,in_app_chat,en,bot_then_agent,ST05,,no,,yes,,13,impact_2026
+T01065,CL024,U00537,2026-04-24T12:26:00,2026-04-27T06:43:00,in_app_chat,en,bot_then_agent,ST12,permissions,no,,yes,,10,impact_2026
+T01066,CL056,U01385,2026-04-27T08:58:00,2026-04-27T09:02:00,in_app_chat,en,bot_only,,invoice-data,no,,no,3,0,impact_2026
+T01067,CL098,U02428,2026-04-27T16:21:00,2026-05-10T13:59:00,email,en,agent_only,ST02,sap-sync,yes,bug_confirmed,yes,,54,impact_2026
+T01068,CL026,U00619,2026-04-28T08:15:00,2026-04-28T11:15:00,in_app_chat,de,bot_then_agent,ST03,datev-export,no,,no,5,11,impact_2026
+T01069,CL095,U02374,2026-04-28T12:23:00,2026-04-29T10:11:00,email,en,agent_only,ST10,bank-details,no,,no,,16,impact_2026
+T01070,CL016,U00376,2026-04-28T12:40:00,2026-04-28T12:56:00,in_app_chat,de,bot_only,,"approval-routing, urgent",no,,no,4,0,impact_2026
+T01071,CL075,U01812,2026-04-28T17:32:00,2026-04-28T18:40:00,in_app_chat,de,bot_then_agent,ST07,,no,,no,,9,impact_2026
+T01072,CL029,U00705,2026-04-29T07:36:00,2026-05-12T22:31:00,email,en,agent_only,ST04,,yes,bug_confirmed,yes,5,26,impact_2026
+T01073,CL004,U00087,2026-04-29T08:15:00,2026-04-29T11:16:00,in_app_chat,de,bot_then_agent,ST03,e-invoice,no,,no,3,8,impact_2026
+T01074,CL092,U02302,2026-04-29T08:35:00,2026-05-09T00:36:00,in_app_chat,en,bot_then_agent,ST03,,yes,bug_confirmed,no,,9,impact_2026
+T01075,CL092,U02299,2026-04-29T12:32:00,2026-05-12T10:10:00,email,en,agent_only,ST05,sap-sync,yes,bug_confirmed,yes,,54,impact_2026
+T01076,CL075,U01826,2026-04-29T16:12:00,2026-04-29T16:26:00,in_app_chat,de,bot_only,,"sap-sync, bug",no,,no,,0,impact_2026
+T01077,CL050,U01249,2026-04-29T17:41:00,2026-04-29T17:47:00,in_app_chat,en,bot_only,,matching-block,no,,no,3,0,impact_2026
+T01078,CL080,U01965,2026-04-30T07:19:00,2026-04-30T12:24:00,in_app_chat,de,bot_then_agent,ST10,payment-question,no,,no,2,31,impact_2026
+T01079,CL005,U00092,2026-04-30T12:04:00,2026-05-13T15:23:00,in_app_chat,en,bot_then_agent,ST10,permissions,yes,bug_confirmed,yes,2,20,impact_2026
+T01080,CL051,U01265,2026-04-30T12:11:00,2026-04-30T12:18:00,in_app_chat,en,bot_only,,"e-invoice, urgent",no,,no,,0,impact_2026
+T01081,CL063,U01537,2026-04-30T13:31:00,2026-04-30T13:38:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,impact_2026
+T01082,CL014,U00332,2026-04-30T13:38:00,2026-04-30T13:41:00,in_app_chat,en,bot_only,,permissions,no,,no,,0,impact_2026
+T01083,CL069,U01701,2026-04-30T14:57:00,2026-05-08T09:10:00,in_app_chat,en,bot_then_agent,ST11,permissions,yes,bug_confirmed,yes,1,41,impact_2026
+T01084,CL075,U01816,2026-05-01T07:14:00,2026-05-01T14:57:00,email,de,agent_only,ST10,portal-login,no,,no,5,22,impact_2026
+T01085,CL025,U00586,2026-05-04T14:30:00,2026-05-04T14:35:00,in_app_chat,en,bot_only,,e-invoice,no,,no,,0,impact_2026
+T01086,CL010,U00222,2026-05-04T16:27:00,2026-05-04T16:32:00,in_app_chat,en,bot_only,,bank-details,no,,no,,0,impact_2026
+T01087,CL040,U01007,2026-05-04T16:59:00,2026-05-04T22:50:00,in_app_chat,en,bot_then_agent,ST10,billing,no,,no,,12,impact_2026
+T01088,CL100,U02507,2026-05-05T07:51:00,2026-05-05T12:56:00,in_app_chat,en,bot_then_agent,ST08,payment-question,no,,no,2,31,impact_2026
+T01089,CL075,U01826,2026-05-05T12:21:00,2026-05-05T15:24:00,in_app_chat,de,bot_then_agent,ST05,sap-sync,no,,no,4,23,impact_2026
+T01090,CL086,U02091,2026-05-05T12:41:00,2026-05-08T10:55:00,in_app_chat,en,bot_only,,portal-login,no,,yes,4,0,impact_2026
+T01091,CL092,U02286,2026-05-05T12:45:00,2026-05-05T12:51:00,in_app_chat,en,bot_only,,"approval-rules, how-to",no,,no,3,0,impact_2026
+T01092,CL047,U01192,2026-05-05T14:45:00,2026-05-13T18:32:00,in_app_chat,en,bot_then_agent,ST05,e-invoice,yes,bug_confirmed,no,4,16,impact_2026
+T01093,CL026,U00605,2026-05-05T16:52:00,2026-05-06T11:58:00,email,de,agent_only,ST10,billing,no,,no,2,26,impact_2026
+T01094,CL096,U02390,2026-05-05T17:17:00,2026-05-05T17:25:00,in_app_chat,en,bot_only,,approval-rules,no,,no,3,0,impact_2026
+T01095,CL067,U01603,2026-05-06T08:30:00,2026-05-12T08:45:00,in_app_chat,en,bot_then_agent,ST07,"urgent, bug",yes,bug_confirmed,no,,50,impact_2026
+T01096,CL077,U01893,2026-05-06T09:13:00,2026-05-06T09:22:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,impact_2026
+T01097,CL067,U01637,2026-05-06T11:46:00,2026-05-12T22:22:00,in_app_chat,en,bot_then_agent,ST03,bug,no,,no,3,17,impact_2026
+T01098,CL113,U02817,2026-05-06T13:45:00,2026-05-12T11:52:00,email,en,agent_only,ST12,approval-rules,yes,bug_confirmed,no,,29,impact_2026
+T01099,CL101,U02525,2026-05-06T14:11:00,2026-05-15T08:29:00,email,en,agent_only,ST04,e-invoice,yes,bug_confirmed,no,3,8,impact_2026
+T01100,CL045,U01104,2026-05-07T13:32:00,2026-05-08T16:42:00,email,en,agent_only,ST12,billing,no,,no,,19,impact_2026
+T01101,CL036,U00867,2026-05-08T07:12:00,2026-05-08T07:29:00,in_app_chat,en,bot_only,,payment-question,no,,no,3,0,impact_2026
+T01102,CL013,U00301,2026-05-08T09:42:00,2026-05-08T09:55:00,in_app_chat,en,bot_only,,"sap-sync, urgent",no,,no,4,0,impact_2026
+T01103,CL009,U00181,2026-05-08T11:55:00,2026-05-12T19:23:00,in_app_chat,de,bot_then_agent,ST01,"e-invoice, bug",yes,bug_confirmed,no,,9,impact_2026
+T01104,CL071,U01739,2026-05-08T12:26:00,2026-05-11T13:38:00,in_app_chat,de,bot_then_agent,ST01,sap-sync,no,,yes,,14,impact_2026
+T01105,CL016,U00368,2026-05-08T13:23:00,2026-05-08T13:33:00,in_app_chat,en,bot_only,,"approval-rules, how-to",no,,no,2,0,impact_2026
+T01106,CL071,U01727,2026-05-08T15:47:00,2026-05-08T19:09:00,email,de,agent_only,ST05,,no,,no,,28,impact_2026
+T01107,CL001,U00001,2026-05-09T10:21:00,2026-05-10T05:27:00,email,de,agent_only,ST07,billing,no,,no,2,26,impact_2026
+T01108,CL028,U00651,2026-05-11T07:24:00,2026-05-11T07:35:00,in_app_chat,de,bot_only,,e-invoice,no,,no,4,0,impact_2026
+T01109,CL009,U00181,2026-05-11T07:29:00,2026-05-12T01:47:00,in_app_chat,de,bot_then_agent,ST05,,no,,no,4,7,impact_2026
+T01110,CL057,U01404,2026-05-11T08:52:00,2026-05-13T00:52:00,email,de,agent_only,ST03,"invoice-data, bug",no,,no,,28,impact_2026
+T01111,CL118,U02940,2026-05-11T09:54:00,2026-05-19T18:49:00,in_app_chat,en,bot_then_agent,ST03,"duplicate-invoice, bug",yes,bug_confirmed,no,,43,impact_2026
+T01112,CL100,U02496,2026-05-11T13:13:00,2026-05-11T13:22:00,in_app_chat,de,bot_only,,sap-sync,no,,no,,0,impact_2026
+T01113,CL023,U00517,2026-05-11T15:04:00,2026-05-23T02:10:00,in_app_chat,de,bot_then_agent,ST05,"sap-sync, bug",yes,bug_confirmed,no,4,36,impact_2026
+T01114,CL057,U01413,2026-05-12T07:27:00,2026-05-12T07:42:00,in_app_chat,de,bot_only,,invoice-data,no,,no,,0,impact_2026
+T01115,CL011,U00245,2026-05-12T10:34:00,2026-05-12T11:47:00,in_app_chat,en,bot_then_agent,ST07,billing,no,,no,,14,impact_2026
+T01116,CL120,U02995,2026-05-13T07:07:00,2026-05-13T07:20:00,in_app_chat,en,bot_only,,,no,,no,,0,impact_2026
+T01117,CL007,U00150,2026-05-13T10:02:00,2026-05-15T09:00:00,email,de,agent_only,ST05,invoice-data,no,,yes,,44,impact_2026
+T01118,CL112,U02795,2026-05-13T10:37:00,2026-05-13T10:45:00,in_app_chat,en,bot_only,,,no,,no,1,0,impact_2026
+T01119,CL090,U02221,2026-05-13T13:59:00,2026-05-13T17:05:00,in_app_chat,en,bot_then_agent,ST12,,no,,no,,3,impact_2026
+T01120,CL033,U00791,2026-05-13T15:51:00,2026-05-22T20:25:00,in_app_chat,en,bot_then_agent,ST04,e-invoice,yes,bug_confirmed,no,,18,impact_2026
+T01121,CL016,U00368,2026-05-13T17:28:00,2026-05-13T17:34:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,impact_2026
+T01122,CL100,U02492,2026-05-14T07:27:00,2026-05-14T10:49:00,email,de,agent_only,ST03,,no,,no,,28,impact_2026
+T01123,CL014,U00312,2026-05-15T11:28:00,2026-05-15T11:35:00,in_app_chat,en,bot_only,,approval-rules,no,,no,3,0,impact_2026
+T01124,CL035,U00844,2026-05-15T12:02:00,2026-05-15T16:28:00,in_app_chat,en,bot_then_agent,ST01,e-invoice,no,,no,,8,impact_2026
+T01125,CL077,U01871,2026-05-15T14:49:00,2026-05-15T14:54:00,in_app_chat,de,bot_only,,permissions,no,,no,,0,impact_2026
+T01126,CL082,U02006,2026-05-15T14:58:00,2026-05-23T09:11:00,in_app_chat,en,bot_then_agent,ST11,permissions,yes,bug_confirmed,yes,1,41,impact_2026
+T01127,CL049,U01226,2026-05-15T17:58:00,2026-05-15T18:09:00,in_app_chat,en,bot_only,,portal-login,no,,no,,0,impact_2026
+T01128,CL035,U00840,2026-05-18T10:07:00,2026-05-18T10:24:00,in_app_chat,en,bot_only,,billing,no,,no,4,0,impact_2026
+T01129,CL017,U00388,2026-05-18T13:27:00,2026-05-18T21:10:00,email,de,agent_only,ST07,portal-login,no,,no,5,22,impact_2026
+T01130,CL068,U01677,2026-05-18T13:56:00,2026-05-19T21:35:00,in_app_chat,en,bot_then_agent,ST07,"portal-login, how-to",no,,no,3,26,impact_2026
+T01131,CL117,U02911,2026-05-19T08:54:00,2026-05-21T09:31:00,in_app_chat,en,bot_then_agent,ST03,"sap-sync, bug",no,,yes,3,41,impact_2026
+T01132,CL117,U02912,2026-05-19T10:12:00,2026-05-29T10:22:00,in_app_chat,de,bot_then_agent,ST03,matching-block,no,,no,3,29,impact_2026
+T01133,CL015,U00345,2026-05-19T10:31:00,2026-05-19T15:20:00,in_app_chat,de,bot_then_agent,ST05,matching-block,no,,no,2,18,impact_2026
+T01134,CL057,U01413,2026-05-19T12:00:00,2026-05-19T12:16:00,in_app_chat,de,bot_only,,"duplicate-invoice, how-to",no,,no,2,0,impact_2026
+T01135,CL087,U02139,2026-05-19T14:23:00,2026-05-24T10:02:00,email,de,agent_only,ST07,setup,yes,works_as_designed,no,,25,impact_2026
+T01136,CL055,U01365,2026-05-19T15:50:00,2026-05-19T15:56:00,in_app_chat,en,bot_only,,"approval-rules, how-to",no,,no,3,0,impact_2026
+T01137,CL093,U02316,2026-05-19T17:06:00,2026-05-19T17:20:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,impact_2026
+T01138,CL048,U01213,2026-05-20T08:09:00,2026-05-20T08:20:00,in_app_chat,en,bot_only,,portal-login,no,,no,,0,impact_2026
+T01139,CL057,U01405,2026-05-20T08:18:00,2026-05-20T08:32:00,in_app_chat,de,bot_only,,approval-stuck,no,,no,,0,impact_2026
+T01140,CL084,U02043,2026-05-20T11:53:00,2026-05-20T11:59:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,impact_2026
+T01141,CL043,U01082,2026-05-20T16:28:00,2026-05-20T22:05:00,in_app_chat,en,bot_then_agent,ST08,"approval-rules, urgent",no,,no,4,9,impact_2026
+T01142,CL048,U01201,2026-05-21T10:05:00,2026-05-21T19:00:00,in_app_chat,en,bot_then_agent,ST05,sap-sync,no,,no,3,16,impact_2026
+T01143,CL095,U02360,2026-05-21T15:09:00,2026-05-21T16:22:00,in_app_chat,de,bot_then_agent,ST07,billing,no,,no,,14,impact_2026
+T01144,CL095,U02360,2026-05-22T07:47:00,2026-05-22T07:57:00,in_app_chat,de,bot_only,,"sap-sync, bug",no,,no,4,0,impact_2026
+T01145,CL100,U02492,2026-05-23T07:36:00,2026-05-23T07:39:00,in_app_chat,de,bot_only,,"sap-sync, bug",no,,no,,0,impact_2026
+T01146,CL020,U00462,2026-05-26T08:57:00,2026-05-26T11:57:00,in_app_chat,en,bot_then_agent,ST12,portal-login,no,,no,,21,impact_2026
+T01147,CL106,U02654,2026-05-26T12:02:00,2026-06-04T04:21:00,in_app_chat,en,bot_then_agent,ST12,approval-routing,yes,bug_confirmed,no,3,29,impact_2026
+T01148,CL073,U01766,2026-05-26T12:42:00,2026-05-28T04:18:00,in_app_chat,de,bot_then_agent,ST05,datev-export,no,,yes,1,63,impact_2026
+T01149,CL068,U01639,2026-05-26T14:27:00,2026-05-30T08:57:00,in_app_chat,en,bot_then_agent,ST06,invoice-data,yes,bug_confirmed,no,2,15,impact_2026
+T01150,CL056,U01378,2026-05-26T17:10:00,2026-05-26T17:27:00,in_app_chat,en,bot_only,,e-invoice,no,,no,4,0,impact_2026
+T01151,CL037,U00904,2026-05-27T10:29:00,2026-05-27T15:47:00,in_app_chat,en,bot_then_agent,ST08,"payment-question, urgent",no,,no,,12,impact_2026
+T01152,CL105,U02639,2026-05-27T10:48:00,2026-05-27T16:06:00,in_app_chat,en,bot_then_agent,ST08,"payment-question, urgent",no,,no,,12,impact_2026
+T01153,CL034,U00824,2026-05-27T11:06:00,2026-05-27T14:02:00,in_app_chat,en,bot_then_agent,ST09,approval-stuck,no,,no,,9,impact_2026
+T01154,CL098,U02428,2026-05-28T12:43:00,2026-05-30T04:19:00,in_app_chat,en,bot_then_agent,ST03,datev-export,no,,yes,1,63,impact_2026
+T01155,CL056,U01387,2026-05-28T14:41:00,2026-06-02T10:20:00,email,de,agent_only,ST10,setup,yes,works_as_designed,no,,25,impact_2026
+T01156,CL069,U01701,2026-05-29T09:57:00,2026-06-01T03:14:00,email,en,agent_only,ST05,,no,,yes,,11,impact_2026
+T01157,CL081,U01975,2026-05-29T10:10:00,2026-05-31T16:21:00,in_app_chat,en,bot_then_agent,ST04,duplicate-invoice,no,,yes,3,11,impact_2026
+T01158,CL029,U00688,2026-05-29T10:17:00,2026-05-29T10:25:00,in_app_chat,en,bot_only,,,no,,no,4,0,impact_2026
+T01159,CL116,U02877,2026-05-29T10:40:00,2026-06-06T15:02:00,email,en,agent_only,ST06,datev-export,yes,bug_confirmed,no,,22,impact_2026
+T01160,CL064,U01556,2026-05-29T10:44:00,2026-05-29T13:44:00,in_app_chat,de,bot_then_agent,ST10,portal-login,no,,no,,21,impact_2026
+T01161,CL036,U00879,2026-05-29T12:01:00,2026-06-03T06:23:00,email,de,agent_only,ST03,datev-export,no,,no,,49,impact_2026
+T01162,CL107,U02671,2026-05-29T13:59:00,2026-05-29T14:13:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,impact_2026
+T01163,CL037,U00923,2026-05-29T16:21:00,2026-06-07T08:40:00,in_app_chat,en,bot_then_agent,ST09,approval-routing,yes,bug_confirmed,no,3,29,impact_2026
+T01164,CL094,U02337,2026-05-29T16:47:00,2026-05-30T03:21:00,email,en,agent_only,ST10,billing,no,,no,,5,impact_2026
+T01165,CL092,U02286,2026-05-30T13:34:00,2026-05-30T13:49:00,in_app_chat,en,bot_only,,"approval-rules, how-to",no,,no,,0,impact_2026
+T01166,CL025,U00588,2026-06-01T07:43:00,2026-06-07T02:09:00,in_app_chat,en,bot_then_agent,ST01,duplicate-invoice,yes,bug_confirmed,no,5,8,impact_2026
+T01167,CL068,U01642,2026-06-01T12:35:00,2026-06-04T14:07:00,in_app_chat,en,bot_then_agent,ST11,bank-details,no,,yes,4,17,impact_2026
+T01168,CL088,U02167,2026-06-01T13:24:00,2026-06-01T13:34:00,in_app_chat,en,bot_only,,bank-details,no,,no,5,0,impact_2026
+T01169,CL084,U02043,2026-06-01T16:01:00,2026-06-01T16:10:00,in_app_chat,en,bot_only,,sap-sync,no,,no,3,0,impact_2026
+T01170,CL117,U02929,2026-06-01T16:02:00,2026-06-01T16:07:00,in_app_chat,en,bot_only,,sap-sync,no,,no,,0,impact_2026
+T01171,CL025,U00601,2026-06-01T16:15:00,2026-06-01T16:27:00,in_app_chat,en,bot_only,,sap-sync,no,,no,5,0,impact_2026
+T01172,CL039,U00986,2026-06-01T17:53:00,2026-06-02T22:16:00,email,en,agent_only,ST04,invoice-data,no,,no,3,24,impact_2026
+T01173,CL038,U00929,2026-06-01T17:57:00,2026-06-01T18:07:00,in_app_chat,de,bot_only,,"approval-rules, how-to",no,,no,2,0,impact_2026
+T01174,CL096,U02408,2026-06-02T12:29:00,2026-06-02T12:43:00,in_app_chat,en,bot_only,,,no,,no,,0,impact_2026
+T01175,CL059,U01467,2026-06-02T12:30:00,2026-06-02T14:13:00,in_app_chat,de,bot_then_agent,ST03,,no,,no,,10,impact_2026
+T01176,CL068,U01648,2026-06-02T13:15:00,2026-06-07T23:07:00,in_app_chat,en,bot_then_agent,ST05,e-invoice,yes,bug_confirmed,no,2,22,impact_2026
+T01177,CL029,U00705,2026-06-03T09:06:00,2026-06-03T09:14:00,in_app_chat,en,bot_only,,setup,no,,no,,0,impact_2026
+T01178,CL017,U00400,2026-06-03T09:48:00,2026-06-03T09:57:00,in_app_chat,de,bot_only,,,no,,no,5,0,impact_2026
+T01179,CL101,U02533,2026-06-03T10:28:00,2026-06-04T05:14:00,email,de,agent_only,ST10,approval-routing,no,,no,3,12,impact_2026
+T01180,CL094,U02349,2026-06-03T15:39:00,2026-06-03T15:46:00,in_app_chat,en,bot_only,,"e-invoice, urgent",no,,no,,0,impact_2026
+T01181,CL047,U01175,2026-06-03T17:33:00,2026-06-03T17:41:00,in_app_chat,de,bot_only,,approval-rules,no,,no,3,0,impact_2026
+T01182,CL081,U01983,2026-06-04T09:42:00,2026-06-09T11:57:00,email,en,agent_only,ST05,e-invoice,yes,bug_confirmed,no,4,11,impact_2026
+T01183,CL105,U02632,2026-06-04T16:33:00,2026-06-04T16:46:00,in_app_chat,en,bot_only,,"sap-sync, urgent",no,,no,4,0,impact_2026
+T01184,CL120,U02978,2026-06-05T13:01:00,2026-06-05T15:07:00,in_app_chat,en,bot_then_agent,ST06,datev-export,no,,no,3,20,impact_2026
+T01185,CL061,U01490,2026-06-05T15:39:00,2026-06-05T15:43:00,in_app_chat,en,bot_only,,"invoice-data, urgent",no,,no,,0,impact_2026
+T01186,CL051,U01262,2026-06-05T15:43:00,2026-06-05T23:29:00,email,de,agent_only,ST03,"invoice-data, bug",no,,no,,17,impact_2026
+T01187,CL092,U02298,2026-06-08T15:02:00,2026-06-21T12:40:00,email,en,agent_only,ST03,sap-sync,yes,bug_confirmed,yes,,54,impact_2026
+T01188,CL096,U02401,2026-06-08T16:37:00,2026-06-08T16:42:00,in_app_chat,en,bot_only,,bank-details,no,,no,,0,impact_2026
+T01189,CL037,U00928,2026-06-09T10:24:00,2026-06-09T16:00:00,in_app_chat,en,bot_then_agent,ST01,,no,,no,,8,impact_2026
+T01190,CL047,U01185,2026-06-09T15:35:00,2026-06-09T15:42:00,in_app_chat,en,bot_only,,e-invoice,no,,no,4,0,impact_2026
+T01191,CL062,U01508,2026-06-09T17:16:00,2026-06-10T23:16:00,email,en,agent_only,ST06,urgent,no,,no,4,7,impact_2026
+T01192,CL060,U01473,2026-06-09T17:49:00,2026-06-09T22:14:00,in_app_chat,en,bot_then_agent,ST12,billing,no,,no,,22,impact_2026
+T01193,CL110,U02763,2026-06-09T17:50:00,2026-06-09T18:06:00,in_app_chat,de,bot_only,,portal-login,no,,no,,0,impact_2026
+T01194,CL098,U02436,2026-06-10T09:38:00,2026-06-10T12:39:00,in_app_chat,en,bot_then_agent,ST05,e-invoice,no,,no,3,8,impact_2026
+T01195,CL116,U02878,2026-06-10T12:29:00,2026-06-11T02:30:00,email,en,agent_only,ST05,,no,,no,5,18,impact_2026
+T01196,CL003,U00056,2026-06-10T13:27:00,2026-06-10T13:36:00,in_app_chat,en,bot_only,,invoice-data,no,,no,4,0,impact_2026
+T01197,CL103,U02608,2026-06-10T16:19:00,2026-06-10T16:31:00,in_app_chat,de,bot_only,,portal-login,no,,no,4,0,impact_2026
+T01198,CL119,U02957,2026-06-10T17:05:00,2026-06-10T17:10:00,in_app_chat,en,bot_only,,,no,,no,,0,impact_2026
+T01199,CL075,U01826,2026-06-11T07:51:00,2026-06-11T07:54:00,in_app_chat,de,bot_only,,"sap-sync, bug",no,,no,,0,impact_2026
+T01200,CL042,U01050,2026-06-11T09:13:00,2026-06-18T08:21:00,in_app_chat,en,bot_then_agent,ST12,"approval-rules, urgent",yes,bug_confirmed,no,,10,impact_2026
+T01201,CL023,U00527,2026-06-11T14:38:00,2026-06-11T14:55:00,in_app_chat,en,bot_only,,,no,,no,1,0,impact_2026
+T01202,CL019,U00455,2026-06-11T16:09:00,2026-06-12T01:53:00,email,de,agent_only,ST05,e-invoice,no,,no,,8,impact_2026
+T01203,CL098,U02438,2026-06-11T17:39:00,2026-06-11T17:45:00,in_app_chat,en,bot_only,,invoice-data,no,,no,5,0,impact_2026
+T01204,CL022,U00500,2026-06-12T07:23:00,2026-06-19T06:16:00,email,en,agent_only,ST10,approval-routing,yes,bug_confirmed,no,3,21,impact_2026
+T01205,CL033,U00794,2026-06-12T10:11:00,2026-06-12T10:26:00,in_app_chat,en,bot_only,,approval-stuck,no,,no,4,0,impact_2026
+T01206,CL072,U01764,2026-06-12T15:05:00,2026-06-14T06:52:00,email,en,agent_only,ST07,payment-question,no,,no,,19,impact_2026
+T01207,CL068,U01675,2026-06-12T15:08:00,2026-06-23T18:29:00,email,en,agent_only,ST07,free-text-request,yes,bug_confirmed,no,4,14,impact_2026
+T01208,CL003,U00065,2026-06-13T14:21:00,2026-06-15T20:32:00,in_app_chat,en,bot_then_agent,ST02,duplicate-invoice,no,,yes,3,11,impact_2026
+T01209,CL077,U01871,2026-06-15T15:11:00,2026-06-20T17:27:00,email,de,agent_only,ST03,datev-export,no,,yes,,68,impact_2026
+T01210,CL014,U00333,2026-06-15T16:28:00,2026-06-15T21:33:00,in_app_chat,en,bot_then_agent,ST11,payment-question,no,,no,2,31,impact_2026
+T01211,CL058,U01446,2026-06-16T08:27:00,2026-06-16T08:33:00,in_app_chat,en,bot_only,,matching-block,no,,no,3,0,impact_2026
+T01212,CL010,U00232,2026-06-16T08:32:00,2026-06-25T22:20:00,in_app_chat,de,bot_then_agent,ST03,"e-invoice, urgent",yes,bug_confirmed,no,,13,impact_2026
+T01213,CL007,U00153,2026-06-16T10:19:00,2026-06-16T10:32:00,in_app_chat,de,bot_only,,,no,,no,,0,impact_2026
+T01214,CL088,U02177,2026-06-16T11:50:00,2026-06-16T12:07:00,in_app_chat,de,bot_only,,duplicate-invoice,no,,no,,0,impact_2026
+T01215,CL114,U02833,2026-06-16T12:51:00,2026-06-22T10:07:00,email,en,agent_only,ST07,"approval-rules, urgent",yes,bug_confirmed,no,,6,impact_2026
+T01216,CL090,U02251,2026-06-16T13:38:00,2026-06-16T13:53:00,in_app_chat,en,bot_only,,approval-stuck,no,,no,4,0,impact_2026
+T01217,CL054,U01352,2026-06-16T16:52:00,2026-06-18T08:42:00,email,en,agent_only,ST02,,no,,no,4,17,impact_2026
+T01218,CL060,U01473,2026-06-17T10:10:00,2026-06-24T23:03:00,email,en,agent_only,ST12,approval-rules,no,,yes,,17,impact_2026
+T01219,CL079,U01938,2026-06-17T11:13:00,2026-06-17T11:29:00,in_app_chat,en,bot_only,,"portal-login, how-to",no,,no,5,0,impact_2026
+T01220,CL063,U01528,2026-06-17T11:23:00,2026-06-17T11:30:00,in_app_chat,en,bot_only,,portal-login,no,,no,4,0,impact_2026
+T01221,CL034,U00804,2026-06-17T13:55:00,2026-06-17T14:05:00,in_app_chat,de,bot_only,,bank-details,no,,no,5,0,impact_2026
+T01222,CL070,U01721,2026-06-17T15:35:00,2026-06-17T15:39:00,in_app_chat,de,bot_only,,approval-stuck,no,,no,,0,impact_2026
+T01223,CL051,U01261,2026-06-17T15:36:00,2026-06-17T15:45:00,in_app_chat,de,bot_only,,approval-rules,no,,no,,0,impact_2026
+T01224,CL088,U02163,2026-06-18T08:27:00,2026-06-19T17:59:00,in_app_chat,en,bot_then_agent,ST12,approval-rules,no,,no,,26,impact_2026
+T01225,CL106,U02655,2026-06-18T08:55:00,2026-06-22T03:25:00,in_app_chat,en,bot_then_agent,ST03,invoice-data,yes,bug_confirmed,no,2,15,impact_2026
+T01226,CL008,U00159,2026-06-18T09:13:00,2026-06-18T12:13:00,in_app_chat,en,bot_then_agent,ST05,datev-export,no,,no,5,11,impact_2026
+T01227,CL077,U01871,2026-06-18T12:32:00,2026-06-23T06:54:00,email,de,agent_only,ST05,datev-export,no,,no,,49,impact_2026
+T01228,CL104,U02626,2026-06-18T16:51:00,2026-06-18T17:08:00,in_app_chat,en,bot_only,,,no,,no,4,0,impact_2026
+T01229,CL099,U02477,2026-06-18T17:11:00,2026-06-18T17:26:00,in_app_chat,en,bot_only,,approval-stuck,no,,no,4,0,impact_2026
+T01230,CL109,U02730,2026-06-21T10:27:00,2026-06-23T21:46:00,in_app_chat,en,bot_then_agent,ST06,sap-sync,no,,yes,1,49,impact_2026
+T01231,CL019,U00431,2026-06-22T08:32:00,2026-06-22T08:43:00,in_app_chat,en,bot_only,,e-invoice,no,,no,,0,impact_2026
+T01232,CL072,U01746,2026-06-22T08:56:00,2026-06-22T09:51:00,in_app_chat,en,bot_then_agent,ST12,how-to,no,,no,,55,impact_2026
+T01233,CL016,U00369,2026-06-22T09:04:00,2026-06-22T09:10:00,in_app_chat,de,bot_only,,"invoice-data, bug",no,,no,,0,impact_2026
+T01234,CL071,U01737,2026-06-22T10:05:00,2026-06-22T13:17:00,in_app_chat,en,bot_then_agent,ST03,matching-block,no,,no,4,11,impact_2026
+T01235,CL017,U00385,2026-06-22T15:33:00,2026-06-22T17:16:00,in_app_chat,en,bot_then_agent,ST04,,no,,no,,10,impact_2026
+T01236,CL100,U02481,2026-06-22T17:58:00,2026-06-29T21:14:00,email,en,agent_only,ST03,,no,,no,3,7,impact_2026
+T01237,CL017,U00389,2026-06-23T09:47:00,2026-06-24T00:05:00,email,en,agent_only,ST08,"payment-question, urgent",no,,no,,14,impact_2026
+T01238,CL076,U01862,2026-06-23T11:18:00,2026-06-23T14:18:00,in_app_chat,de,bot_then_agent,ST07,portal-login,no,,no,,21,impact_2026
+T01239,CL114,U02833,2026-06-23T15:48:00,2026-06-23T18:24:00,in_app_chat,en,bot_then_agent,ST10,"approval-rules, urgent",no,,no,,8,impact_2026
+T01240,CL065,U01562,2026-06-23T17:47:00,2026-06-23T21:31:00,in_app_chat,en,bot_then_agent,ST10,billing,no,,no,,13,impact_2026
+T01241,CL073,U01775,2026-06-24T07:31:00,2026-06-24T07:34:00,in_app_chat,en,bot_only,,permissions,no,,no,,0,impact_2026
+T01242,CL006,U00116,2026-06-24T08:22:00,2026-06-24T08:30:00,in_app_chat,de,bot_only,,datev-export,no,,no,,0,impact_2026
+T01243,CL093,U02326,2026-06-24T13:57:00,2026-06-24T16:51:00,in_app_chat,en,bot_then_agent,ST10,approval-rules,no,,no,3,7,impact_2026
+T01244,CL065,U01569,2026-06-25T08:51:00,2026-06-25T09:00:00,in_app_chat,en,bot_only,,approval-rules,no,,no,,0,impact_2026
+T01245,CL088,U02158,2026-06-25T08:55:00,2026-06-25T09:01:00,in_app_chat,de,bot_only,,matching-block,no,,no,3,0,impact_2026
+T01246,CL090,U02218,2026-06-25T13:35:00,2026-06-26T07:53:00,in_app_chat,en,bot_then_agent,ST04,,no,,no,4,7,impact_2026
+T01247,CL120,U02993,2026-06-26T12:49:00,2026-06-26T23:23:00,email,en,agent_only,ST09,billing,no,,no,,5,impact_2026
+T01248,CL017,U00403,2026-06-26T15:41:00,2026-06-30T09:03:00,email,de,agent_only,ST01,e-invoice,yes,bug_confirmed,no,5,8,impact_2026
+T01249,CL034,U00818,2026-06-26T17:49:00,2026-06-26T18:05:00,in_app_chat,de,bot_only,,"duplicate-invoice, how-to",no,,no,2,0,impact_2026
+T01250,CL103,U02588,2026-06-27T09:10:00,2026-07-02T11:26:00,email,en,agent_only,ST04,datev-export,no,,yes,,68,impact_2026
+T01251,CL059,U01472,2026-06-28T14:18:00,2026-07-07T18:52:00,in_app_chat,en,bot_then_agent,ST04,e-invoice,yes,bug_confirmed,no,,18,impact_2026
+T01252,CL084,U02043,2026-06-29T12:56:00,2026-07-01T11:21:00,in_app_chat,en,bot_then_agent,ST06,datev-export,no,,yes,3,49,impact_2026
+T01253,CL018,U00412,2026-06-29T14:00:00,2026-07-04T16:16:00,in_app_chat,de,bot_then_agent,ST03,e-invoice,yes,bug_confirmed,no,4,5,impact_2026
+T01254,CL049,U01221,2026-06-29T15:05:00,2026-06-29T17:59:00,in_app_chat,en,bot_then_agent,ST09,approval-rules,no,,no,3,7,impact_2026
+T01255,CL098,U02451,2026-06-29T15:33:00,2026-06-29T15:38:00,in_app_chat,en,bot_only,,bank-details,no,,no,,0,impact_2026
+T01256,CL001,U00011,2026-06-30T09:09:00,2026-06-30T09:23:00,in_app_chat,de,bot_only,,setup,no,,no,5,0,impact_2026
+T01257,CL086,U02102,2026-06-30T16:03:00,2026-07-01T05:54:00,in_app_chat,en,bot_then_agent,ST07,payment-question,no,,no,,6,impact_2026
+T01258,CL005,U00099,2026-06-30T17:35:00,2026-07-03T20:52:00,in_app_chat,en,bot_then_agent,ST08,urgent,no,,no,2,8,impact_2026
