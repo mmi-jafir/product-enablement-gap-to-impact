@@ -1,0 +1,21 @@
+tag,type,correct_for_theme,meaning
+e-invoice,theme,TH01,E-invoice (XRechnung/ZUGFeRD) is rejected
+invoice-data,theme,TH02,"Invoice data read wrongly (amount, VAT, date)"
+matching-block,theme,TH03,Invoice blocked in matching
+approval-stuck,theme,TH04,"Approval stuck, approver is away"
+approval-rules,theme,TH05,New approval rules editor is confusing
+approval-routing,theme,TH06,Request goes to the wrong approver
+datev-export,theme,TH07,Booking export to DATEV is rejected
+sap-sync,theme,TH08,SAP connector sync errors
+portal-login,theme,TH09,Supplier can't log in to the portal
+bank-details,theme,TH10,Supplier's bank details change is on hold
+free-text-request,theme,TH11,How to create a request for something not in the catalogue
+billing,theme,TH12,"Licence, user seat or billing questions"
+duplicate-invoice,theme,TH13,"Duplicate invoice not detected, or wrongly flagged"
+permissions,theme,TH14,User can't see or approve invoices they should have access to
+payment-question,theme,TH15,Supplier asks when they will be paid
+how-to,generic,,Customer asks how to do something
+bug,generic,,Agent suspects a bug
+setup,generic,,Configuration question
+urgent,generic,,Customer marked it urgent
+other,generic,,Doesn't fit another tag
