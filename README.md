@@ -38,7 +38,7 @@ All results use the answer key (the "perfect classifier" view) until Module 1's 
 | Folder | What it holds |
 |---|---|
 | [`spendstone_world/`](spendstone_world/) | The fictional company, with its profile, product facts, ticket themes, data recipe and bilingual help center |
-| [`dashboard/`](dashboard/) | One Power BI report with two pages (Diagnose, Impact), its build kit and a [clickable HTML preview](dashboard/html_preview/index.html) |
+| [`dashboard/`](dashboard/) | One Power BI report with two pages (Diagnose, Impact), its build kit and a [clickable HTML preview]([dashboard/html_preview/index.html](https://mmi-jafir.github.io/product-enablement-gap-to-impact/dashboard/html_preview/)) |
 | [`presentations/`](presentations/) | A walkthrough deck for the overview and for each part |
 | [`docs/`](docs/) | The labelling rule, the data model and the [metric definitions](docs/metric_definitions.md) used everywhere |
 
