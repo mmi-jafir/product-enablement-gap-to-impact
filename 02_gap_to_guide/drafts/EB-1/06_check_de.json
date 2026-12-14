@@ -1,0 +1,17 @@
+{
+  "language": "de",
+  "claims": [
+    {"claim": "Article: permission name, button, role and menu paths", "status": "supported", "source": "C003 (de), C012 (de)", "note": "Blockierte Rechnungen freigeben, Freigeben, Kreditorenbuchhaltung, Einstellungen > Benutzer, Rollen und Zuständigkeit, Einstellungen > Abgleich > Toleranzen: all as in the German articles"},
+    {"claim": "Article: the English path Settings > Users > [user] > Roles and scope becomes three steps in German", "status": "supported", "source": "C012 (de)", "note": "The German C012 describes it as Einstellungen > Benutzer, open the user, then Rollen und Zuständigkeit. Same meaning"},
+    {"claim": "Article: the permission can be given on its own, without the Kreditorenbuchhaltung role", "status": "supported", "source": "product_facts", "note": "Answered at approval stage, same meaning as the English"},
+    {"claim": "Block reasons in quiz and training", "status": "supported", "source": "C003 (de)", "note": "Preisabweichung, Mengenabweichung, Wareneingang fehlt, Keine Bestellung gefunden, as in the German C003"},
+    {"claim": "Tolerances 2 % pro Position, höchstens 100 €, 5 € Rundung", "status": "supported", "source": "C003 (de)", "note": "Same numbers as the English and the German C003"},
+    {"claim": "Escalation cases and the three facts to record", "status": "supported", "source": "support_policy", "note": "Same meaning as the English; 'an die Entwicklung' for 'to engineering'"},
+    {"claim": "Bot answer, quiz answers, worked example", "status": "supported", "source": "C003, support_policy", "note": "Same meaning as the checked English"}
+  ],
+  "missing_points": [],
+  "observations": [
+    "German uses 'Freigabe/freigeben' for two different things: releasing a blocked invoice (C003: button Freigeben) and approving a request (C004, C012: Freigabe, Freigebender). The drafts follow the existing articles correctly, but German customers and the bot may confuse the two. Worth raising with Product; not a reason to block these drafts."
+  ],
+  "verdict": "pass"
+}

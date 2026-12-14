@@ -1,0 +1,25 @@
+
+--- article ---
+  OK      bold term: Release
+  OK      bold term: Settings > Matching > Tolerances
+  OK      bold term: Settings > Users > [user] > Roles and scope
+  NEEDS INPUT markers: 0
+
+--- bot_answer ---
+  OK      bold term: Release
+  NEEDS INPUT markers: 0
+  OK      length: 83 words (60-100)
+
+--- agent_quiz ---
+  OK      bold term: Release
+  NEEDS INPUT markers: 0
+
+--- training ---
+  OK      bold term: Release
+  OK      bold term: Settings > Matching > Tolerances
+  OK      number: 100 per
+  OK      number: 2 %
+  OK      number: 5 on
+  NEEDS INPUT markers: 0
+
+Result: PASS

@@ -1,0 +1,17 @@
+{
+  "brief_id": "EB-1",
+  "brief_version": "v1.1",
+  "outputs": ["article", "bot_answer", "agent_quiz", "training"],
+  "article_length": "short",
+  "points": [
+    {"id": "P1", "role": "AP clerk", "point": "Which permission the Release button needs, and that a missing button means a missing permission"},
+    {"id": "P2", "role": "AP clerk", "point": "Check the block reason first: many blocks need no release"},
+    {"id": "P3", "role": "AP clerk", "point": "Who to ask when the Release button is missing"},
+    {"id": "P4", "role": "finance admin", "point": "Where to give a user the permission, and whether it can be given on its own"},
+    {"id": "P5", "role": "support agent", "point": "The four block reasons and the right next step for each"},
+    {"id": "P6", "role": "support agent", "point": "Missing goods receipt: re-checked automatically once the receipt is posted"},
+    {"id": "P7", "role": "support agent", "point": "Default tolerances and where finance admins change them"},
+    {"id": "P8", "role": "support agent", "point": "The three cases that justify escalating to engineering, and what to record first"}
+  ],
+  "search_terms": ["blocked invoice", "release", "Release blocked invoices", "block reason", "goods receipt", "tolerances", "roles and scope", "escalate"]
+}

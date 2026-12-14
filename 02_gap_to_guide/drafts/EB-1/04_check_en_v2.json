@@ -1,0 +1,24 @@
+{
+  "language": "en",
+  "draft_version": "v2",
+  "claims": [
+    {"claim": "Article: if you don't see the Release button, you don't have this permission", "status": "unsupported", "source": "C003, support_policy", "note": "Too strong. The support policy names a missing Release button for a user WITH the permission as a case to escalate. Say 'usually'."},
+    {"claim": "Bot answer: only users with the permission see the Release button", "status": "unsupported", "source": "C003", "note": "Sources say only these users can release, not who can see the button. Rephrase to 'can release ... with Release'."},
+    {"claim": "Article: permissions are part of each user's roles and scope", "status": "unsupported", "source": "product_facts", "note": "Sources say finance admins edit roles and scope there; they don't say how permissions relate to roles (that is the open question). Rephrase to what the source says."},
+    {"claim": "Training: aim for five out of five before you handle matching tickets alone", "status": "unsupported", "source": "", "note": "A team rule that is in no source (not in support_policy). Remove the rule or add it to the policy."},
+    {"claim": "Quiz answer 5: these three facts let engineering check the case quickly", "status": "unsupported", "source": "support_policy", "note": "The policy requires the three facts but gives no reason. Point to the policy instead."},
+    {"claim": "Only users with Release blocked invoices, usually AP clerks, can release", "status": "supported", "source": "product_facts, C003", "note": ""},
+    {"claim": "Most blocks are solved by a goods receipt, a credit note or a release", "status": "supported", "source": "C003", "note": ""},
+    {"claim": "A release needs a reason, saved for audit purposes", "status": "supported", "source": "C003", "note": ""},
+    {"claim": "Can Release blocked invoices be given on its own?", "status": "needs_input", "source": "", "note": "Correctly marked"},
+    {"claim": "Each role applies to selected legal entities and cost centres; missing access is usually a missing scope", "status": "supported", "source": "product_facts", "note": ""},
+    {"claim": "Missing goods receipt needs no release; re-checked automatically when the receipt is posted", "status": "supported", "source": "product_facts, C003", "note": ""},
+    {"claim": "Finance admins review tolerances under Settings > Matching > Tolerances", "status": "supported", "source": "product_facts", "note": ""},
+    {"claim": "Quiz 1-4 correct answers and the training's block reason table", "status": "supported", "source": "C003, support_policy", "note": "Each matches C003's 'what to do' table or the three escalation cases"},
+    {"claim": "Default tolerances: 2% per line (max €100), exact quantity, €5 rounding", "status": "supported", "source": "product_facts, C003", "note": ""},
+    {"claim": "Three escalation cases and the three facts to record", "status": "supported", "source": "support_policy", "note": "Wording matches the policy"},
+    {"claim": "Worked example: price difference above tolerance + missing button = no escalation", "status": "supported", "source": "C003, support_policy", "note": ""}
+  ],
+  "missing_points": [],
+  "verdict": "revise"
+}

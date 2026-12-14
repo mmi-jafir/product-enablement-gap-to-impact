@@ -1,0 +1,27 @@
+
+--- article ---
+  OK      bold term: Einstellungen > Abgleich > Toleranzen
+  OK      bold term: Einstellungen > Benutzer
+  OK      bold term: Freigeben
+  OK      bold term: Rollen und Zuständigkeit
+  OK      numbers vs English: [] / []
+  NEEDS INPUT markers: 0
+
+--- bot_answer ---
+  OK      bold term: Freigeben
+  OK      numbers vs English: [] / []
+  NEEDS INPUT markers: 0
+  OK      length: 81 words (60-100)
+
+--- agent_quiz ---
+  OK      bold term: Freigeben
+  OK      numbers vs English: [] / []
+  NEEDS INPUT markers: 0
+
+--- training ---
+  OK      bold term: Einstellungen > Abgleich > Toleranzen
+  OK      bold term: Freigeben
+  OK      numbers vs English: ['100', '2', '5'] / ['100', '2', '5']
+  NEEDS INPUT markers: 0
+
+Result: PASS

@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "draft_version": "v3",
+  "claims": [
+    {"claim": "If you don't see the Release button, you usually don't have this permission", "status": "supported", "source": "C003, support_policy", "note": "Fixed: 'usually' leaves room for the escalation case"},
+    {"claim": "Bot answer: only users with the permission can release a blocked invoice with Release", "status": "supported", "source": "C003", "note": "Fixed"},
+    {"claim": "Finance admins manage each user's roles and scope under Settings > Users > [user] > Roles and scope", "status": "supported", "source": "product_facts", "note": "Fixed"},
+    {"claim": "Training: aim for five out of five", "status": "supported", "source": "", "note": "Fixed: now a suggestion, not a team rule"},
+    {"claim": "Quiz answer 5: the support policy asks for these three facts", "status": "supported", "source": "support_policy", "note": "Fixed"},
+    {"claim": "Can Release blocked invoices be given on its own?", "status": "needs_input", "source": "", "note": "Correctly marked"},
+    {"claim": "All other claims", "status": "supported", "source": "product_facts, C003, support_policy", "note": "Unchanged since v2 check"}
+  ],
+  "missing_points": [],
+  "verdict": "pass"
+}
