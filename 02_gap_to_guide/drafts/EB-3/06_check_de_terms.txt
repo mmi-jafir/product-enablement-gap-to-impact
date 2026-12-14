@@ -1,0 +1,16 @@
+
+--- article ---
+  OK      bold term: Neu zuweisen
+  OK      bold term: Profil > Abwesenheit
+  OK      numbers vs English: ['2'] / ['2']
+  NEEDS INPUT markers: 1
+    - Braucht die Vertretung Freigaberechte für dieselben Kostenstellen, oder kann jede Person gewählt werden?
+
+--- bot_answer ---
+  OK      bold term: Neu zuweisen
+  OK      bold term: Profil > Abwesenheit
+  OK      numbers vs English: ['2'] / ['2']
+  NEEDS INPUT markers: 0
+  OK      length: 67 words (60-100)
+
+Result: PASS

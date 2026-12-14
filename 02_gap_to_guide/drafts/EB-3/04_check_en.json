@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "claims": [
+    {"claim": "Approvers can set a substitute for their absence", "status": "supported", "source": "product_facts", "note": "Each user can set an absence period and a substitute"},
+    {"claim": "Finance admins can reassign a single pending approval", "status": "supported", "source": "product_facts", "note": ""},
+    {"claim": "The substitute is set under Profile > Out of office, with an absence period", "status": "supported", "source": "product_facts", "note": ""},
+    {"claim": "During the absence, new and pending approvals go to the substitute", "status": "supported", "source": "product_facts", "note": ""},
+    {"claim": "Whether the substitute needs approval rights for the same cost centres", "status": "needs_input", "source": "", "note": "Not in any source; correctly marked"},
+    {"claim": "If the approver set a substitute, the request goes to the substitute automatically", "status": "supported", "source": "product_facts", "note": "Applies during the absence period, which the article states in the approver section"},
+    {"claim": "Requesters can send a reminder to the current approver after 2 working days", "status": "supported", "source": "product_facts (C015)", "note": ""},
+    {"claim": "If the approver can't respond, the finance admin can reassign the approval", "status": "supported", "source": "product_facts", "note": ""},
+    {"claim": "Finance admins click Reassign on the pending request", "status": "supported", "source": "product_facts", "note": "Reassign is on the request"},
+    {"claim": "Reassign moves one approval at a time", "status": "supported", "source": "product_facts", "note": "single pending approval"},
+    {"claim": "Every user can set a substitute, not only approvers", "status": "supported", "source": "product_facts", "note": "Each user"},
+    {"claim": "Changing approval rules doesn't help a request already waiting; published changes apply to new requests only", "status": "supported", "source": "C004", "note": ""},
+    {"claim": "Bot answer: same claims as the article (substitute, reminder after 2 working days, Reassign by finance admin)", "status": "supported", "source": "product_facts", "note": ""}
+  ],
+  "missing_points": [],
+  "verdict": "pass"
+}

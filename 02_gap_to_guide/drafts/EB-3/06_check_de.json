@@ -1,0 +1,15 @@
+{
+  "language": "de",
+  "claims": [
+    {"claim": "Vertretung unter Profil > Abwesenheit mit Abwesenheitszeitraum", "status": "supported", "source": "product_facts (German menu names)", "note": "Same meaning as English"},
+    {"claim": "Neue und bereits offene Freigaben gehen an die Vertretung", "status": "supported", "source": "product_facts", "note": "Same meaning as English"},
+    {"claim": "Ob die Vertretung Freigaberechte braucht", "status": "needs_input", "source": "", "note": "Marker kept and translated"},
+    {"claim": "Erinnerung nach 2 Arbeitstagen an die aktuelle freigebende Person", "status": "supported", "source": "product_facts (C015)", "note": "Same meaning as English"},
+    {"claim": "Finanzadministratoren übertragen eine einzelne offene Freigabe mit Neu zuweisen", "status": "supported", "source": "product_facts (German menu names)", "note": "Same meaning as English"},
+    {"claim": "Jede Person kann eine Vertretung festlegen", "status": "supported", "source": "product_facts", "note": "Same meaning as English"},
+    {"claim": "Veröffentlichte Änderungen gelten nur für neue Anforderungen", "status": "supported", "source": "C004 (de)", "note": "Wording taken from the German C004"},
+    {"claim": "Bot answer: same claims as the English bot answer", "status": "supported", "source": "product_facts", "note": "German bot answer says 'eine Erinnerung senden' without naming the recipient; the meaning is clear from the sentence before"}
+  ],
+  "missing_points": [],
+  "verdict": "pass"
+}

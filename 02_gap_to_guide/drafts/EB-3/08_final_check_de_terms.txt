@@ -1,0 +1,15 @@
+
+--- article ---
+  OK      bold term: Neu zuweisen
+  OK      bold term: Profil > Abwesenheit
+  OK      numbers vs English: ['2'] / ['2']
+  NEEDS INPUT markers: 0
+
+--- bot_answer ---
+  OK      bold term: Neu zuweisen
+  OK      bold term: Profil > Abwesenheit
+  OK      numbers vs English: ['2'] / ['2']
+  NEEDS INPUT markers: 0
+  OK      length: 67 words (60-100)
+
+Result: PASS

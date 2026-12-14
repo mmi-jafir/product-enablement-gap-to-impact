@@ -1,0 +1,15 @@
+{
+  "brief_id": "EB-3",
+  "brief_version": "v1.1",
+  "outputs": ["article", "bot_answer"],
+  "points": [
+    {"id": "P1", "role": "approver", "point": "How to set a substitute before an absence"},
+    {"id": "P2", "role": "approver", "point": "What happens to new and pending approvals during the absence"},
+    {"id": "P3", "role": "approver", "point": "Whether the substitute needs particular rights"},
+    {"id": "P4", "role": "requester", "point": "What to do when a request is waiting for an approver who is away"},
+    {"id": "P5", "role": "requester", "point": "When and how to remind the approver"},
+    {"id": "P6", "role": "finance admin", "point": "How to move a single pending approval to someone else"},
+    {"id": "P7", "role": "all", "point": "Why changing approval rules does not move a request that is already waiting"}
+  ],
+  "search_terms": ["substitute", "out of office", "absence", "reassign", "pending approval", "reminder", "approver", "approval rules"]
+}

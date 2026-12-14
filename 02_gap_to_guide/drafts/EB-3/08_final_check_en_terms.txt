@@ -1,0 +1,15 @@
+
+--- article ---
+  OK      bold term: Profile > Out of office
+  OK      bold term: Reassign
+  OK      number: 2 working
+  NEEDS INPUT markers: 0
+
+--- bot_answer ---
+  OK      bold term: Profile > Out of office
+  OK      bold term: Reassign
+  OK      number: 2 working
+  NEEDS INPUT markers: 0
+  OK      length: 71 words (60-100)
+
+Result: PASS
