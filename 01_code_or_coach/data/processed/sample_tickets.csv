@@ -1,0 +1,11 @@
+ticket_id,client_id,user_id,created_at,solved_at,channel,language,handled_by,assigned_agent_id,tags,escalated,jira_resolution,reopened,csat,handle_minutes
+T00001,CL080,U01964,2025-01-01T15:56:00,2025-01-13T06:10:00,in_app_chat,en,bot_then_agent,ST03,duplicate-invoice,yes,bug_confirmed,no,2,12
+T00004,CL074,U01803,2025-01-04T13:20:00,2025-01-04T15:38:00,in_app_chat,en,bot_then_agent,ST11,approval-stuck,no,,no,,6
+T00006,CL005,U00100,2025-01-06T07:26:00,2025-01-08T14:17:00,in_app_chat,en,bot_then_agent,ST01,,no,,yes,,37
+T00008,CL039,U00975,2025-01-07T07:34:00,2025-01-09T09:31:00,email,en,agent_only,ST08,billing,no,,no,,12
+T00013,CL069,U01684,2025-01-09T07:26:00,2025-01-19T12:39:00,in_app_chat,en,bot_then_agent,ST02,bug,yes,works_as_designed,no,5,35
+T00019,CL045,U01105,2025-01-15T16:02:00,2025-01-26T14:13:00,email,en,agent_only,ST01,"matching-block, urgent",yes,bug_confirmed,yes,3,46
+T00028,CL007,U00146,2025-01-17T16:54:00,2025-01-17T22:43:00,in_app_chat,de,bot_then_agent,ST03,e-invoice,no,,no,,10
+T00062,CL051,U01261,2025-02-07T08:58:00,2025-02-07T09:12:00,in_app_chat,de,bot_only,,,no,,no,4,0
+T00071,CL067,U01613,2025-02-13T08:14:00,2025-02-13T08:31:00,in_app_chat,en,bot_only,,bank-details,no,,no,3,0
+T00375,CL028,U00635,2025-06-05T14:05:00,2025-06-05T14:22:00,in_app_chat,en,bot_only,,approval-rules,no,,no,1,0
