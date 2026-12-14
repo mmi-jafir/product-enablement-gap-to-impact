@@ -1,0 +1,1575 @@
+{
+  "name": "Gap to Guide: content agent (Module 2)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "months",
+              "monthsInterval": 3,
+              "triggerAtDayOfMonth": 1,
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      },
+      "id": "4c968d4d-95d3-489b-aad2-10af56646c31",
+      "name": "Every quarter",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "12733304-f70a-4ec1-888f-c7ed43923e39",
+      "name": "Run now",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// SETTINGS: the only node you need to edit.\nconst settings = {\n  github_owner: 'YOUR_GITHUB_USERNAME',          // your GitHub user name\n  github_repo: 'product-enablement-gap-to-impact',\n  branch: 'main',\n  model: 'claude-sonnet-5-5',                    // Claude model for drafting, checking and translating\n  max_revision_rounds: 2,                        // the agent may revise its draft at most this often\n  // test_mode = true: everything is saved under 02_gap_to_guide/test_runs/.\n  // Approved content and the decision log are NOT touched. Switch to false for real runs.\n  test_mode: true,\n  // force_brief: run this brief even if it is already done (for testing). Empty = the next brief with status \"ready\".\n  force_brief: 'EB-3',\n  github_api: 'https://api.github.com',\n  anthropic_api: 'https://api.anthropic.com',\n};\nreturn [{ json: { state: { settings, run: { started_at: new Date().toISOString() } } } }];\n"
+      },
+      "id": "c3fe135c-f719-42a0-8b97-38aa4c6ce181",
+      "name": "Settings",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Which repo folders to look in: the briefs and the help center in both languages.\nconst { settings } = $input.first().json.state;\nconst folders = ['02_gap_to_guide/briefs', 'spendstone_world/help_center/en', 'spendstone_world/help_center/de'];\nreturn folders.map((path) => ({ json: { path, settings } }));\n"
+      },
+      "id": "891c9c27-cca5-4608-861b-433772238f76",
+      "name": "Folders to list",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        460,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.settings.github_api }}/repos/{{ $json.settings.github_owner }}/{{ $json.settings.github_repo }}/contents/{{ $json.path }}?ref={{ $json.settings.branch }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "githubApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "2c7f7760-3eba-4d75-8cdc-698fcac38c1d",
+      "name": "List folders",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        680,
+        100
+      ],
+      "credentials": {
+        "githubApi": {
+          "id": "",
+          "name": "GitHub (this repo only)"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Every file the run needs: the listed briefs and articles, plus fixed files.\nconst { settings } = $('Settings').first().json.state;\nconst listed = $input.all().map((i) => i.json)\n  .filter((f) => f.type === 'file' && f.name.endsWith('.md') && f.name !== 'README.md')\n  .map((f) => f.path);\nconst fixed = [\n  'spendstone_world/product_facts.md',\n  'spendstone_world/support_policy.md',\n  '02_gap_to_guide/prompts/01_plan.md',\n  '02_gap_to_guide/prompts/02_draft.md',\n  '02_gap_to_guide/prompts/03_check.md',\n  '02_gap_to_guide/prompts/04_translate.md',\n  '02_gap_to_guide/evaluation/decision_log.csv',\n];\nreturn [...listed, ...fixed].map((path) => ({ json: { path, settings } }));\n"
+      },
+      "id": "ecd4359f-261d-4cf5-9733-260197706f18",
+      "name": "Files to read",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        900,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.settings.github_api }}/repos/{{ $json.settings.github_owner }}/{{ $json.settings.github_repo }}/contents/{{ $json.path }}?ref={{ $json.settings.branch }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "githubApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github.raw+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text",
+              "outputPropertyName": "data"
+            }
+          }
+        }
+      },
+      "id": "a712fe4c-ae48-48c0-bf81-30c54e88a11a",
+      "name": "Read files",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1120,
+        100
+      ],
+      "credentials": {
+        "githubApi": {
+          "id": "",
+          "name": "GitHub (this repo only)"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Builds everything the run needs from the files read from GitHub, and picks the brief.\nconst state = $('Settings').first().json.state;\nconst paths = $('Files to read').all().map((i) => i.json.path);\nconst texts = $input.all().map((i) => (typeof i.json.data === 'string' ? i.json.data : JSON.stringify(i.json.data)));\nconst file = (path) => texts[paths.indexOf(path)];\n\n// Read the \"key: value\" lines between the --- lines at the top of a file.\nconst frontMatter = (text) => {\n  const m = text.match(/^\\s*---\\n([\\s\\S]*?)\\n---/);\n  const fm = {};\n  if (m) for (const line of m[1].split('\\n')) {\n    const i = line.indexOf(':');\n    if (i > 0) fm[line.slice(0, i).trim()] = line.slice(i + 1).trim().replace(/^\"(.*)\"$/, '$1');\n  }\n  return fm;\n};\n\n// 1. Sources: help articles (English and German), product facts, support policy.\nconst sources = {};\npaths.forEach((path, i) => {\n  const m = path.match(/help_center\\/(en|de)\\/[^/]+\\.md$/);\n  if (!m) return;\n  const fm = frontMatter(texts[i]);\n  const id = fm.content_id || path.split('/').pop().replace('.md', '');\n  sources[m[1] === 'en' ? id : id + '_de'] = { id: m[1] === 'en' ? id : id + '_de', lang: m[1], title: fm.title || id, module: fm.module || '', text: texts[i] };\n});\nsources.product_facts = { id: 'product_facts', lang: 'en', title: 'Spendstone product facts (internal)', module: 'all', text: file('spendstone_world/product_facts.md') };\nsources.support_policy = { id: 'support_policy', lang: 'en', title: 'Spendstone support policy (internal)', module: 'support', text: file('spendstone_world/support_policy.md') };\nconst english = Object.values(sources).filter((s) => s.lang === 'en');\nconst german = Object.values(sources).filter((s) => s.lang === 'de');\nconst join = (list) => list.map((s) => `##### SOURCE ${s.id}: ${s.title}\\n\\n${s.text}`).join('\\n\\n');\n\n// 2. Prompts: the text after the first \"---\" line of each prompt file.\nconst prompt = (name) => { const t = file(`02_gap_to_guide/prompts/${name}.md`); return t.slice(t.indexOf('\\n---\\n') + 5).trim(); };\n\n// 3. Briefs, and which ones the decision log already covers.\nconst briefs = paths.map((path, i) => ({ path, text: texts[i] }))\n  .filter((f) => f.path.startsWith('02_gap_to_guide/briefs/'))\n  .map((f) => {\n    const fm = frontMatter(f.text);\n    const contentIds = {};\n    for (const pair of (fm.content_ids || '').split(',')) { const [k, v] = pair.split('=').map((x) => x && x.trim()); if (k && v) contentIds[k] = v; }\n    return { id: fm.brief_id, version: fm.version, status: fm.status, outputs: (fm.outputs || '').split(',').map((x) => x.trim()).filter(Boolean), content_ids: contentIds, text: f.text, path: f.path };\n  })\n  .filter((b) => b.id)\n  .sort((a, b) => a.id.localeCompare(b.id));\nconst logText = file('02_gap_to_guide/evaluation/decision_log.csv');\nconst done = new Set(logText.split('\\n').slice(1).map((row) => row.split(',')[1]).filter(Boolean).map((b) => b.split(' ')[0]));\n\nconst force = state.settings.force_brief;\nconst brief = force ? briefs.find((b) => b.id === force) : briefs.find((b) => b.status === 'ready' && !done.has(b.id));\nif (force && !brief) throw new Error(`force_brief is \"${force}\", but there is no brief file with that brief_id in 02_gap_to_guide/briefs/.`);\nif (!brief) return []; // Nothing to do: no brief with status \"ready\" that isn't in the decision log yet.\n\nstate.brief = brief;\nstate.sources = sources;\nstate.index = english.map((s) => `- ${s.id} (${s.module}): ${s.title}`).join('\\n');\nstate.sources_text_en = join(english);\nstate.sources_text_all = join(english) + '\\n\\n' + join(german);\nstate.prompts = { plan: prompt('01_plan'), draft: prompt('02_draft'), check: prompt('03_check'), translate: prompt('04_translate') };\nstate.log_text = logText;\nstate.run = { ...state.run, rounds: 0, history: [], usage: { input_tokens: 0, output_tokens: 0, calls: 0 } };\nreturn [{ json: { state } }];\n"
+      },
+      "id": "24edb267-ad7e-4c91-84f8-848e6bf2488e",
+      "name": "Build source pack",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1340,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "\n// Small helpers used in this node.\nconst fill = (template, values) =>\n  template.replace(/\\{\\{(\\w+)\\}\\}/g, (match, key) => (key in values ? String(values[key]) : match));\nconst claudeText = (answer) => {\n  const text = (answer.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('\\n');\n  if (!text) throw new Error('No text in the answer from Claude: ' + JSON.stringify(answer).slice(0, 500));\n  return text;\n};\nconst parseJson = (text) => {\n  const start = text.indexOf('{'), end = text.lastIndexOf('}');\n  if (start < 0 || end < start) throw new Error('Claude did not return JSON: ' + text.slice(0, 300));\n  return JSON.parse(text.slice(start, end + 1));\n};\nconst addUsage = (state, usage) => {\n  state.run.usage.input_tokens += (usage && usage.input_tokens) || 0;\n  state.run.usage.output_tokens += (usage && usage.output_tokens) || 0;\n  state.run.usage.calls += 1;\n};\n// Keep only the outputs (drop any text Claude writes before the first \"=== name ===\" line).\nconst keepOutputs = (text) => { const i = text.indexOf('=== '); return i >= 0 ? text.slice(i).trim() + '\\n' : text.trim() + '\\n'; };\n\n// Prompt 1 (plan) with the brief filled in.\nconst { state } = $input.first().json;\nreturn [{ json: { state, request: { prompt: fill(state.prompts.plan, { brief: state.brief.text }), max_tokens: 3000 } } }];\n"
+      },
+      "id": "3be8d18c-05a9-4b79-8f26-24eb3702fdc7",
+      "name": "Prepare plan",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1560,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.state.settings.anthropic_api }}/v1/messages",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "anthropicApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "anthropic-version",
+              "value": "2023-06-01"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ model: $json.state.settings.model, max_tokens: $json.request.max_tokens, messages: [{ role: 'user', content: $json.request.prompt }] }) }}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "316d5cc8-f944-4c19-b3f9-7724ef73ff62",
+      "name": "Claude: plan",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1780,
+        220
+      ],
+      "credentials": {
+        "anthropicApi": {
+          "id": "",
+          "name": "Anthropic"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "options": {}
+      },
+      "id": "0fb765e7-cac6-4847-acd5-1365ab84ad67",
+      "name": "Plan + answer",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        2000,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "\n// Small helpers used in this node.\nconst fill = (template, values) =>\n  template.replace(/\\{\\{(\\w+)\\}\\}/g, (match, key) => (key in values ? String(values[key]) : match));\nconst claudeText = (answer) => {\n  const text = (answer.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('\\n');\n  if (!text) throw new Error('No text in the answer from Claude: ' + JSON.stringify(answer).slice(0, 500));\n  return text;\n};\nconst parseJson = (text) => {\n  const start = text.indexOf('{'), end = text.lastIndexOf('}');\n  if (start < 0 || end < start) throw new Error('Claude did not return JSON: ' + text.slice(0, 300));\n  return JSON.parse(text.slice(start, end + 1));\n};\nconst addUsage = (state, usage) => {\n  state.run.usage.input_tokens += (usage && usage.input_tokens) || 0;\n  state.run.usage.output_tokens += (usage && usage.output_tokens) || 0;\n  state.run.usage.calls += 1;\n};\n// Keep only the outputs (drop any text Claude writes before the first \"=== name ===\" line).\nconst keepOutputs = (text) => { const i = text.indexOf('=== '); return i >= 0 ? text.slice(i).trim() + '\\n' : text.trim() + '\\n'; };\n\n// Save the plan Claude returned.\nconst answer = $input.first().json;\nconst state = answer.state;\nstate.plan = parseJson(claudeText(answer));\naddUsage(state, answer.usage);\nreturn [{ json: { state } }];\n"
+      },
+      "id": "61991344-2282-46fb-8265-7d6b2bbd81a2",
+      "name": "Read plan",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2220,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "\n// Small helpers used in this node.\nconst fill = (template, values) =>\n  template.replace(/\\{\\{(\\w+)\\}\\}/g, (match, key) => (key in values ? String(values[key]) : match));\nconst claudeText = (answer) => {\n  const text = (answer.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('\\n');\n  if (!text) throw new Error('No text in the answer from Claude: ' + JSON.stringify(answer).slice(0, 500));\n  return text;\n};\nconst parseJson = (text) => {\n  const start = text.indexOf('{'), end = text.lastIndexOf('}');\n  if (start < 0 || end < start) throw new Error('Claude did not return JSON: ' + text.slice(0, 300));\n  return JSON.parse(text.slice(start, end + 1));\n};\nconst addUsage = (state, usage) => {\n  state.run.usage.input_tokens += (usage && usage.input_tokens) || 0;\n  state.run.usage.output_tokens += (usage && usage.output_tokens) || 0;\n  state.run.usage.calls += 1;\n};\n// Keep only the outputs (drop any text Claude writes before the first \"=== name ===\" line).\nconst keepOutputs = (text) => { const i = text.indexOf('=== '); return i >= 0 ? text.slice(i).trim() + '\\n' : text.trim() + '\\n'; };\n\nconst contentIdLines = (brief) => brief.outputs.map((o) =>\n  o === 'bot_answer' ? '- bot_answer: no front matter, no content ID' : `- ${o}: ${brief.content_ids[o] || '(missing: add it to the brief file)'}`).join('\\n');\n\n// Prompt 2 (draft) for the agent. Instead of pasting all sources, the agent gets a list\n// of sources and two tools to search and read them, so it decides what to look up.\nconst { state } = $input.first().json;\nconst sourceList = 'You have two tools: search_sources (keywords) and read_source (a source ID). ' +\n  'Look up every fact before you use it. Available sources:\\n' + state.index;\nconst agentPrompt = fill(state.prompts.draft, {\n  content_ids: contentIdLines(state.brief),\n  brief_id: state.brief.id,\n  brief_version: state.brief.version,\n  plan: JSON.stringify(state.plan, null, 2),\n  sources: sourceList,\n  check_feedback: '(none: this is the first draft)',\n  current_draft: '(none: this is the first draft)',\n});\nreturn [{ json: { state, agent_prompt: agentPrompt } }];\n"
+      },
+      "id": "9c618e1e-f95a-4171-9ca1-0c0055834949",
+      "name": "Prepare draft",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2440,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $json.agent_prompt }}",
+        "options": {
+          "systemMessage": "You are a help-center writer at Spendstone. Before writing, use search_sources and read_source to look up every fact you need. Never state a fact you have not read in a source. When you are done, reply with the outputs only, in the required format.",
+          "maxIterations": 20,
+          "returnIntermediateSteps": true,
+          "enableStreaming": false
+        }
+      },
+      "id": "c7a314e3-7bdb-4808-99ea-734b67b03b4a",
+      "name": "Writing agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3,
+      "position": [
+        2660,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "id",
+          "value": "={{ $('Settings').first().json.state.settings.model }}"
+        },
+        "options": {
+          "maxTokensToSample": 12000,
+          "temperature": 0.3
+        }
+      },
+      "id": "76578409-bbdd-4bab-aea0-ba80a3d84c1e",
+      "name": "Claude Sonnet",
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        2560,
+        340
+      ],
+      "credentials": {
+        "anthropicApi": {
+          "id": "",
+          "name": "Anthropic"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "description": "Search Spendstone's help center, product facts and support policy (English) by keywords. Returns matching source IDs with a sample line.",
+        "language": "javaScript",
+        "jsCode": "// Tool for the agent: keyword search over the English sources.\nconst pack = $('Build source pack').first().json.state.sources;\nconst words = String(query).toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 2);\nconst results = Object.values(pack).filter((s) => s.lang === 'en').map((s) => {\n  const text = s.text.toLowerCase();\n  const score = words.reduce((n, w) => n + (text.split(w).length - 1), 0);\n  const line = s.text.split('\\n').find((l) => words.some((w) => l.toLowerCase().includes(w))) || '';\n  return { id: s.id, title: s.title, score, line: line.trim().slice(0, 160) };\n}).filter((r) => r.score > 0).sort((a, b) => b.score - a.score).slice(0, 5);\nif (!results.length) return `No source matches \"${query}\". Try other words.`;\nreturn results.map((r) => `${r.id} | ${r.title} | ${r.score} matches | e.g. \"${r.line}\"`).join('\\n') +\n  '\\nUse read_source with an ID to read the full text.';\n"
+      },
+      "id": "f24aaeea-6a46-40c1-a021-53c5511a84bd",
+      "name": "search_sources",
+      "type": "@n8n/n8n-nodes-langchain.toolCode",
+      "typeVersion": 1.3,
+      "position": [
+        2720,
+        340
+      ]
+    },
+    {
+      "parameters": {
+        "description": "Read the full text of one source by its ID, for example C003, product_facts or support_policy.",
+        "language": "javaScript",
+        "jsCode": "// Tool for the agent: returns the full text of one source.\nconst pack = $('Build source pack').first().json.state.sources;\nconst id = String(query).trim().replace(/\\.md$/, '');\nconst source = pack[id] || Object.values(pack).find((s) => s.id.toLowerCase() === id.toLowerCase());\nif (!source || source.lang !== 'en') {\n  return `Unknown source ID \"${id}\". Known IDs: ` + Object.values(pack).filter((s) => s.lang === 'en').map((s) => s.id).join(', ');\n}\nreturn source.text;\n"
+      },
+      "id": "e3450785-d6ac-4b75-80d4-81555c89dfe1",
+      "name": "read_source",
+      "type": "@n8n/n8n-nodes-langchain.toolCode",
+      "typeVersion": 1.3,
+      "position": [
+        2880,
+        340
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "\n// Small helpers used in this node.\nconst fill = (template, values) =>\n  template.replace(/\\{\\{(\\w+)\\}\\}/g, (match, key) => (key in values ? String(values[key]) : match));\nconst claudeText = (answer) => {\n  const text = (answer.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('\\n');\n  if (!text) throw new Error('No text in the answer from Claude: ' + JSON.stringify(answer).slice(0, 500));\n  return text;\n};\nconst parseJson = (text) => {\n  const start = text.indexOf('{'), end = text.lastIndexOf('}');\n  if (start < 0 || end < start) throw new Error('Claude did not return JSON: ' + text.slice(0, 300));\n  return JSON.parse(text.slice(start, end + 1));\n};\nconst addUsage = (state, usage) => {\n  state.run.usage.input_tokens += (usage && usage.input_tokens) || 0;\n  state.run.usage.output_tokens += (usage && usage.output_tokens) || 0;\n  state.run.usage.calls += 1;\n};\n// Keep only the outputs (drop any text Claude writes before the first \"=== name ===\" line).\nconst keepOutputs = (text) => { const i = text.indexOf('=== '); return i >= 0 ? text.slice(i).trim() + '\\n' : text.trim() + '\\n'; };\n\n// Save the agent's first draft, and which sources it searched and read.\nconst state = $('Prepare draft').first().json.state;\nconst result = $input.first().json;\nconst steps = result.intermediateSteps || [];\nconst inputOf = (step) => { const t = step.action.toolInput; return typeof t === 'string' ? t : (t.input || t.query || JSON.stringify(t)); };\nstate.draft_en = keepOutputs(result.output || '');\nstate.run.agent_searches = steps.filter((s) => s.action && s.action.tool === 'search_sources').map(inputOf);\nstate.run.sources_read = [...new Set(steps.filter((s) => s.action && s.action.tool === 'read_source').map(inputOf))];\nstate.run.versions_en = [state.draft_en];\nreturn [{ json: { state } }];\n"
+      },
+      "id": "40ded1e0-d1fd-4a6d-b58f-55d8afae39ef",
+      "name": "Read draft",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3020,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Layer 1: script check of the English draft (menu names, numbers, open questions, bot answer length).\nfunction checkTerms(draft, sources, english) {\n  // english: the checked English draft (for German drafts), or null.\n  const NUMBER = '(?<![A-Za-z\\\\d])(\\\\d+(?:[.,]\\\\d+)?)'; // IDs like C003 are skipped\n\n  // Split a draft into its outputs, using the \"=== name ===\" lines.\n  const splitOutputs = (text) => {\n    const parts = text.split(/^=== (\\w+) ===[ \\t]*$/m);\n    const outputs = {};\n    for (let i = 1; i < parts.length - 1; i += 2) outputs[parts[i]] = parts[i + 1];\n    return outputs;\n  };\n  // Remove the \"---\" block at the top (IDs and dates aren't facts).\n  const stripFrontMatter = (text) => text.replace(/^\\s*---[\\s\\S]*?---\\s*/, '');\n  // The part whose numbers count as facts: no markers, list numbers or headings.\n  const factText = (body) =>\n    body\n      .replace(/\\[NEEDS INPUT:.*?\\]/g, '')\n      .replace(/^\\s*\\d+\\.\\s/gm, '')\n      .replace(/^#+ .*$/gm, '');\n  const uniqueSorted = (arr) => [...new Set(arr)].sort();\n\n  let outputs = splitOutputs(draft);\n  if (Object.keys(outputs).length === 0) outputs = { draft };\n  const englishOutputs = english ? splitOutputs(english) : null;\n  const sourcesLower = sources.toLowerCase();\n\n  let problems = 0;\n  const lines = [];\n  const needsInput = [];\n\n  for (const [name, text] of Object.entries(outputs)) {\n    const body = stripFrontMatter(text);\n    lines.push('', `--- ${name} ---`);\n\n    // 1. Bold terms must appear in the sources exactly as written.\n    const bold = uniqueSorted([...body.matchAll(/\\*\\*(.+?)\\*\\*/g)].map((m) => m[1]));\n    for (const term of bold) {\n      const ok = sources.includes(term);\n      if (!ok) problems++;\n      lines.push(`  ${ok ? 'OK     ' : 'MISSING'} bold term: ${term}`);\n    }\n\n    // 2. Numbers, checked together with the word after them.\n    const checkable = factText(body);\n    const found = [...checkable.matchAll(new RegExp(NUMBER + '\\\\s*(\\\\S+)', 'g'))].map((m) => [\n      m[1],\n      m[2].replace(/^[.,;:!?)\\u201c\\u201d\"]+|[.,;:!?)\\u201c\\u201d\"]+$/g, '').toLowerCase(),\n    ]);\n    if (!englishOutputs) {\n      const pairs = uniqueSorted(found.map(([n, w]) => `${n}\\u0000${w}`)).map((s) => s.split('\\u0000'));\n      for (const [number, word] of pairs) {\n        const ok = sourcesLower.includes(`${number} ${word}`) || sourcesLower.includes(`${number}${word}`);\n        if (!ok) problems++;\n        lines.push(`  ${ok ? 'OK     ' : 'MISSING'} number: ${number} ${word}`);\n      }\n    } else {\n      const enBody = factText(stripFrontMatter(englishOutputs[name] || ''));\n      const enNumbers = [...enBody.matchAll(new RegExp(NUMBER, 'g'))].map((m) => m[1]).sort();\n      const deNumbers = found.map(([n]) => n).sort();\n      const ok = JSON.stringify(enNumbers) === JSON.stringify(deNumbers);\n      if (!ok) problems++;\n      lines.push(`  ${ok ? 'OK     ' : 'MISMATCH'} numbers vs English: [${deNumbers}] / [${enNumbers}]`);\n    }\n\n    // 3. Open questions for the approver.\n    const markers = [...body.matchAll(/\\[NEEDS INPUT:(.*?)\\]/g)].map((m) => m[1].trim());\n    lines.push(`  NEEDS INPUT markers: ${markers.length}`);\n    for (const m of markers) {\n      lines.push(`    - ${m}`);\n      needsInput.push({ output: name, question: m });\n    }\n\n    // 4. Bot answer length.\n    if (name === 'bot_answer') {\n      const words = body.split(/\\s+/).filter(Boolean).length;\n      const ok = words >= 60 && words <= 100;\n      if (!ok) problems++;\n      lines.push(`  ${ok ? 'OK     ' : 'TOO LONG/SHORT'} length: ${words} words (60-100)`);\n    }\n  }\n\n  lines.push('', `Result: ${problems === 0 ? 'PASS' : `${problems} problem(s)`}`);\n  return { pass: problems === 0, problems, needsInput, report: lines.join('\\n') };\n}\n\n\nconst { state } = $input.first().json;\nstate.check_script_en = checkTerms(state.draft_en, state.sources_text_en, null);\nreturn [{ json: { state } }];\n"
+      },
+      "id": "ea1d59a9-f5fa-4d99-aace-8a9ed96f2485",
+      "name": "Script check (EN)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3240,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "\n// Small helpers used in this node.\nconst fill = (template, values) =>\n  template.replace(/\\{\\{(\\w+)\\}\\}/g, (match, key) => (key in values ? String(values[key]) : match));\nconst claudeText = (answer) => {\n  const text = (answer.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('\\n');\n  if (!text) throw new Error('No text in the answer from Claude: ' + JSON.stringify(answer).slice(0, 500));\n  return text;\n};\nconst parseJson = (text) => {\n  const start = text.indexOf('{'), end = text.lastIndexOf('}');\n  if (start < 0 || end < start) throw new Error('Claude did not return JSON: ' + text.slice(0, 300));\n  return JSON.parse(text.slice(start, end + 1));\n};\nconst addUsage = (state, usage) => {\n  state.run.usage.input_tokens += (usage && usage.input_tokens) || 0;\n  state.run.usage.output_tokens += (usage && usage.output_tokens) || 0;\n  state.run.usage.calls += 1;\n};\n// Keep only the outputs (drop any text Claude writes before the first \"=== name ===\" line).\nconst keepOutputs = (text) => { const i = text.indexOf('=== '); return i >= 0 ? text.slice(i).trim() + '\\n' : text.trim() + '\\n'; };\n\n// Prompt 3 (claim check) for the English draft, with all English sources.\nconst { state } = $input.first().json;\nconst prompt = fill(state.prompts.check, {\n  plan: JSON.stringify(state.plan, null, 2),\n  sources: state.sources_text_en,\n  english_version: '(not a German draft)',\n  draft: state.draft_en,\n});\nreturn [{ json: { state, request: { prompt, max_tokens: 6000 } } }];\n"
+      },
+      "id": "0642adaa-5b10-49f3-ad09-fa77be5991c4",
+      "name": "Prepare claim check",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3460,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.state.settings.anthropic_api }}/v1/messages",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "anthropicApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "anthropic-version",
+              "value": "2023-06-01"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ model: $json.state.settings.model, max_tokens: $json.request.max_tokens, messages: [{ role: 'user', content: $json.request.prompt }] }) }}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "05c495ac-6ce8-4c22-bc47-130c62199608",
+      "name": "Claude: claim check",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        3680,
+        220
+      ],
+      "credentials": {
+        "anthropicApi": {
+          "id": "",
+          "name": "Anthropic"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "options": {}
+      },
+      "id": "5f394594-a4bf-4db0-b2a4-8b6ffebfb7fb",
+      "name": "Claim check + answer",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        3900,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "\n// Small helpers used in this node.\nconst fill = (template, values) =>\n  template.replace(/\\{\\{(\\w+)\\}\\}/g, (match, key) => (key in values ? String(values[key]) : match));\nconst claudeText = (answer) => {\n  const text = (answer.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('\\n');\n  if (!text) throw new Error('No text in the answer from Claude: ' + JSON.stringify(answer).slice(0, 500));\n  return text;\n};\nconst parseJson = (text) => {\n  const start = text.indexOf('{'), end = text.lastIndexOf('}');\n  if (start < 0 || end < start) throw new Error('Claude did not return JSON: ' + text.slice(0, 300));\n  return JSON.parse(text.slice(start, end + 1));\n};\nconst addUsage = (state, usage) => {\n  state.run.usage.input_tokens += (usage && usage.input_tokens) || 0;\n  state.run.usage.output_tokens += (usage && usage.output_tokens) || 0;\n  state.run.usage.calls += 1;\n};\n// Keep only the outputs (drop any text Claude writes before the first \"=== name ===\" line).\nconst keepOutputs = (text) => { const i = text.indexOf('=== '); return i >= 0 ? text.slice(i).trim() + '\\n' : text.trim() + '\\n'; };\n\n// Layer 2 result, and the decision: revise, or move on to German.\nconst answer = $input.first().json;\nconst state = answer.state;\nconst check = parseJson(claudeText(answer));\naddUsage(state, answer.usage);\nconst unsupported = (check.claims || []).filter((c) => c.status === 'unsupported');\nconst missing = check.missing_points || [];\nconst aiPass = check.verdict === 'pass' && unsupported.length === 0 && missing.length === 0;\nconst verdict = state.check_script_en.pass && aiPass ? 'pass' : 'revise';\nstate.check_ai_en = check;\nstate.verdict_en = verdict;\nstate.run.history.push({\n  draft_version: state.run.rounds + 1,\n  script_problems: state.check_script_en.problems,\n  script_report: state.check_script_en.report,\n  unsupported: unsupported.map((c) => `${c.claim}: ${c.note}`),\n  missing_points: missing,\n  verdict,\n});\nconst revise = verdict === 'revise' && state.run.rounds < state.settings.max_revision_rounds;\nreturn [{ json: { state, revise } }];\n"
+      },
+      "id": "7c482685-0d47-4bf1-b118-c2f4b2428fce",
+      "name": "Read claim check",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        4120,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "a6db8bb1-5dbf-4c85-b1e9-71b1b12e9bdf",
+              "leftValue": "={{ $json.revise }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "cc1e2090-9e8e-4d66-b026-5d02224f95de",
+      "name": "Revise?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        4340,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "\n// Small helpers used in this node.\nconst fill = (template, values) =>\n  template.replace(/\\{\\{(\\w+)\\}\\}/g, (match, key) => (key in values ? String(values[key]) : match));\nconst claudeText = (answer) => {\n  const text = (answer.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('\\n');\n  if (!text) throw new Error('No text in the answer from Claude: ' + JSON.stringify(answer).slice(0, 500));\n  return text;\n};\nconst parseJson = (text) => {\n  const start = text.indexOf('{'), end = text.lastIndexOf('}');\n  if (start < 0 || end < start) throw new Error('Claude did not return JSON: ' + text.slice(0, 300));\n  return JSON.parse(text.slice(start, end + 1));\n};\nconst addUsage = (state, usage) => {\n  state.run.usage.input_tokens += (usage && usage.input_tokens) || 0;\n  state.run.usage.output_tokens += (usage && usage.output_tokens) || 0;\n  state.run.usage.calls += 1;\n};\n// Keep only the outputs (drop any text Claude writes before the first \"=== name ===\" line).\nconst keepOutputs = (text) => { const i = text.indexOf('=== '); return i >= 0 ? text.slice(i).trim() + '\\n' : text.trim() + '\\n'; };\n\nconst contentIdLines = (brief) => brief.outputs.map((o) =>\n  o === 'bot_answer' ? '- bot_answer: no front matter, no content ID' : `- ${o}: ${brief.content_ids[o] || '(missing: add it to the brief file)'}`).join('\\n');\n\n// Prompt 2 again, in revision mode: the current draft plus what the checks found.\nconst { state } = $input.first().json;\nconst last = state.run.history[state.run.history.length - 1];\nconst scriptLines = last.script_report.split('\\n').filter((l) => /MISSING|MISMATCH|TOO LONG/.test(l));\nconst feedback = [\n  'Script check problems (menu names and numbers must appear in the sources exactly):',\n  ...(scriptLines.length ? scriptLines : ['  none']),\n  'Claims the fact-checker marked unsupported:',\n  ...(last.unsupported.length ? last.unsupported.map((u) => '  - ' + u) : ['  none']),\n  'Plan points the draft does not cover:',\n  ...(last.missing_points.length ? last.missing_points.map((m) => '  - ' + m) : ['  none']),\n].join('\\n');\nconst prompt = fill(state.prompts.draft, {\n  content_ids: contentIdLines(state.brief),\n  brief_id: state.brief.id,\n  brief_version: state.brief.version,\n  plan: JSON.stringify(state.plan, null, 2),\n  sources: state.sources_text_en,\n  check_feedback: feedback,\n  current_draft: state.draft_en,\n});\nreturn [{ json: { state, request: { prompt, max_tokens: 12000 } } }];\n"
+      },
+      "id": "263b7cb1-a53a-476e-9d10-93639eceeb45",
+      "name": "Prepare revision",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3460,
+        480
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.state.settings.anthropic_api }}/v1/messages",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "anthropicApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "anthropic-version",
+              "value": "2023-06-01"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ model: $json.state.settings.model, max_tokens: $json.request.max_tokens, messages: [{ role: 'user', content: $json.request.prompt }] }) }}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "1f0db2c5-d2e1-4411-ac2f-b03fcf546588",
+      "name": "Claude: revise",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        3680,
+        600
+      ],
+      "credentials": {
+        "anthropicApi": {
+          "id": "",
+          "name": "Anthropic"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "options": {}
+      },
+      "id": "3c0d44fa-4b41-472c-8328-c9e4f2d4288e",
+      "name": "Revision + answer",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        3900,
+        480
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "\n// Small helpers used in this node.\nconst fill = (template, values) =>\n  template.replace(/\\{\\{(\\w+)\\}\\}/g, (match, key) => (key in values ? String(values[key]) : match));\nconst claudeText = (answer) => {\n  const text = (answer.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('\\n');\n  if (!text) throw new Error('No text in the answer from Claude: ' + JSON.stringify(answer).slice(0, 500));\n  return text;\n};\nconst parseJson = (text) => {\n  const start = text.indexOf('{'), end = text.lastIndexOf('}');\n  if (start < 0 || end < start) throw new Error('Claude did not return JSON: ' + text.slice(0, 300));\n  return JSON.parse(text.slice(start, end + 1));\n};\nconst addUsage = (state, usage) => {\n  state.run.usage.input_tokens += (usage && usage.input_tokens) || 0;\n  state.run.usage.output_tokens += (usage && usage.output_tokens) || 0;\n  state.run.usage.calls += 1;\n};\n// Keep only the outputs (drop any text Claude writes before the first \"=== name ===\" line).\nconst keepOutputs = (text) => { const i = text.indexOf('=== '); return i >= 0 ? text.slice(i).trim() + '\\n' : text.trim() + '\\n'; };\n\n// Save the revised draft; it goes back to the checks.\nconst answer = $input.first().json;\nconst state = answer.state;\nstate.draft_en = keepOutputs(claudeText(answer));\naddUsage(state, answer.usage);\nstate.run.rounds += 1;\nstate.run.versions_en.push(state.draft_en);\nreturn [{ json: { state } }];\n"
+      },
+      "id": "0e014466-3a8a-405f-942c-ca20b8800cc9",
+      "name": "Read revision",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        4120,
+        480
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "\n// Small helpers used in this node.\nconst fill = (template, values) =>\n  template.replace(/\\{\\{(\\w+)\\}\\}/g, (match, key) => (key in values ? String(values[key]) : match));\nconst claudeText = (answer) => {\n  const text = (answer.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('\\n');\n  if (!text) throw new Error('No text in the answer from Claude: ' + JSON.stringify(answer).slice(0, 500));\n  return text;\n};\nconst parseJson = (text) => {\n  const start = text.indexOf('{'), end = text.lastIndexOf('}');\n  if (start < 0 || end < start) throw new Error('Claude did not return JSON: ' + text.slice(0, 300));\n  return JSON.parse(text.slice(start, end + 1));\n};\nconst addUsage = (state, usage) => {\n  state.run.usage.input_tokens += (usage && usage.input_tokens) || 0;\n  state.run.usage.output_tokens += (usage && usage.output_tokens) || 0;\n  state.run.usage.calls += 1;\n};\n// Keep only the outputs (drop any text Claude writes before the first \"=== name ===\" line).\nconst keepOutputs = (text) => { const i = text.indexOf('=== '); return i >= 0 ? text.slice(i).trim() + '\\n' : text.trim() + '\\n'; };\n\n// Prompt 4 (German): the checked English, German menu names and one German example article.\nconst { state } = $input.first().json;\nconst german = Object.values(state.sources).filter((s) => s.lang === 'de');\nconst readIds = (state.run.sources_read || []).map((id) => id + '_de');\nconst example = german.find((s) => readIds.includes(s.id)) || german[0];\nconst prompt = fill(state.prompts.translate, {\n  german_example: example ? example.text : '(no German article available)',\n  sources: [state.sources.product_facts.text, ...german.map((s) => s.text)].join('\\n\\n'),\n  english_version: state.draft_en,\n});\nreturn [{ json: { state, request: { prompt, max_tokens: 12000 } } }];\n"
+      },
+      "id": "f4c8bd57-85e5-43f1-855a-944affca4f23",
+      "name": "Prepare German",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        4560,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.state.settings.anthropic_api }}/v1/messages",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "anthropicApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "anthropic-version",
+              "value": "2023-06-01"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ model: $json.state.settings.model, max_tokens: $json.request.max_tokens, messages: [{ role: 'user', content: $json.request.prompt }] }) }}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "fe6c7a2d-6742-4223-bff8-1fcc88d3ae8c",
+      "name": "Claude: German",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        4780,
+        220
+      ],
+      "credentials": {
+        "anthropicApi": {
+          "id": "",
+          "name": "Anthropic"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "options": {}
+      },
+      "id": "e7d4aaf0-5803-467a-b5d7-41bf10554be4",
+      "name": "German + answer",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        5000,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "\n// Small helpers used in this node.\nconst fill = (template, values) =>\n  template.replace(/\\{\\{(\\w+)\\}\\}/g, (match, key) => (key in values ? String(values[key]) : match));\nconst claudeText = (answer) => {\n  const text = (answer.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('\\n');\n  if (!text) throw new Error('No text in the answer from Claude: ' + JSON.stringify(answer).slice(0, 500));\n  return text;\n};\nconst parseJson = (text) => {\n  const start = text.indexOf('{'), end = text.lastIndexOf('}');\n  if (start < 0 || end < start) throw new Error('Claude did not return JSON: ' + text.slice(0, 300));\n  return JSON.parse(text.slice(start, end + 1));\n};\nconst addUsage = (state, usage) => {\n  state.run.usage.input_tokens += (usage && usage.input_tokens) || 0;\n  state.run.usage.output_tokens += (usage && usage.output_tokens) || 0;\n  state.run.usage.calls += 1;\n};\n// Keep only the outputs (drop any text Claude writes before the first \"=== name ===\" line).\nconst keepOutputs = (text) => { const i = text.indexOf('=== '); return i >= 0 ? text.slice(i).trim() + '\\n' : text.trim() + '\\n'; };\n\n// Save the German version.\nconst answer = $input.first().json;\nconst state = answer.state;\nstate.draft_de = keepOutputs(claudeText(answer));\naddUsage(state, answer.usage);\nreturn [{ json: { state } }];\n"
+      },
+      "id": "ed7f14ac-07ea-4576-bca8-0e87a3d1558f",
+      "name": "Read German",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        5220,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Layer 1 for German: German menu names must exist in the sources; numbers must match the English.\nfunction checkTerms(draft, sources, english) {\n  // english: the checked English draft (for German drafts), or null.\n  const NUMBER = '(?<![A-Za-z\\\\d])(\\\\d+(?:[.,]\\\\d+)?)'; // IDs like C003 are skipped\n\n  // Split a draft into its outputs, using the \"=== name ===\" lines.\n  const splitOutputs = (text) => {\n    const parts = text.split(/^=== (\\w+) ===[ \\t]*$/m);\n    const outputs = {};\n    for (let i = 1; i < parts.length - 1; i += 2) outputs[parts[i]] = parts[i + 1];\n    return outputs;\n  };\n  // Remove the \"---\" block at the top (IDs and dates aren't facts).\n  const stripFrontMatter = (text) => text.replace(/^\\s*---[\\s\\S]*?---\\s*/, '');\n  // The part whose numbers count as facts: no markers, list numbers or headings.\n  const factText = (body) =>\n    body\n      .replace(/\\[NEEDS INPUT:.*?\\]/g, '')\n      .replace(/^\\s*\\d+\\.\\s/gm, '')\n      .replace(/^#+ .*$/gm, '');\n  const uniqueSorted = (arr) => [...new Set(arr)].sort();\n\n  let outputs = splitOutputs(draft);\n  if (Object.keys(outputs).length === 0) outputs = { draft };\n  const englishOutputs = english ? splitOutputs(english) : null;\n  const sourcesLower = sources.toLowerCase();\n\n  let problems = 0;\n  const lines = [];\n  const needsInput = [];\n\n  for (const [name, text] of Object.entries(outputs)) {\n    const body = stripFrontMatter(text);\n    lines.push('', `--- ${name} ---`);\n\n    // 1. Bold terms must appear in the sources exactly as written.\n    const bold = uniqueSorted([...body.matchAll(/\\*\\*(.+?)\\*\\*/g)].map((m) => m[1]));\n    for (const term of bold) {\n      const ok = sources.includes(term);\n      if (!ok) problems++;\n      lines.push(`  ${ok ? 'OK     ' : 'MISSING'} bold term: ${term}`);\n    }\n\n    // 2. Numbers, checked together with the word after them.\n    const checkable = factText(body);\n    const found = [...checkable.matchAll(new RegExp(NUMBER + '\\\\s*(\\\\S+)', 'g'))].map((m) => [\n      m[1],\n      m[2].replace(/^[.,;:!?)\\u201c\\u201d\"]+|[.,;:!?)\\u201c\\u201d\"]+$/g, '').toLowerCase(),\n    ]);\n    if (!englishOutputs) {\n      const pairs = uniqueSorted(found.map(([n, w]) => `${n}\\u0000${w}`)).map((s) => s.split('\\u0000'));\n      for (const [number, word] of pairs) {\n        const ok = sourcesLower.includes(`${number} ${word}`) || sourcesLower.includes(`${number}${word}`);\n        if (!ok) problems++;\n        lines.push(`  ${ok ? 'OK     ' : 'MISSING'} number: ${number} ${word}`);\n      }\n    } else {\n      const enBody = factText(stripFrontMatter(englishOutputs[name] || ''));\n      const enNumbers = [...enBody.matchAll(new RegExp(NUMBER, 'g'))].map((m) => m[1]).sort();\n      const deNumbers = found.map(([n]) => n).sort();\n      const ok = JSON.stringify(enNumbers) === JSON.stringify(deNumbers);\n      if (!ok) problems++;\n      lines.push(`  ${ok ? 'OK     ' : 'MISMATCH'} numbers vs English: [${deNumbers}] / [${enNumbers}]`);\n    }\n\n    // 3. Open questions for the approver.\n    const markers = [...body.matchAll(/\\[NEEDS INPUT:(.*?)\\]/g)].map((m) => m[1].trim());\n    lines.push(`  NEEDS INPUT markers: ${markers.length}`);\n    for (const m of markers) {\n      lines.push(`    - ${m}`);\n      needsInput.push({ output: name, question: m });\n    }\n\n    // 4. Bot answer length.\n    if (name === 'bot_answer') {\n      const words = body.split(/\\s+/).filter(Boolean).length;\n      const ok = words >= 60 && words <= 100;\n      if (!ok) problems++;\n      lines.push(`  ${ok ? 'OK     ' : 'TOO LONG/SHORT'} length: ${words} words (60-100)`);\n    }\n  }\n\n  lines.push('', `Result: ${problems === 0 ? 'PASS' : `${problems} problem(s)`}`);\n  return { pass: problems === 0, problems, needsInput, report: lines.join('\\n') };\n}\n\n\nconst { state } = $input.first().json;\nstate.check_script_de = checkTerms(state.draft_de, state.sources_text_all, state.draft_en);\nreturn [{ json: { state } }];\n"
+      },
+      "id": "ebb78d64-e9f6-4dca-89b6-91844039a8ab",
+      "name": "Script check (DE)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        5440,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "\n// Small helpers used in this node.\nconst fill = (template, values) =>\n  template.replace(/\\{\\{(\\w+)\\}\\}/g, (match, key) => (key in values ? String(values[key]) : match));\nconst claudeText = (answer) => {\n  const text = (answer.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('\\n');\n  if (!text) throw new Error('No text in the answer from Claude: ' + JSON.stringify(answer).slice(0, 500));\n  return text;\n};\nconst parseJson = (text) => {\n  const start = text.indexOf('{'), end = text.lastIndexOf('}');\n  if (start < 0 || end < start) throw new Error('Claude did not return JSON: ' + text.slice(0, 300));\n  return JSON.parse(text.slice(start, end + 1));\n};\nconst addUsage = (state, usage) => {\n  state.run.usage.input_tokens += (usage && usage.input_tokens) || 0;\n  state.run.usage.output_tokens += (usage && usage.output_tokens) || 0;\n  state.run.usage.calls += 1;\n};\n// Keep only the outputs (drop any text Claude writes before the first \"=== name ===\" line).\nconst keepOutputs = (text) => { const i = text.indexOf('=== '); return i >= 0 ? text.slice(i).trim() + '\\n' : text.trim() + '\\n'; };\n\n// Prompt 3 (claim check) for the German version, compared with the checked English.\nconst { state } = $input.first().json;\nconst prompt = fill(state.prompts.check, {\n  plan: JSON.stringify(state.plan, null, 2),\n  sources: state.sources_text_all,\n  english_version: state.draft_en,\n  draft: state.draft_de,\n});\nreturn [{ json: { state, request: { prompt, max_tokens: 6000 } } }];\n"
+      },
+      "id": "1ec648bc-104e-45b3-9f20-19ba72e75115",
+      "name": "Prepare German check",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        5660,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.state.settings.anthropic_api }}/v1/messages",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "anthropicApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "anthropic-version",
+              "value": "2023-06-01"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ model: $json.state.settings.model, max_tokens: $json.request.max_tokens, messages: [{ role: 'user', content: $json.request.prompt }] }) }}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "11679960-f1a2-4b26-86b4-f619181caff6",
+      "name": "Claude: German check",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        5880,
+        220
+      ],
+      "credentials": {
+        "anthropicApi": {
+          "id": "",
+          "name": "Anthropic"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "options": {}
+      },
+      "id": "60a43a75-774f-4ae1-abf4-61e005d6af45",
+      "name": "German check + answer",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        6100,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "\n// Small helpers used in this node.\nconst fill = (template, values) =>\n  template.replace(/\\{\\{(\\w+)\\}\\}/g, (match, key) => (key in values ? String(values[key]) : match));\nconst claudeText = (answer) => {\n  const text = (answer.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('\\n');\n  if (!text) throw new Error('No text in the answer from Claude: ' + JSON.stringify(answer).slice(0, 500));\n  return text;\n};\nconst parseJson = (text) => {\n  const start = text.indexOf('{'), end = text.lastIndexOf('}');\n  if (start < 0 || end < start) throw new Error('Claude did not return JSON: ' + text.slice(0, 300));\n  return JSON.parse(text.slice(start, end + 1));\n};\nconst addUsage = (state, usage) => {\n  state.run.usage.input_tokens += (usage && usage.input_tokens) || 0;\n  state.run.usage.output_tokens += (usage && usage.output_tokens) || 0;\n  state.run.usage.calls += 1;\n};\n// Keep only the outputs (drop any text Claude writes before the first \"=== name ===\" line).\nconst keepOutputs = (text) => { const i = text.indexOf('=== '); return i >= 0 ? text.slice(i).trim() + '\\n' : text.trim() + '\\n'; };\n\n// Save the German check result.\nconst answer = $input.first().json;\nconst state = answer.state;\nconst check = parseJson(claudeText(answer));\naddUsage(state, answer.usage);\nconst unsupported = (check.claims || []).filter((c) => c.status === 'unsupported');\nstate.check_ai_de = check;\nstate.verdict_de = state.check_script_de.pass && check.verdict === 'pass' && unsupported.length === 0 ? 'pass' : 'fail';\nreturn [{ json: { state } }];\n"
+      },
+      "id": "7d01a41d-f78a-4edc-b798-e0e0df4f6944",
+      "name": "Read German check",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        6320,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Everything the approver needs, as plain text for the top of the form.\nconst { state } = $input.first().json;\nconst r = state.run;\nconst questions = [...state.check_script_en.needsInput, ...state.check_script_de.needsInput];\nconst openClaims = [\n  ...((state.check_ai_en.claims || []).filter((c) => c.status === 'unsupported').map((c) => `EN: ${c.claim}: ${c.note}`)),\n  ...((state.check_ai_de.claims || []).filter((c) => c.status === 'unsupported').map((c) => `DE: ${c.claim}: ${c.note}`)),\n];\nconst list = (items) => (items.length ? items.map((i) => '- ' + i).join('\\n') : '- none');\nconst summary = [\n  `${state.brief.id} ${state.brief.version}: ${state.brief.outputs.join(', ')}${state.settings.test_mode ? '   (TEST MODE: nothing is published)' : ''}`,\n  '',\n  `CHECKS. English: script ${state.check_script_en.pass ? 'pass' : 'FAIL'}, claim check ${state.verdict_en}. ` +\n    `German: script ${state.check_script_de.pass ? 'pass' : 'FAIL'}, claim check ${state.verdict_de}. Revision rounds: ${r.rounds}.`,\n  `Sources the agent read: ${(r.sources_read || []).join(', ') || 'none'}.`,\n  '',\n  'OPEN QUESTIONS. Answer each one by replacing its [NEEDS INPUT: ...] marker in both texts below:',\n  list(questions.map((q) => `${q.output}: ${q.question}`)),\n  '',\n  'CLAIMS STILL UNSUPPORTED after the last check. Fix or delete them in the texts below:',\n  list(openClaims),\n  '',\n  'Nothing is published if a marker is left, or if the script check fails on your final texts.',\n].join('\\n');\n// approval_link: click it in this node's output to open the approval form.\nreturn [{ json: { approval_link: $execution.resumeFormUrl, state, summary, draft_en: state.draft_en, draft_de: state.draft_de } }];\n"
+      },
+      "id": "1169ed02-0b3a-4046-91f9-774b02851267",
+      "name": "Prepare approval form",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        6540,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "sendTo": "you@example.com",
+        "subject": "=Approval needed: {{ $json.state.brief.id }}",
+        "emailType": "text",
+        "message": "=A draft is waiting for your approval. Open the form: {{ $execution.resumeFormUrl }}",
+        "options": {}
+      },
+      "id": "1e382971-d54f-435a-8861-67d32ccd724d",
+      "name": "Email me the approval link",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        6760,
+        -120
+      ],
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "resume": "form",
+        "formTitle": "=Approve {{ $json.state.brief.id }}",
+        "formDescription": "={{ $json.summary }}",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Decision",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Approve"
+                  },
+                  {
+                    "option": "Reject"
+                  }
+                ]
+              },
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "English content",
+              "fieldType": "textarea",
+              "defaultValue": "={{ $json.draft_en }}",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "German content",
+              "fieldType": "textarea",
+              "defaultValue": "={{ $json.draft_de }}",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Reason or comment",
+              "fieldType": "textarea"
+            },
+            {
+              "fieldLabel": "Minutes spent reviewing",
+              "fieldType": "number",
+              "placeholder": "for the time-saved estimate"
+            }
+          ]
+        },
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "id": "3b57d2dd-2e7a-4750-8003-5299366236d6",
+      "name": "Approval form",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        6760,
+        100
+      ],
+      "webhookId": "56304b45-1f8a-4fee-8e6d-048c5dc6aa2d"
+    },
+    {
+      "parameters": {
+        "jsCode": "// After the approval form: decide what to save, and where.\nfunction checkTerms(draft, sources, english) {\n  // english: the checked English draft (for German drafts), or null.\n  const NUMBER = '(?<![A-Za-z\\\\d])(\\\\d+(?:[.,]\\\\d+)?)'; // IDs like C003 are skipped\n\n  // Split a draft into its outputs, using the \"=== name ===\" lines.\n  const splitOutputs = (text) => {\n    const parts = text.split(/^=== (\\w+) ===[ \\t]*$/m);\n    const outputs = {};\n    for (let i = 1; i < parts.length - 1; i += 2) outputs[parts[i]] = parts[i + 1];\n    return outputs;\n  };\n  // Remove the \"---\" block at the top (IDs and dates aren't facts).\n  const stripFrontMatter = (text) => text.replace(/^\\s*---[\\s\\S]*?---\\s*/, '');\n  // The part whose numbers count as facts: no markers, list numbers or headings.\n  const factText = (body) =>\n    body\n      .replace(/\\[NEEDS INPUT:.*?\\]/g, '')\n      .replace(/^\\s*\\d+\\.\\s/gm, '')\n      .replace(/^#+ .*$/gm, '');\n  const uniqueSorted = (arr) => [...new Set(arr)].sort();\n\n  let outputs = splitOutputs(draft);\n  if (Object.keys(outputs).length === 0) outputs = { draft };\n  const englishOutputs = english ? splitOutputs(english) : null;\n  const sourcesLower = sources.toLowerCase();\n\n  let problems = 0;\n  const lines = [];\n  const needsInput = [];\n\n  for (const [name, text] of Object.entries(outputs)) {\n    const body = stripFrontMatter(text);\n    lines.push('', `--- ${name} ---`);\n\n    // 1. Bold terms must appear in the sources exactly as written.\n    const bold = uniqueSorted([...body.matchAll(/\\*\\*(.+?)\\*\\*/g)].map((m) => m[1]));\n    for (const term of bold) {\n      const ok = sources.includes(term);\n      if (!ok) problems++;\n      lines.push(`  ${ok ? 'OK     ' : 'MISSING'} bold term: ${term}`);\n    }\n\n    // 2. Numbers, checked together with the word after them.\n    const checkable = factText(body);\n    const found = [...checkable.matchAll(new RegExp(NUMBER + '\\\\s*(\\\\S+)', 'g'))].map((m) => [\n      m[1],\n      m[2].replace(/^[.,;:!?)\\u201c\\u201d\"]+|[.,;:!?)\\u201c\\u201d\"]+$/g, '').toLowerCase(),\n    ]);\n    if (!englishOutputs) {\n      const pairs = uniqueSorted(found.map(([n, w]) => `${n}\\u0000${w}`)).map((s) => s.split('\\u0000'));\n      for (const [number, word] of pairs) {\n        const ok = sourcesLower.includes(`${number} ${word}`) || sourcesLower.includes(`${number}${word}`);\n        if (!ok) problems++;\n        lines.push(`  ${ok ? 'OK     ' : 'MISSING'} number: ${number} ${word}`);\n      }\n    } else {\n      const enBody = factText(stripFrontMatter(englishOutputs[name] || ''));\n      const enNumbers = [...enBody.matchAll(new RegExp(NUMBER, 'g'))].map((m) => m[1]).sort();\n      const deNumbers = found.map(([n]) => n).sort();\n      const ok = JSON.stringify(enNumbers) === JSON.stringify(deNumbers);\n      if (!ok) problems++;\n      lines.push(`  ${ok ? 'OK     ' : 'MISMATCH'} numbers vs English: [${deNumbers}] / [${enNumbers}]`);\n    }\n\n    // 3. Open questions for the approver.\n    const markers = [...body.matchAll(/\\[NEEDS INPUT:(.*?)\\]/g)].map((m) => m[1].trim());\n    lines.push(`  NEEDS INPUT markers: ${markers.length}`);\n    for (const m of markers) {\n      lines.push(`    - ${m}`);\n      needsInput.push({ output: name, question: m });\n    }\n\n    // 4. Bot answer length.\n    if (name === 'bot_answer') {\n      const words = body.split(/\\s+/).filter(Boolean).length;\n      const ok = words >= 60 && words <= 100;\n      if (!ok) problems++;\n      lines.push(`  ${ok ? 'OK     ' : 'TOO LONG/SHORT'} length: ${words} words (60-100)`);\n    }\n  }\n\n  lines.push('', `Result: ${problems === 0 ? 'PASS' : `${problems} problem(s)`}`);\n  return { pass: problems === 0, problems, needsInput, report: lines.join('\\n') };\n}\n\n\nconst state = $('Prepare approval form').first().json.state;\nconst form = $input.first().json;\nconst s = state.settings;\nconst brief = state.brief;\nconst norm = (t) => String(t || '').replace(/\\r\\n/g, '\\n').trim() + '\\n';\nconst finalEn = norm(form['English content']);\nconst finalDe = norm(form['German content']);\nconst reason = String(form['Reason or comment'] || '').trim();\nconst reviewMinutes = form['Minutes spent reviewing'] === undefined || form['Minutes spent reviewing'] === null ? '' : String(form['Minutes spent reviewing']).trim();\n\n// Final script check on the approver's texts (edits must not break menu names or numbers).\nconst finalCheckEn = checkTerms(finalEn, state.sources_text_en, null);\nconst finalCheckDe = checkTerms(finalDe, state.sources_text_all, finalEn);\nconst openMarkers = finalCheckEn.needsInput.length + finalCheckDe.needsInput.length;\nconst split = (text) => { const p = text.split(/^=== (\\w+) ===[ \\t]*$/m); const o = {}; for (let i = 1; i < p.length - 1; i += 2) o[p[i]] = p[i + 1].trim() + '\\n'; return o; };\nconst [enOut, deOut, enDraft, deDraft] = [split(finalEn), split(finalDe), split(state.draft_en), split(state.draft_de)];\nconst edits = Object.keys(enOut).filter((k) => enOut[k] !== enDraft[k]).length + Object.keys(deOut).filter((k) => deOut[k] !== deDraft[k]).length;\n\nlet decision;\nif (form['Decision'] !== 'Approve') decision = 'rejected';\nelse if (openMarkers > 0) decision = 'not_published_open_questions';\nelse if (!finalCheckEn.pass || !finalCheckDe.pass) decision = 'not_published_final_check_failed';\nelse decision = edits > 0 ? 'approved_with_edit' : 'approved';\nconst published = decision.startsWith('approved');\n\n// Decision log row (same columns as evaluation/decision_log.csv).\nconst date = state.run.started_at.slice(0, 10);\nconst stamp = state.run.started_at.replace(/[-:]/g, '').slice(0, 15);\nconst markersAsked = state.check_script_en.needsInput.length;\nconst csv = (v) => (/[\",\\n]/.test(String(v)) ? `\"${String(v).replace(/\"/g, '\"\"')}\"` : String(v));\nconst ids = brief.outputs.filter((o) => o !== 'bot_answer').map((o) => brief.content_ids[o]);\nconst row = [date, `${brief.id} ${brief.version}`, ids.join(';'), brief.outputs.join(';'), 'en;de', state.run.rounds,\n  finalCheckEn.pass && finalCheckDe.pass ? 'pass' : 'fail',\n  state.verdict_en === 'pass' && state.verdict_de === 'pass' ? 'pass' : 'fail',\n  markersAsked, Math.max(0, markersAsked - finalCheckEn.needsInput.length), decision, edits,\n  reason || `Run by the n8n workflow${s.test_mode ? ' (test mode)' : ''}`, reviewMinutes].map(csv).join(',');\n\n// Run log: the full trail of this run, for the quality report.\nconst runLog = JSON.stringify({\n  brief: { id: brief.id, version: brief.version, outputs: brief.outputs, content_ids: brief.content_ids },\n  model: s.model, test_mode: s.test_mode, started_at: state.run.started_at, finished_at: new Date().toISOString(),\n  plan: state.plan, agent_searches: state.run.agent_searches, sources_read: state.run.sources_read,\n  revision_rounds: state.run.rounds, checks: state.run.history,\n  check_ai_en: state.check_ai_en, check_script_de: state.check_script_de.report, check_ai_de: state.check_ai_de,\n  versions_en: state.run.versions_en, draft_de: state.draft_de, final_en: finalEn, final_de: finalDe,\n  final_checks: { en: finalCheckEn.report, de: finalCheckDe.report },\n  decision, edits_at_approval: edits, reason, review_minutes: reviewMinutes, usage: state.run.usage,\n}, null, 2) + '\\n';\n\nconst files = [];\nconst add = (path, content, what) => files.push({ path, content, message: `Gap to Guide: ${brief.id} ${decision} (${what})` });\nconst approvedText = (text) => text.replace(/^status: draft$/m, `status: approved\\napproved: ${date}`);\nconst articleId = brief.content_ids.article;\n\nif (s.test_mode) {\n  const base = `02_gap_to_guide/test_runs/${brief.id}_${stamp}`;\n  add(`${base}/final_en.md`, finalEn, 'test run, English');\n  add(`${base}/final_de.md`, finalDe, 'test run, German');\n  add(`${base}/run_log.json`, runLog, 'test run log');\n  add(`${base}/decision_row.csv`, row + '\\n', 'test run decision');\n} else {\n  if (published) {\n    for (const [lang, out] of [['en', enOut], ['de', deOut]]) {\n      for (const [name, text] of Object.entries(out)) {\n        if (name === 'bot_answer') add(`02_gap_to_guide/approved/bot_answers/${articleId}_${lang}.md`, text, `bot answer ${lang}`);\n        else add(`02_gap_to_guide/approved/${lang}/${brief.content_ids[name]}.md`, approvedText(text), `${name} ${lang}`);\n      }\n    }\n  }\n  add(`02_gap_to_guide/drafts/${brief.id}/run_${stamp}.json`, runLog, 'run log');\n  add('02_gap_to_guide/evaluation/decision_log.csv', state.log_text.replace(/\\n*$/, '\\n') + row + '\\n', 'decision log');\n}\nreturn files.map((f) => ({ json: { ...f, settings: s, decision } }));\n"
+      },
+      "id": "2e5814ad-7488-4089-b453-ea84a939ceec",
+      "name": "Files to write",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        6980,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.settings.github_api }}/repos/{{ $json.settings.github_owner }}/{{ $json.settings.github_repo }}/contents/{{ $json.path }}?ref={{ $json.settings.branch }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "githubApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "neverError": true
+            }
+          },
+          "batching": {
+            "batch": {
+              "batchSize": 1,
+              "batchInterval": 300
+            }
+          }
+        }
+      },
+      "id": "0a2a37ee-1de7-4bc0-846f-14953e39ab87",
+      "name": "Get current version",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        7200,
+        100
+      ],
+      "credentials": {
+        "githubApi": {
+          "id": "",
+          "name": "GitHub (this repo only)"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// GitHub needs the current version ID (\"sha\") to update a file that already exists.\nconst toBase64 = (text) => {\n  // UTF-8 bytes, then base64 (written out so it works in any n8n Code node).\n  const bytes = [];\n  for (const ch of text) {\n    let c = ch.codePointAt(0);\n    if (c < 0x80) bytes.push(c);\n    else if (c < 0x800) bytes.push(0xc0 | (c >> 6), 0x80 | (c & 63));\n    else if (c < 0x10000) bytes.push(0xe0 | (c >> 12), 0x80 | ((c >> 6) & 63), 0x80 | (c & 63));\n    else bytes.push(0xf0 | (c >> 18), 0x80 | ((c >> 12) & 63), 0x80 | ((c >> 6) & 63), 0x80 | (c & 63));\n  }\n  const abc = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';\n  let out = '';\n  for (let i = 0; i < bytes.length; i += 3) {\n    const [a, b, c] = [bytes[i], bytes[i + 1], bytes[i + 2]];\n    const n = (a << 16) | ((b || 0) << 8) | (c || 0);\n    out += abc[(n >> 18) & 63] + abc[(n >> 12) & 63] + (b === undefined ? '=' : abc[(n >> 6) & 63]) + (c === undefined ? '=' : abc[n & 63]);\n  }\n  return out;\n};\nconst files = $('Files to write').all();\nreturn $input.all().map((item, i) => {\n  const f = files[i].json;\n  return { json: { ...f, sha: item.json.sha || null, content_b64: toBase64(f.content) } };\n});\n"
+      },
+      "id": "5444752b-fab7-499a-8bea-45d44579b713",
+      "name": "Add file version",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        7420,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "method": "PUT",
+        "url": "={{ $json.settings.github_api }}/repos/{{ $json.settings.github_owner }}/{{ $json.settings.github_repo }}/contents/{{ $json.path }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "githubApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify(Object.assign({ message: $json.message, content: $json.content_b64, branch: $json.settings.branch }, $json.sha ? { sha: $json.sha } : {})) }}",
+        "options": {
+          "batching": {
+            "batch": {
+              "batchSize": 1,
+              "batchInterval": 1000
+            }
+          }
+        }
+      },
+      "id": "d438b33d-1d93-45d9-9e15-1bb5430eae2b",
+      "name": "Save to GitHub",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        7640,
+        100
+      ],
+      "credentials": {
+        "githubApi": {
+          "id": "",
+          "name": "GitHub (this repo only)"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Summary of what was saved.\nconst saved = $('Add file version').all().map((i) => i.json.path);\nconst { decision } = $('Files to write').first().json;\nreturn [{ json: { decision, saved } }];\n"
+      },
+      "id": "0ae522d7-bb6e-456b-af26-44bbfa4b5c68",
+      "name": "Done",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        7860,
+        100
+      ],
+      "executeOnce": true
+    },
+    {
+      "parameters": {
+        "content": "## 1. Start and load\nRuns every quarter, or by hand with **Run now**. Reads briefs, help articles, product facts, support policy, prompts and the decision log from GitHub, then picks the brief to work on.\n\n**Edit only the Settings node.**",
+        "width": 1560,
+        "height": 240,
+        "color": 7
+      },
+      "id": "8c4a8a30-fa05-42dc-92ae-784292198f07",
+      "name": "Note 45",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -60,
+        -260
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## 2. Plan\nPrompt 1: what the content must explain.",
+        "width": 900,
+        "height": 200,
+        "color": 5
+      },
+      "id": "db41fd59-8903-4b46-bbc3-9c7844da2251",
+      "name": "Note 46",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1520,
+        -120
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## 3. AI agent drafts\nPrompt 2. The agent searches and reads sources **by itself** with two tools, then writes the English content.",
+        "width": 740,
+        "height": 240,
+        "color": 4
+      },
+      "id": "105a2d9a-7074-4641-b63a-6463a3eb6e72",
+      "name": "Note 47",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2420,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## 4. Checks and revision loop\nLayer 1: script check (menu names, numbers). Layer 2: Claude claim check (prompt 3). If either fails, the draft is revised (at most 2 rounds) and checked again.",
+        "width": 1300,
+        "height": 240,
+        "color": 3
+      },
+      "id": "dba43692-a1ad-452a-b14b-f60a3602a358",
+      "name": "Note 48",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3220,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## 5. German\nPrompt 4 translates the checked English; then the same two checks, compared with the English.",
+        "width": 1980,
+        "height": 200,
+        "color": 6
+      },
+      "id": "029fa6b6-c041-46b6-bddd-5e2d85d99efc",
+      "name": "Note 49",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4540,
+        -120
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## 6. Human approval\nThe workflow **pauses** until you submit the form. Nothing is saved before that.\nOptional: turn on the email node to get the link by email.",
+        "width": 440,
+        "height": 400,
+        "color": 2
+      },
+      "id": "f5795b95-6532-41da-a956-ec337a43f5b2",
+      "name": "Note 50",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        6520,
+        -320
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## 7. Save to GitHub\nTest mode: everything goes to test_runs/. Real mode: approved content, run log and decision log row.\nNothing is published if an open question is left or the final script check fails.",
+        "width": 1060,
+        "height": 240,
+        "color": 2
+      },
+      "id": "b1034c38-56c2-4264-a0ed-d2f9d4948918",
+      "name": "Note 51",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        6980,
+        -160
+      ]
+    }
+  ],
+  "connections": {
+    "Every quarter": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run now": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Settings": {
+      "main": [
+        [
+          {
+            "node": "Folders to list",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Folders to list": {
+      "main": [
+        [
+          {
+            "node": "List folders",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "List folders": {
+      "main": [
+        [
+          {
+            "node": "Files to read",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Files to read": {
+      "main": [
+        [
+          {
+            "node": "Read files",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read files": {
+      "main": [
+        [
+          {
+            "node": "Build source pack",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare plan": {
+      "main": [
+        [
+          {
+            "node": "Claude: plan",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Plan + answer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Claude: plan": {
+      "main": [
+        [
+          {
+            "node": "Plan + answer",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Plan + answer": {
+      "main": [
+        [
+          {
+            "node": "Read plan",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build source pack": {
+      "main": [
+        [
+          {
+            "node": "Prepare plan",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read plan": {
+      "main": [
+        [
+          {
+            "node": "Prepare draft",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare draft": {
+      "main": [
+        [
+          {
+            "node": "Writing agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Claude Sonnet": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Writing agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "search_sources": {
+      "ai_tool": [
+        [
+          {
+            "node": "Writing agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "read_source": {
+      "ai_tool": [
+        [
+          {
+            "node": "Writing agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Writing agent": {
+      "main": [
+        [
+          {
+            "node": "Read draft",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read draft": {
+      "main": [
+        [
+          {
+            "node": "Script check (EN)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare claim check": {
+      "main": [
+        [
+          {
+            "node": "Claude: claim check",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Claim check + answer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Claude: claim check": {
+      "main": [
+        [
+          {
+            "node": "Claim check + answer",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Claim check + answer": {
+      "main": [
+        [
+          {
+            "node": "Read claim check",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Script check (EN)": {
+      "main": [
+        [
+          {
+            "node": "Prepare claim check",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read claim check": {
+      "main": [
+        [
+          {
+            "node": "Revise?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare revision": {
+      "main": [
+        [
+          {
+            "node": "Claude: revise",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Revision + answer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Claude: revise": {
+      "main": [
+        [
+          {
+            "node": "Revision + answer",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Revision + answer": {
+      "main": [
+        [
+          {
+            "node": "Read revision",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Revise?": {
+      "main": [
+        [
+          {
+            "node": "Prepare revision",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Prepare German",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read revision": {
+      "main": [
+        [
+          {
+            "node": "Script check (EN)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare German": {
+      "main": [
+        [
+          {
+            "node": "Claude: German",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "German + answer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Claude: German": {
+      "main": [
+        [
+          {
+            "node": "German + answer",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "German + answer": {
+      "main": [
+        [
+          {
+            "node": "Read German",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read German": {
+      "main": [
+        [
+          {
+            "node": "Script check (DE)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare German check": {
+      "main": [
+        [
+          {
+            "node": "Claude: German check",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "German check + answer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Claude: German check": {
+      "main": [
+        [
+          {
+            "node": "German check + answer",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "German check + answer": {
+      "main": [
+        [
+          {
+            "node": "Read German check",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Script check (DE)": {
+      "main": [
+        [
+          {
+            "node": "Prepare German check",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read German check": {
+      "main": [
+        [
+          {
+            "node": "Prepare approval form",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare approval form": {
+      "main": [
+        [
+          {
+            "node": "Email me the approval link",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Approval form",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Approval form": {
+      "main": [
+        [
+          {
+            "node": "Files to write",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Files to write": {
+      "main": [
+        [
+          {
+            "node": "Get current version",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get current version": {
+      "main": [
+        [
+          {
+            "node": "Add file version",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Add file version": {
+      "main": [
+        [
+          {
+            "node": "Save to GitHub",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Save to GitHub": {
+      "main": [
+        [
+          {
+            "node": "Done",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "active": false,
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}
